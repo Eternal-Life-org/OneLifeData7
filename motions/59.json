@@ -1,0 +1,210 @@
+{
+  "category": "idle",
+  "enabled": true,
+  "engineVersion": 1,
+  "keyframes": [
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 0
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -9.882,
+        "back_elbow": -8.0,
+        "back_hip": -18.494,
+        "back_knee": 28.375,
+        "back_shoulder": -11.0,
+        "body": -2.0,
+        "front_ankle": -12.096,
+        "front_hip": -20.685,
+        "front_knee": 32.78,
+        "front_shoulder": 14.0,
+        "head": 8.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.8,
+        "y": -1.9
+      },
+      "timeMs": 230
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -9.326,
+        "back_elbow": -14.0,
+        "back_hip": -18.849,
+        "back_knee": 28.175,
+        "back_shoulder": -13.0,
+        "body": -6.0,
+        "front_ankle": -39.728,
+        "front_elbow": -12.0,
+        "front_hip": -57.421,
+        "front_knee": 71.149,
+        "front_shoulder": 21.0,
+        "head": 16.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -4.2,
+        "y": -1.9
+      },
+      "timeMs": 490
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -8.759,
+        "back_elbow": -12.0,
+        "back_hip": -17.799,
+        "back_knee": 26.558,
+        "back_shoulder": -17.0,
+        "body": -8.0,
+        "front_ankle": 15.213,
+        "front_elbow": -15.0,
+        "front_hip": -64.906,
+        "front_knee": 70.693,
+        "front_shoulder": 26.0,
+        "head": 20.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -4.0,
+        "y": -1.7
+      },
+      "timeMs": 685
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -8.619,
+        "back_elbow": -14.0,
+        "back_hip": -17.886,
+        "back_knee": 26.504,
+        "back_shoulder": -12.0,
+        "body": -6.0,
+        "front_ankle": -43.613,
+        "front_elbow": -10.0,
+        "front_hip": -53.052,
+        "front_knee": 65.665,
+        "front_shoulder": 18.0,
+        "head": 16.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -4.1,
+        "y": -1.7
+      },
+      "timeMs": 835
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -8.54,
+        "back_elbow": -12.0,
+        "back_hip": -17.572,
+        "back_knee": 26.112,
+        "back_shoulder": -17.0,
+        "body": -8.0,
+        "front_ankle": 11.272,
+        "front_elbow": -14.0,
+        "front_hip": -61.387,
+        "front_knee": 68.115,
+        "front_shoulder": 24.0,
+        "head": 20.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -4.0,
+        "y": -1.65
+      },
+      "timeMs": 975
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -8.316,
+        "back_elbow": -14.0,
+        "back_hip": -17.342,
+        "back_knee": 25.659,
+        "back_shoulder": -13.0,
+        "body": -6.0,
+        "front_ankle": -24.29,
+        "front_elbow": -11.0,
+        "front_hip": -59.662,
+        "front_knee": 71.952,
+        "front_shoulder": 21.0,
+        "head": 18.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -4.0,
+        "y": -1.6
+      },
+      "timeMs": 1110
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -8.159,
+        "back_hip": -14.204,
+        "back_knee": 22.363,
+        "back_shoulder": -7.0,
+        "body": -4.0,
+        "front_ankle": -8.48,
+        "front_hip": -31.265,
+        "front_knee": 46.745,
+        "front_shoulder": 13.0,
+        "head": 12.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -2.7,
+        "y": -1.2
+      },
+      "timeMs": 1340
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -10.746,
+        "back_hip": -13.865,
+        "back_knee": 24.611,
+        "back_shoulder": -4.0,
+        "body": 1.0,
+        "front_ankle": -12.959,
+        "front_hip": -16.057,
+        "front_knee": 29.017,
+        "front_shoulder": 8.0,
+        "head": 8.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -1.4,
+        "y": -1.4
+      },
+      "timeMs": 1460
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 1830
+    }
+  ],
+  "name": {
+    "en": "Shake a shoe",
+    "zh-CN": "抖抖鞋"
+  }
+}

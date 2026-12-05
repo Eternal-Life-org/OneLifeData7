@@ -1,0 +1,176 @@
+{
+  "category": "idle",
+  "enabled": true,
+  "engineVersion": 1,
+  "keyframes": [
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 0
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -17.918,
+        "back_hip": -16.192,
+        "back_knee": 34.11,
+        "back_shoulder": -6.0,
+        "body": 4.0,
+        "front_ankle": -20.134,
+        "front_hip": -18.381,
+        "front_knee": 38.515,
+        "front_shoulder": -8.0,
+        "head": -3.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 0.7,
+        "y": -2.6
+      },
+      "timeMs": 250
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -4.467,
+        "back_hip": -13.568,
+        "back_knee": 29.036,
+        "back_shoulder": 1.0,
+        "body": 2.0,
+        "front_ankle": -8.27,
+        "front_hip": -15.175,
+        "front_knee": 32.445,
+        "front_shoulder": -3.0,
+        "head": -2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 1.1,
+        "y": -1.0
+      },
+      "timeMs": 420
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": 42.553,
+        "back_hip": -5.534,
+        "back_knee": 9.981,
+        "back_shoulder": 10.0,
+        "body": -2.0,
+        "front_ankle": 35.174,
+        "front_hip": -7.098,
+        "front_knee": 13.924,
+        "front_shoulder": 13.0,
+        "head": -2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 1.9,
+        "y": 3.03
+      },
+      "timeMs": 660
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": 50.132,
+        "back_hip": -4.563,
+        "back_knee": 7.431,
+        "back_shoulder": 12.0,
+        "body": -3.0,
+        "front_ankle": 41.898,
+        "front_hip": -6.967,
+        "front_knee": 13.069,
+        "front_shoulder": 14.0,
+        "head": -2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 2.1,
+        "y": 3.39
+      },
+      "timeMs": 970
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": 44.712,
+        "back_hip": -4.548,
+        "back_knee": 7.835,
+        "back_shoulder": 11.0,
+        "body": -3.0,
+        "front_ankle": 37.638,
+        "front_hip": -6.972,
+        "front_knee": 13.334,
+        "front_shoulder": 13.0,
+        "head": -1.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 1.9,
+        "y": 3.17
+      },
+      "timeMs": 1160
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": 5.08,
+        "back_hip": -9.753,
+        "back_knee": 20.673,
+        "back_shoulder": 4.0,
+        "body": -1.0,
+        "front_ankle": 0.728,
+        "front_hip": -10.795,
+        "front_knee": 23.068,
+        "front_shoulder": 5.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 1.0,
+        "y": 0.3
+      },
+      "timeMs": 1420
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -12.699,
+        "back_hip": -11.742,
+        "back_knee": 24.442,
+        "back_shoulder": -3.0,
+        "body": 2.0,
+        "front_ankle": -14.912,
+        "front_hip": -13.935,
+        "front_knee": 28.847,
+        "front_shoulder": -3.0,
+        "head": -2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 0.4,
+        "y": -1.4
+      },
+      "timeMs": 1620
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 1920
+    }
+  ],
+  "name": {
+    "en": "Rise onto toes",
+    "zh-CN": "踮踮脚"
+  }
+}

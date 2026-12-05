@@ -1,0 +1,7240 @@
+{
+  "engineVersion": 1,
+  "enabled": true,
+  "category": "social",
+  "emotionId": 15,
+  "name": {
+    "zh-CN": "吓一跳",
+    "en": "Startled"
+  },
+  "keyframes": [
+    {
+      "timeMs": 0,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 2.0305
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 12.1396,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -9.7703,
+        "front_shoulder": -3.8167,
+        "front_elbow": -7.7591,
+        "front_wrist": 25.9532,
+        "back_shoulder": 8.6483,
+        "back_elbow": -7.7538,
+        "back_wrist": -4.6292
+      }
+    },
+    {
+      "timeMs": 33,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 2.0137
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 11.9641,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -10.0353,
+        "front_shoulder": -3.8177,
+        "front_elbow": -7.7591,
+        "front_wrist": 25.988,
+        "back_shoulder": 8.6465,
+        "back_elbow": -7.7538,
+        "back_wrist": -4.5735
+      }
+    },
+    {
+      "timeMs": 67,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 1.9932
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 11.803,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -10.3444,
+        "front_shoulder": -3.8289,
+        "front_elbow": -7.7591,
+        "front_wrist": 26.1307,
+        "back_shoulder": 8.639,
+        "back_elbow": -7.7538,
+        "back_wrist": -4.4199
+      }
+    },
+    {
+      "timeMs": 100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 1.9705
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 11.672,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -10.5262,
+        "front_shoulder": -3.8663,
+        "front_elbow": -7.7591,
+        "front_wrist": 26.1936,
+        "back_shoulder": 8.6166,
+        "back_elbow": -7.7538,
+        "back_wrist": -4.1642
+      }
+    },
+    {
+      "timeMs": 133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 1.9329
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 11.4283,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -10.4564,
+        "front_shoulder": -3.9445,
+        "front_elbow": -7.7591,
+        "front_wrist": 26.0502,
+        "back_shoulder": 8.57,
+        "back_elbow": -7.7538,
+        "back_wrist": -3.8796
+      }
+    },
+    {
+      "timeMs": 167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 1.8699
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 10.9272,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -10.1329,
+        "front_shoulder": -4.0619,
+        "front_elbow": -7.7591,
+        "front_wrist": 26.0276,
+        "back_shoulder": 8.501,
+        "back_elbow": -7.7538,
+        "back_wrist": -3.6203
+      }
+    },
+    {
+      "timeMs": 200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 1.7935
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 10.2451,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -9.6594,
+        "front_shoulder": -4.1976,
+        "front_elbow": -7.7591,
+        "front_wrist": 26.4536,
+        "back_shoulder": 8.4285,
+        "back_elbow": -7.7538,
+        "back_wrist": -3.4263
+      }
+    },
+    {
+      "timeMs": 233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 1.7417
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 9.7373,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -9.1542,
+        "front_shoulder": -4.33,
+        "front_elbow": -7.7591,
+        "front_wrist": 27.0625,
+        "back_shoulder": 8.3783,
+        "back_elbow": -7.7538,
+        "back_wrist": -3.3892
+      }
+    },
+    {
+      "timeMs": 267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 1.7543
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 9.8046,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -8.7033,
+        "front_shoulder": -4.457,
+        "front_elbow": -7.7591,
+        "front_wrist": 27.3961,
+        "back_shoulder": 8.3671,
+        "back_elbow": -7.7538,
+        "back_wrist": -3.5418
+      }
+    },
+    {
+      "timeMs": 300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1241,
+        "y": 1.8392
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 10.541,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -8.3898,
+        "front_shoulder": -4.5845,
+        "front_elbow": -7.7591,
+        "front_wrist": 27.2745,
+        "back_shoulder": 8.4,
+        "back_elbow": -7.7538,
+        "back_wrist": -3.8479
+      }
+    },
+    {
+      "timeMs": 333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1244,
+        "y": 1.9625
+      },
+      "pose": {
+        "body": -1.8335,
+        "head": 2.284,
+        "front_hip": -0.0239,
+        "front_knee": 7.3735,
+        "front_ankle": 11.6192,
+        "back_hip": 9.3154,
+        "back_knee": -6.3026,
+        "back_ankle": -8.2948,
+        "front_shoulder": -4.6929,
+        "front_elbow": -7.7591,
+        "front_wrist": 26.7227,
+        "back_shoulder": 8.4801,
+        "back_elbow": -7.7538,
+        "back_wrist": -4.3265
+      }
+    },
+    {
+      "timeMs": 367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1264,
+        "y": 2.0743
+      },
+      "pose": {
+        "body": -1.8334,
+        "head": 2.2838,
+        "front_hip": -0.024,
+        "front_knee": 7.3736,
+        "front_ankle": 12.5528,
+        "back_hip": 9.3153,
+        "back_knee": -6.3027,
+        "back_ankle": -8.416,
+        "front_shoulder": -4.7269,
+        "front_elbow": -7.7591,
+        "front_wrist": 25.9766,
+        "back_shoulder": 8.6128,
+        "back_elbow": -7.7538,
+        "back_wrist": -4.9439
+      }
+    },
+    {
+      "timeMs": 400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1352,
+        "y": 2.1439
+      },
+      "pose": {
+        "body": -1.833,
+        "head": 2.2824,
+        "front_hip": -0.026,
+        "front_knee": 7.3754,
+        "front_ankle": 13.0713,
+        "back_hip": 9.3143,
+        "back_knee": -6.3043,
+        "back_ankle": -8.5863,
+        "front_shoulder": -4.6381,
+        "front_elbow": -7.7591,
+        "front_wrist": 25.4244,
+        "back_shoulder": 8.7945,
+        "back_elbow": -7.7538,
+        "back_wrist": -5.3883
+      }
+    },
+    {
+      "timeMs": 433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.1628,
+        "y": 2.1723
+      },
+      "pose": {
+        "body": -1.832,
+        "head": 2.2765,
+        "front_hip": -0.0464,
+        "front_knee": 7.3979,
+        "front_ankle": 13.2327,
+        "back_hip": 9.3059,
+        "back_knee": -6.3204,
+        "back_ankle": -8.4858,
+        "front_shoulder": -4.4634,
+        "front_elbow": -7.7591,
+        "front_wrist": 25.2478,
+        "back_shoulder": 8.9842,
+        "back_elbow": -7.7538,
+        "back_wrist": -5.2297
+      }
+    },
+    {
+      "timeMs": 467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.2249,
+        "y": 2.1732
+      },
+      "pose": {
+        "body": -1.8382,
+        "head": 2.2578,
+        "front_hip": -0.1593,
+        "front_knee": 7.5448,
+        "front_ankle": 13.1954,
+        "back_hip": 9.2745,
+        "back_knee": -6.4085,
+        "back_ankle": -7.7638,
+        "front_shoulder": -4.3863,
+        "front_elbow": -7.7591,
+        "front_wrist": 25.3452,
+        "back_shoulder": 9.058,
+        "back_elbow": -7.7408,
+        "back_wrist": -4.5444
+      }
+    },
+    {
+      "timeMs": 500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.3271,
+        "y": 2.1501
+      },
+      "pose": {
+        "body": -1.8916,
+        "head": 2.2138,
+        "front_hip": -0.5236,
+        "front_knee": 8.0995,
+        "front_ankle": 12.9155,
+        "back_hip": 9.2274,
+        "back_knee": -6.69,
+        "back_ankle": -6.2534,
+        "front_shoulder": -4.7281,
+        "front_elbow": -7.7677,
+        "front_wrist": 25.4856,
+        "back_shoulder": 8.6993,
+        "back_elbow": -7.5098,
+        "back_wrist": -4.3922
+      }
+    },
+    {
+      "timeMs": 533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.4532,
+        "y": 2.0921
+      },
+      "pose": {
+        "body": -2.091,
+        "head": 2.1315,
+        "front_hip": -1.2533,
+        "front_knee": 9.361,
+        "front_ankle": 12.1607,
+        "back_hip": 9.2334,
+        "back_knee": -7.2506,
+        "back_ankle": -4.1823,
+        "front_shoulder": -5.813,
+        "front_elbow": -7.9273,
+        "front_wrist": 25.2109,
+        "back_shoulder": 6.9436,
+        "back_elbow": -5.6211,
+        "back_wrist": -6.6607
+      }
+    },
+    {
+      "timeMs": 567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.5742,
+        "y": 1.9936
+      },
+      "pose": {
+        "body": -2.5728,
+        "head": 1.9987,
+        "front_hip": -2.2257,
+        "front_knee": 11.2089,
+        "front_ankle": 10.9052,
+        "back_hip": 9.3554,
+        "back_knee": -7.9919,
+        "back_ankle": -2.0975,
+        "front_shoulder": -7.5092,
+        "front_elbow": -9.2981,
+        "front_wrist": 24.2522,
+        "back_shoulder": 1.498,
+        "back_elbow": 2.2132,
+        "back_wrist": -13.608
+      }
+    },
+    {
+      "timeMs": 600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.6692,
+        "y": 1.8708
+      },
+      "pose": {
+        "body": -3.4435,
+        "head": 1.8003,
+        "front_hip": -3.1823,
+        "front_knee": 13.1191,
+        "front_ankle": 9.4999,
+        "back_hip": 9.5569,
+        "back_knee": -8.6956,
+        "back_ankle": -0.4653,
+        "front_shoulder": -8.493,
+        "front_elbow": -15.3866,
+        "front_wrist": 23.4987,
+        "back_shoulder": -10.1828,
+        "back_elbow": 20.7693,
+        "back_wrist": -27.6945
+      }
+    },
+    {
+      "timeMs": 633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.7324,
+        "y": 1.7513
+      },
+      "pose": {
+        "body": -4.7174,
+        "head": 1.5206,
+        "front_hip": -3.9728,
+        "front_knee": 14.6446,
+        "front_ankle": 8.3349,
+        "back_hip": 9.7424,
+        "back_knee": -9.2024,
+        "back_ankle": 0.5512,
+        "front_shoulder": -7.148,
+        "front_elbow": -30.4859,
+        "front_wrist": 23.9334,
+        "back_shoulder": -28.8881,
+        "back_elbow": 50.1195,
+        "back_wrist": -51.3019
+      }
+    },
+    {
+      "timeMs": 667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.7721,
+        "y": 1.6502
+      },
+      "pose": {
+        "body": -6.2842,
+        "head": 1.1586,
+        "front_hip": -4.5698,
+        "front_knee": 15.5974,
+        "front_ankle": 7.5352,
+        "back_hip": 9.8389,
+        "back_knee": -9.4421,
+        "back_ankle": 0.9388,
+        "front_shoulder": -4.9832,
+        "front_elbow": -52.965,
+        "front_wrist": 24.1871,
+        "back_shoulder": -54.8798,
+        "back_elbow": 85.1813,
+        "back_wrist": -84.3827
+      }
+    },
+    {
+      "timeMs": 700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.8146,
+        "y": 1.5655
+      },
+      "pose": {
+        "body": -7.9196,
+        "head": 0.7394,
+        "front_hip": -5.0034,
+        "front_knee": 15.9949,
+        "front_ankle": 6.9975,
+        "back_hip": 9.8132,
+        "back_knee": -9.4255,
+        "back_ankle": 0.7333,
+        "front_shoulder": -6.9756,
+        "front_elbow": -74.4559,
+        "front_wrist": 21.9733,
+        "back_shoulder": -90.1383,
+        "back_elbow": 117.9935,
+        "back_wrist": -119.1602
+      }
+    },
+    {
+      "timeMs": 733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 0.9065,
+        "y": 1.4912
+      },
+      "pose": {
+        "body": -9.356,
+        "head": 0.3114,
+        "front_hip": -5.3332,
+        "front_knee": 15.9795,
+        "front_ankle": 6.6208,
+        "back_hip": 9.6617,
+        "back_knee": -9.2637,
+        "back_ankle": 0.1217,
+        "front_shoulder": -15.9781,
+        "front_elbow": -88.0613,
+        "front_wrist": 17.9995,
+        "back_shoulder": -133.4201,
+        "back_elbow": 140.4772,
+        "back_wrist": -140.5138
+      }
+    },
+    {
+      "timeMs": 767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 1.1,
+        "y": 1.4242
+      },
+      "pose": {
+        "body": -10.3913,
+        "head": -0.0723,
+        "front_hip": -5.6119,
+        "front_knee": 15.6909,
+        "front_ankle": 6.4154,
+        "back_hip": 9.4048,
+        "back_knee": -9.144,
+        "back_ankle": -0.5014,
+        "front_shoulder": -28.6346,
+        "front_elbow": -93.1449,
+        "front_wrist": 15.1992,
+        "back_shoulder": -172.9587,
+        "back_elbow": 149.0635,
+        "back_wrist": -140.8085
+      }
+    },
+    {
+      "timeMs": 800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 1.4267,
+        "y": 1.3544
+      },
+      "pose": {
+        "body": -10.9679,
+        "head": -0.3759,
+        "front_hip": -5.8649,
+        "front_knee": 15.1837,
+        "front_ankle": 6.3504,
+        "back_hip": 9.0857,
+        "back_knee": -9.2639,
+        "back_ankle": -0.7027,
+        "front_shoulder": -38.8648,
+        "front_elbow": -93.8466,
+        "front_wrist": 14.7447,
+        "back_shoulder": -197.6337,
+        "back_elbow": 148.7983,
+        "back_wrist": -129.5903
+      }
+    },
+    {
+      "timeMs": 833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 1.8811,
+        "y": 1.2659
+      },
+      "pose": {
+        "body": -11.1668,
+        "head": -0.5949,
+        "front_hip": -6.1031,
+        "front_knee": 14.4535,
+        "front_ankle": 6.2237,
+        "back_hip": 8.7591,
+        "back_knee": -9.755,
+        "back_ankle": -0.2698,
+        "front_shoulder": -44.1669,
+        "front_elbow": -94.1832,
+        "front_wrist": 15.5563,
+        "back_shoulder": -210.0245,
+        "back_elbow": 147.3315,
+        "back_wrist": -119.899
+      }
+    },
+    {
+      "timeMs": 867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 2.4258,
+        "y": 1.1823
+      },
+      "pose": {
+        "body": -11.1255,
+        "head": -0.7539,
+        "front_hip": -6.3434,
+        "front_knee": 13.5285,
+        "front_ankle": 5.8529,
+        "back_hip": 8.4693,
+        "back_knee": -10.6313,
+        "back_ankle": 0.7195,
+        "front_shoulder": -45.8711,
+        "front_elbow": -95.3274,
+        "front_wrist": 16.5012,
+        "back_shoulder": -217.8815,
+        "back_elbow": 147.7366,
+        "back_wrist": -114.8822
+      }
+    },
+    {
+      "timeMs": 900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 3.0157,
+        "y": 1.1548
+      },
+      "pose": {
+        "body": -10.9621,
+        "head": -0.8883,
+        "front_hip": -6.6141,
+        "front_knee": 12.5281,
+        "front_ankle": 5.3941,
+        "back_hip": 8.2275,
+        "back_knee": -11.7916,
+        "back_ankle": 2.0875,
+        "front_shoulder": -45.7746,
+        "front_elbow": -96.9123,
+        "front_wrist": 17.176,
+        "back_shoulder": -225.023,
+        "back_elbow": 149.4305,
+        "back_wrist": -111.5479
+      }
+    },
+    {
+      "timeMs": 933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 3.621,
+        "y": 1.1558
+      },
+      "pose": {
+        "body": -10.7615,
+        "head": -1.0225,
+        "front_hip": -6.9402,
+        "front_knee": 11.6285,
+        "front_ankle": 5.3303,
+        "back_hip": 8.01,
+        "back_knee": -13.0763,
+        "back_ankle": 3.7745,
+        "front_shoulder": -44.8258,
+        "front_elbow": -98.4697,
+        "front_wrist": 17.4653,
+        "back_shoulder": -232.226,
+        "back_elbow": 151.1711,
+        "back_wrist": -107.6235
+      }
+    },
+    {
+      "timeMs": 967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 4.2265,
+        "y": 1.1667
+      },
+      "pose": {
+        "body": -10.5945,
+        "head": -1.1571,
+        "front_hip": -7.3244,
+        "front_knee": 10.9699,
+        "front_ankle": 6.0586,
+        "back_hip": 7.7804,
+        "back_knee": -14.3454,
+        "back_ankle": 5.8497,
+        "front_shoulder": -43.4446,
+        "front_elbow": -99.7504,
+        "front_wrist": 17.3942,
+        "back_shoulder": -239.1727,
+        "back_elbow": 152.1435,
+        "back_wrist": -102.8726
+      }
+    },
+    {
+      "timeMs": 1000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 4.8162,
+        "y": 1.1939
+      },
+      "pose": {
+        "body": -10.5278,
+        "head": -1.273,
+        "front_hip": -7.7429,
+        "front_knee": 10.5872,
+        "front_ankle": 7.5064,
+        "back_hip": 7.5224,
+        "back_knee": -15.529,
+        "back_ankle": 8.3304,
+        "front_shoulder": -41.8891,
+        "front_elbow": -100.7291,
+        "front_wrist": 17.179,
+        "back_shoulder": -245.0567,
+        "back_elbow": 152.1125,
+        "back_wrist": -98.0523
+      }
+    },
+    {
+      "timeMs": 1033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 5.3642,
+        "y": 1.2333
+      },
+      "pose": {
+        "body": -10.6135,
+        "head": -1.3457,
+        "front_hip": -8.1606,
+        "front_knee": 10.4198,
+        "front_ankle": 9.1592,
+        "back_hip": 7.255,
+        "back_knee": -16.6265,
+        "back_ankle": 11.0379,
+        "front_shoulder": -40.3989,
+        "front_elbow": -101.5157,
+        "front_wrist": 17.0847,
+        "back_shoulder": -249.116,
+        "back_elbow": 151.3835,
+        "back_wrist": -94.0082
+      }
+    },
+    {
+      "timeMs": 1067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 5.8469,
+        "y": 1.262
+      },
+      "pose": {
+        "body": -10.8667,
+        "head": -1.3607,
+        "front_hip": -8.554,
+        "front_knee": 10.3775,
+        "front_ankle": 10.4343,
+        "back_hip": 7.021,
+        "back_knee": -17.6698,
+        "back_ankle": 13.6404,
+        "front_shoulder": -39.1868,
+        "front_elbow": -102.2076,
+        "front_wrist": 17.2159,
+        "back_shoulder": -251.1974,
+        "back_elbow": 150.5299,
+        "back_wrist": -91.2279
+      }
+    },
+    {
+      "timeMs": 1100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 6.2575,
+        "y": 1.2578
+      },
+      "pose": {
+        "body": -11.2558,
+        "head": -1.3192,
+        "front_hip": -8.9201,
+        "front_knee": 10.4007,
+        "front_ankle": 11.0538,
+        "back_hip": 6.8581,
+        "back_knee": -18.6828,
+        "back_ankle": 15.7966,
+        "front_shoulder": -38.3625,
+        "front_elbow": -102.8156,
+        "front_wrist": 17.4679,
+        "back_shoulder": -251.7627,
+        "back_elbow": 149.9982,
+        "back_wrist": -89.75
+      }
+    },
+    {
+      "timeMs": 1133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 6.6047,
+        "y": 1.2107
+      },
+      "pose": {
+        "body": -11.7159,
+        "head": -1.236,
+        "front_hip": -9.2665,
+        "front_knee": 10.4755,
+        "front_ankle": 11.1544,
+        "back_hip": 6.7758,
+        "back_knee": -19.6554,
+        "back_ankle": 17.2656,
+        "front_shoulder": -37.8946,
+        "front_elbow": -103.312,
+        "front_wrist": 17.6669,
+        "back_shoulder": -251.4019,
+        "back_elbow": 149.8956,
+        "back_wrist": -89.3403
+      }
+    },
+    {
+      "timeMs": 1167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 6.9004,
+        "y": 1.132
+      },
+      "pose": {
+        "body": -12.1707,
+        "head": -1.1323,
+        "front_hip": -9.5972,
+        "front_knee": 10.6068,
+        "front_ankle": 11.1146,
+        "back_hip": 6.7532,
+        "back_knee": -20.5477,
+        "back_ankle": 17.9889,
+        "front_shoulder": -37.659,
+        "front_elbow": -103.7043,
+        "front_wrist": 17.7477,
+        "back_shoulder": -250.4846,
+        "back_elbow": 150.0683,
+        "back_wrist": -89.7095
+      }
+    },
+    {
+      "timeMs": 1200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.1545,
+        "y": 1.0702
+      },
+      "pose": {
+        "body": -12.5567,
+        "head": -1.0289,
+        "front_hip": -9.9084,
+        "front_knee": 10.7863,
+        "front_ankle": 11.2659,
+        "back_hip": 6.7536,
+        "back_knee": -21.3174,
+        "back_ankle": 18.1533,
+        "front_shoulder": -37.5254,
+        "front_elbow": -104.0428,
+        "front_wrist": 17.7949,
+        "back_shoulder": -249.2216,
+        "back_elbow": 150.3151,
+        "back_wrist": -90.5813
+      }
+    },
+    {
+      "timeMs": 1233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.3765,
+        "y": 1.0732
+      },
+      "pose": {
+        "body": -12.8499,
+        "head": -0.9416,
+        "front_hip": -10.1935,
+        "front_knee": 10.9808,
+        "front_ankle": 11.6941,
+        "back_hip": 6.7448,
+        "back_knee": -21.9488,
+        "back_ankle": 18.123,
+        "front_shoulder": -37.4013,
+        "front_elbow": -104.3944,
+        "front_wrist": 17.9345,
+        "back_shoulder": -247.8699,
+        "back_elbow": 150.5437,
+        "back_wrist": -91.6671
+      }
+    },
+    {
+      "timeMs": 1267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.5759,
+        "y": 1.109
+      },
+      "pose": {
+        "body": -13.0664,
+        "head": -0.8782,
+        "front_hip": -10.4484,
+        "front_knee": 11.1464,
+        "front_ankle": 12.245,
+        "back_hip": 6.7098,
+        "back_knee": -22.4542,
+        "back_ankle": 18.209,
+        "front_shoulder": -37.2264,
+        "front_elbow": -104.8185,
+        "front_wrist": 18.2315,
+        "back_shoulder": -246.7607,
+        "back_elbow": 150.7958,
+        "back_wrist": -92.7023
+      }
+    },
+    {
+      "timeMs": 1300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.7578,
+        "y": 1.1348
+      },
+      "pose": {
+        "body": -13.2348,
+        "head": -0.8385,
+        "front_hip": -10.6726,
+        "front_knee": 11.2524,
+        "front_ankle": 12.6908,
+        "back_hip": 6.6458,
+        "back_knee": -22.8525,
+        "back_ankle": 18.4725,
+        "front_shoulder": -36.9719,
+        "front_elbow": -105.3303,
+        "front_wrist": 18.6742,
+        "back_shoulder": -246.1346,
+        "back_elbow": 151.185,
+        "back_wrist": -93.5528
+      }
+    },
+    {
+      "timeMs": 1333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.9261,
+        "y": 1.134
+      },
+      "pose": {
+        "body": -13.3741,
+        "head": -0.8164,
+        "front_hip": -10.8703,
+        "front_knee": 11.2964,
+        "front_ankle": 12.9119,
+        "back_hip": 6.5569,
+        "back_knee": -23.1505,
+        "back_ankle": 18.7603,
+        "front_shoulder": -36.6553,
+        "front_elbow": -105.8728,
+        "front_wrist": 19.1718,
+        "back_shoulder": -245.9749,
+        "back_elbow": 151.8104,
+        "back_wrist": -94.2588
+      }
+    },
+    {
+      "timeMs": 1367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.0925,
+        "y": 1.1121
+      },
+      "pose": {
+        "body": -13.4925,
+        "head": -0.8031,
+        "front_hip": -11.0536,
+        "front_knee": 11.3019,
+        "front_ankle": 12.9692,
+        "back_hip": 6.4452,
+        "back_knee": -23.3476,
+        "back_ankle": 18.902,
+        "front_shoulder": -36.3319,
+        "front_elbow": -106.3498,
+        "front_wrist": 19.5763,
+        "back_shoulder": -246.006,
+        "back_elbow": 152.6642,
+        "back_wrist": -94.9487
+      }
+    },
+    {
+      "timeMs": 1400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.2837,
+        "y": 1.086
+      },
+      "pose": {
+        "body": -13.6002,
+        "head": -0.7865,
+        "front_hip": -11.2533,
+        "front_knee": 11.2956,
+        "front_ankle": 13.0523,
+        "back_hip": 6.2921,
+        "back_knee": -23.4516,
+        "back_ankle": 18.8815,
+        "front_shoulder": -36.0515,
+        "front_elbow": -106.6978,
+        "front_wrist": 19.7493,
+        "back_shoulder": -245.8855,
+        "back_elbow": 153.5499,
+        "back_wrist": -95.7079
+      }
+    },
+    {
+      "timeMs": 1433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.5294,
+        "y": 1.0684
+      },
+      "pose": {
+        "body": -13.7196,
+        "head": -0.7514,
+        "front_hip": -11.5296,
+        "front_knee": 11.281,
+        "front_ankle": 13.3658,
+        "back_hip": 6.0329,
+        "back_knee": -23.4811,
+        "back_ankle": 18.8645,
+        "front_shoulder": -35.8251,
+        "front_elbow": -106.9116,
+        "front_wrist": 19.6197,
+        "back_shoulder": -245.4457,
+        "back_elbow": 154.1756,
+        "back_wrist": -96.5094
+      }
+    },
+    {
+      "timeMs": 1467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.8297,
+        "y": 1.0608
+      },
+      "pose": {
+        "body": -13.8692,
+        "head": -0.6902,
+        "front_hip": -11.9137,
+        "front_knee": 11.2408,
+        "front_ankle": 13.9693,
+        "back_hip": 5.6211,
+        "back_knee": -23.4592,
+        "back_ankle": 19.0313,
+        "front_shoulder": -35.6369,
+        "front_elbow": -106.9974,
+        "front_wrist": 19.2103,
+        "back_shoulder": -244.7536,
+        "back_elbow": 154.446,
+        "back_wrist": -97.2504
+      }
+    },
+    {
+      "timeMs": 1500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.1338,
+        "y": 1.0593
+      },
+      "pose": {
+        "body": -14.0286,
+        "head": -0.6153,
+        "front_hip": -12.3089,
+        "front_knee": 11.1781,
+        "front_ankle": 14.6648,
+        "back_hip": 5.1648,
+        "back_knee": -23.4154,
+        "back_ankle": 19.3541,
+        "front_shoulder": -35.4663,
+        "front_elbow": -106.9254,
+        "front_wrist": 18.6441,
+        "back_shoulder": -243.9553,
+        "back_elbow": 154.5106,
+        "back_wrist": -97.8776
+      }
+    },
+    {
+      "timeMs": 1533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.3718,
+        "y": 1.0619
+      },
+      "pose": {
+        "body": -14.1495,
+        "head": -0.5521,
+        "front_hip": -12.5696,
+        "front_knee": 11.126,
+        "front_ankle": 15.174,
+        "back_hip": 4.8505,
+        "back_knee": -23.38,
+        "back_ankle": 19.6527,
+        "front_shoulder": -35.2782,
+        "front_elbow": -106.6548,
+        "front_wrist": 18.077,
+        "back_shoulder": -243.1198,
+        "back_elbow": 154.5184,
+        "back_wrist": -98.4699
+      }
+    },
+    {
+      "timeMs": 1567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5109,
+        "y": 1.0664
+      },
+      "pose": {
+        "body": -14.2101,
+        "head": -0.5158,
+        "front_hip": -12.672,
+        "front_knee": 11.1027,
+        "front_ankle": 15.4185,
+        "back_hip": 4.724,
+        "back_knee": -23.3644,
+        "back_ankle": 19.8248,
+        "front_shoulder": -35.0041,
+        "front_elbow": -106.2086,
+        "front_wrist": 17.5316,
+        "back_shoulder": -242.252,
+        "back_elbow": 154.5188,
+        "back_wrist": -99.1428
+      }
+    },
+    {
+      "timeMs": 1600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5706,
+        "y": 1.0679
+      },
+      "pose": {
+        "body": -14.2293,
+        "head": -0.5017,
+        "front_hip": -12.6942,
+        "front_knee": 11.0972,
+        "front_ankle": 15.4886,
+        "back_hip": 4.6963,
+        "back_knee": -23.3608,
+        "back_ankle": 19.8658,
+        "front_shoulder": -34.5635,
+        "front_elbow": -105.7059,
+        "front_wrist": 16.8783,
+        "back_shoulder": -241.3908,
+        "back_elbow": 154.5188,
+        "back_wrist": -99.9021
+      }
+    },
+    {
+      "timeMs": 1633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.589,
+        "y": 1.0603
+      },
+      "pose": {
+        "body": -14.233,
+        "head": -0.4981,
+        "front_hip": -12.6966,
+        "front_knee": 11.0966,
+        "front_ankle": 15.4475,
+        "back_hip": 4.6933,
+        "back_knee": -23.3604,
+        "back_ankle": 19.7703,
+        "front_shoulder": -33.9222,
+        "front_elbow": -105.3077,
+        "front_wrist": 16.0884,
+        "back_shoulder": -240.613,
+        "back_elbow": 154.5188,
+        "back_wrist": -100.6553
+      }
+    },
+    {
+      "timeMs": 1667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5931,
+        "y": 1.0404
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4974,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 15.2993,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.56,
+        "front_shoulder": -33.1339,
+        "front_elbow": -105.1202,
+        "front_wrist": 15.3343,
+        "back_shoulder": -239.9468,
+        "back_elbow": 154.5188,
+        "back_wrist": -101.3252
+      }
+    },
+    {
+      "timeMs": 1700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5937,
+        "y": 1.0099
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4974,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 15.0617,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.3455,
+        "front_shoulder": -32.331,
+        "front_elbow": -105.1397,
+        "front_wrist": 14.7901,
+        "back_shoulder": -239.3439,
+        "back_elbow": 154.5188,
+        "back_wrist": -101.8976
+      }
+    },
+    {
+      "timeMs": 1733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5938,
+        "y": 0.9745
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4974,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 14.7898,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.2798,
+        "front_shoulder": -31.6655,
+        "front_elbow": -105.2736,
+        "front_wrist": 14.5241,
+        "back_shoulder": -238.7441,
+        "back_elbow": 154.5188,
+        "back_wrist": -102.4049
+      }
+    },
+    {
+      "timeMs": 1767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5938,
+        "y": 0.9403
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4974,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 14.5375,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.4322,
+        "front_shoulder": -31.2368,
+        "front_elbow": -105.4048,
+        "front_wrist": 14.4904,
+        "back_shoulder": -238.1361,
+        "back_elbow": 154.5188,
+        "back_wrist": -102.8952
+      }
+    },
+    {
+      "timeMs": 1800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5938,
+        "y": 0.91
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4974,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 14.3215,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.71,
+        "front_shoulder": -31.0602,
+        "front_elbow": -105.4419,
+        "front_wrist": 14.4755,
+        "back_shoulder": -237.5623,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.3804
+      }
+    },
+    {
+      "timeMs": 1833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5938,
+        "y": 0.8836
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4974,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 14.1315,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.9146,
+        "front_shoulder": -31.093,
+        "front_elbow": -105.3322,
+        "front_wrist": 14.21,
+        "back_shoulder": -237.0919,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.8118
+      }
+    },
+    {
+      "timeMs": 1867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5938,
+        "y": 0.8614
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4974,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 13.9661,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.8971,
+        "front_shoulder": -31.2667,
+        "front_elbow": -105.0724,
+        "front_wrist": 13.6254,
+        "back_shoulder": -236.782,
+        "back_elbow": 154.5188,
+        "back_wrist": -104.1214
+      }
+    },
+    {
+      "timeMs": 1900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5939,
+        "y": 0.8454
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4974,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 13.8463,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.6781,
+        "front_shoulder": -31.4817,
+        "front_elbow": -104.7433,
+        "front_wrist": 12.883,
+        "back_shoulder": -236.6554,
+        "back_elbow": 154.5188,
+        "back_wrist": -104.2699
+      }
+    },
+    {
+      "timeMs": 1933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5947,
+        "y": 0.8364
+      },
+      "pose": {
+        "body": -14.2335,
+        "head": -0.4973,
+        "front_hip": -12.6967,
+        "front_knee": 11.0966,
+        "front_ankle": 13.7894,
+        "back_hip": 4.6931,
+        "back_knee": -23.3604,
+        "back_ankle": 19.4235,
+        "front_shoulder": -31.5982,
+        "front_elbow": -104.5195,
+        "front_wrist": 12.2055,
+        "back_shoulder": -236.7113,
+        "back_elbow": 154.5188,
+        "back_wrist": -104.2562
+      }
+    },
+    {
+      "timeMs": 1967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5992,
+        "y": 0.8311
+      },
+      "pose": {
+        "body": -14.2342,
+        "head": -0.4971,
+        "front_hip": -12.6968,
+        "front_knee": 11.0959,
+        "front_ankle": 13.7742,
+        "back_hip": 4.6931,
+        "back_knee": -23.3605,
+        "back_ankle": 19.3146,
+        "front_shoulder": -31.4756,
+        "front_elbow": -104.5919,
+        "front_wrist": 11.843,
+        "back_shoulder": -236.9201,
+        "back_elbow": 154.5188,
+        "back_wrist": -104.117
+      }
+    },
+    {
+      "timeMs": 2000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.6173,
+        "y": 0.8207
+      },
+      "pose": {
+        "body": -14.2395,
+        "head": -0.4956,
+        "front_hip": -12.6981,
+        "front_knee": 11.0824,
+        "front_ankle": 13.7449,
+        "back_hip": 4.6929,
+        "back_knee": -23.3619,
+        "back_ankle": 19.4437,
+        "front_shoulder": -31.0361,
+        "front_elbow": -105.0452,
+        "front_wrist": 11.9983,
+        "back_shoulder": -237.1781,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.9381
+      }
+    },
+    {
+      "timeMs": 2033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.6667,
+        "y": 0.7942
+      },
+      "pose": {
+        "body": -14.2646,
+        "head": -0.4891,
+        "front_hip": -12.7087,
+        "front_knee": 10.9743,
+        "front_ankle": 13.7119,
+        "back_hip": 4.6902,
+        "back_knee": -23.3704,
+        "back_ankle": 19.7987,
+        "front_shoulder": -30.3026,
+        "front_elbow": -105.8003,
+        "front_wrist": 12.5864,
+        "back_shoulder": -237.3248,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.8268
+      }
+    },
+    {
+      "timeMs": 2067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.7591,
+        "y": 0.7454
+      },
+      "pose": {
+        "body": -14.3333,
+        "head": -0.47,
+        "front_hip": -12.7436,
+        "front_knee": 10.5824,
+        "front_ankle": 13.847,
+        "back_hip": 4.6725,
+        "back_knee": -23.3763,
+        "back_ankle": 20.2806,
+        "front_shoulder": -29.4018,
+        "front_elbow": -106.6574,
+        "front_wrist": 13.2817,
+        "back_shoulder": -237.2678,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.8245
+      }
+    },
+    {
+      "timeMs": 2100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.8792,
+        "y": 0.6805
+      },
+      "pose": {
+        "body": -14.4501,
+        "head": -0.4303,
+        "front_hip": -12.7877,
+        "front_knee": 9.9085,
+        "front_ankle": 14.175,
+        "back_hip": 4.6061,
+        "back_knee": -23.2809,
+        "back_ankle": 20.6822,
+        "front_shoulder": -28.5301,
+        "front_elbow": -107.3945,
+        "front_wrist": 13.8192,
+        "back_shoulder": -237.0782,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.8692
+      }
+    },
+    {
+      "timeMs": 2133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.9896,
+        "y": 0.6278
+      },
+      "pose": {
+        "body": -14.5834,
+        "head": -0.3714,
+        "front_hip": -12.7931,
+        "front_knee": 9.2704,
+        "front_ankle": 14.4114,
+        "back_hip": 4.4658,
+        "back_knee": -22.9697,
+        "back_ankle": 20.7859,
+        "front_shoulder": -27.8659,
+        "front_elbow": -107.8745,
+        "front_wrist": 14.1284,
+        "back_shoulder": -236.9235,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.8669
+      }
+    },
+    {
+      "timeMs": 2167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.0633,
+        "y": 0.616
+      },
+      "pose": {
+        "body": -14.6941,
+        "head": -0.3087,
+        "front_hip": -12.7588,
+        "front_knee": 8.8328,
+        "front_ankle": 14.4562,
+        "back_hip": 4.2944,
+        "back_knee": -22.5521,
+        "back_ankle": 20.5928,
+        "front_shoulder": -27.4723,
+        "front_elbow": -108.1186,
+        "front_wrist": 14.3034,
+        "back_shoulder": -236.9041,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.7816
+      }
+    },
+    {
+      "timeMs": 2200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.1003,
+        "y": 0.6207
+      },
+      "pose": {
+        "body": -14.7623,
+        "head": -0.2613,
+        "front_hip": -12.7255,
+        "front_knee": 8.5886,
+        "front_ankle": 14.3881,
+        "back_hip": 4.1734,
+        "back_knee": -22.2559,
+        "back_ankle": 20.271,
+        "front_shoulder": -27.2655,
+        "front_elbow": -108.2996,
+        "front_wrist": 14.4808,
+        "back_shoulder": -236.9744,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.6614
+      }
+    },
+    {
+      "timeMs": 2233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.1147,
+        "y": 0.6147
+      },
+      "pose": {
+        "body": -14.792,
+        "head": -0.2362,
+        "front_hip": -12.711,
+        "front_knee": 8.4964,
+        "front_ankle": 14.2834,
+        "back_hip": 4.125,
+        "back_knee": -22.1388,
+        "back_ankle": 19.9453,
+        "front_shoulder": -27.0672,
+        "front_elbow": -108.6429,
+        "front_wrist": 14.6734,
+        "back_shoulder": -237.0247,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.5895
+      }
+    },
+    {
+      "timeMs": 2267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.1193,
+        "y": 0.5991
+      },
+      "pose": {
+        "body": -14.8006,
+        "head": -0.2268,
+        "front_hip": -12.7078,
+        "front_knee": 8.4766,
+        "front_ankle": 14.2287,
+        "back_hip": 4.1146,
+        "back_knee": -22.1137,
+        "back_ankle": 19.6623,
+        "front_shoulder": -26.692,
+        "front_elbow": -109.2936,
+        "front_wrist": 14.8129,
+        "back_shoulder": -237.0154,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.5832
+      }
+    },
+    {
+      "timeMs": 2300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.1216,
+        "y": 0.5813
+      },
+      "pose": {
+        "body": -14.8019,
+        "head": -0.2233,
+        "front_hip": -12.7074,
+        "front_knee": 8.4745,
+        "front_ankle": 14.2715,
+        "back_hip": 4.1133,
+        "back_knee": -22.1107,
+        "back_ankle": 19.4247,
+        "front_shoulder": -26.0302,
+        "front_elbow": -110.2371,
+        "front_wrist": 14.9227,
+        "back_shoulder": -237.0166,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.5476
+      }
+    },
+    {
+      "timeMs": 2333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.1279,
+        "y": 0.5642
+      },
+      "pose": {
+        "body": -14.8006,
+        "head": -0.2152,
+        "front_hip": -12.7075,
+        "front_knee": 8.4735,
+        "front_ankle": 14.4015,
+        "back_hip": 4.1105,
+        "back_knee": -22.1041,
+        "back_ankle": 19.187,
+        "front_shoulder": -25.0956,
+        "front_elbow": -111.3296,
+        "front_wrist": 15.0544,
+        "back_shoulder": -237.1615,
+        "back_elbow": 154.5188,
+        "back_wrist": -103.3258
+      }
+    },
+    {
+      "timeMs": 2367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.148,
+        "y": 0.5524
+      },
+      "pose": {
+        "body": -14.7921,
+        "head": -0.1834,
+        "front_hip": -12.7086,
+        "front_knee": 8.4665,
+        "front_ankle": 14.5927,
+        "back_hip": 4.0847,
+        "back_knee": -22.0435,
+        "back_ankle": 18.8712,
+        "front_shoulder": -24.0151,
+        "front_elbow": -112.4014,
+        "front_wrist": 15.1504,
+        "back_shoulder": -237.6259,
+        "back_elbow": 154.5188,
+        "back_wrist": -102.7622
+      }
+    },
+    {
+      "timeMs": 2400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.1961,
+        "y": 0.5599
+      },
+      "pose": {
+        "body": -14.7625,
+        "head": -0.0945,
+        "front_hip": -12.7166,
+        "front_knee": 8.4391,
+        "front_ankle": 14.854,
+        "back_hip": 3.9627,
+        "back_knee": -21.7542,
+        "back_ankle": 18.3896,
+        "front_shoulder": -22.9622,
+        "front_elbow": -113.3359,
+        "front_wrist": 15.1292,
+        "back_shoulder": -238.6488,
+        "back_elbow": 154.5188,
+        "back_wrist": -101.6888
+      }
+    },
+    {
+      "timeMs": 2433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.2801,
+        "y": 0.6028
+      },
+      "pose": {
+        "body": -14.6975,
+        "head": 0.0802,
+        "front_hip": -12.7488,
+        "front_knee": 8.3928,
+        "front_ankle": 15.2241,
+        "back_hip": 3.6448,
+        "back_knee": -20.9934,
+        "back_ankle": 17.693,
+        "front_shoulder": -22.0694,
+        "front_elbow": -114.071,
+        "front_wrist": 14.9709,
+        "back_shoulder": -240.5035,
+        "back_elbow": 154.5188,
+        "back_wrist": -99.8874
+      }
+    },
+    {
+      "timeMs": 2467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.3895,
+        "y": 0.6786
+      },
+      "pose": {
+        "body": -14.6089,
+        "head": 0.329,
+        "front_hip": -12.8285,
+        "front_knee": 8.3844,
+        "front_ankle": 15.6925,
+        "back_hip": 3.1623,
+        "back_knee": -19.8242,
+        "back_ankle": 16.9241,
+        "front_shoulder": -21.3632,
+        "front_elbow": -114.5666,
+        "front_wrist": 14.6454,
+        "back_shoulder": -243.4041,
+        "back_elbow": 154.5188,
+        "back_wrist": -97.1461
+      }
+    },
+    {
+      "timeMs": 2500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.4995,
+        "y": 0.7647
+      },
+      "pose": {
+        "body": -14.5397,
+        "head": 0.6007,
+        "front_hip": -12.9621,
+        "front_knee": 8.4864,
+        "front_ankle": 16.1686,
+        "back_hip": 2.7173,
+        "back_knee": -18.7316,
+        "back_ankle": 16.4221,
+        "front_shoulder": -20.7565,
+        "front_elbow": -114.8063,
+        "front_wrist": 14.0604,
+        "back_shoulder": -247.4068,
+        "back_elbow": 154.5188,
+        "back_wrist": -93.3942
+      }
+    },
+    {
+      "timeMs": 2533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.5936,
+        "y": 0.8418
+      },
+      "pose": {
+        "body": -14.5262,
+        "head": 0.8518,
+        "front_hip": -13.1336,
+        "front_knee": 8.7053,
+        "front_ankle": 16.5563,
+        "back_hip": 2.4482,
+        "back_knee": -18.0693,
+        "back_ankle": 16.3942,
+        "front_shoulder": -20.112,
+        "front_elbow": -114.8258,
+        "front_wrist": 13.1373,
+        "back_shoulder": -252.329,
+        "back_elbow": 154.5188,
+        "back_wrist": -88.7901
+      }
+    },
+    {
+      "timeMs": 2567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.6746,
+        "y": 0.9083
+      },
+      "pose": {
+        "body": -14.5639,
+        "head": 1.0748,
+        "front_hip": -13.3237,
+        "front_knee": 8.9889,
+        "front_ankle": 16.8159,
+        "back_hip": 2.3053,
+        "back_knee": -17.7428,
+        "back_ankle": 16.7476,
+        "front_shoulder": -19.3483,
+        "front_elbow": -114.711,
+        "front_wrist": 11.9692,
+        "back_shoulder": -257.7611,
+        "back_elbow": 154.5188,
+        "back_wrist": -83.6539
+      }
+    },
+    {
+      "timeMs": 2600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.7533,
+        "y": 0.9694
+      },
+      "pose": {
+        "body": -14.6217,
+        "head": 1.2793,
+        "front_hip": -13.5134,
+        "front_knee": 9.2819,
+        "front_ankle": 16.972,
+        "back_hip": 2.1905,
+        "back_knee": -17.5244,
+        "back_ankle": 17.2709,
+        "front_shoulder": -18.5041,
+        "front_elbow": -114.5566,
+        "front_wrist": 10.8456,
+        "back_shoulder": -263.2777,
+        "back_elbow": 154.5188,
+        "back_wrist": -78.2757
+      }
+    },
+    {
+      "timeMs": 2633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.8316,
+        "y": 1.0254
+      },
+      "pose": {
+        "body": -14.6719,
+        "head": 1.4693,
+        "front_hip": -13.6822,
+        "front_knee": 9.5453,
+        "front_ankle": 17.1004,
+        "back_hip": 2.056,
+        "back_knee": -17.287,
+        "back_ankle": 17.7593,
+        "front_shoulder": -17.6912,
+        "front_elbow": -114.4286,
+        "front_wrist": 10.0455,
+        "back_shoulder": -268.7123,
+        "back_elbow": 154.5188,
+        "back_wrist": -72.7899
+      }
+    },
+    {
+      "timeMs": 2667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.9015,
+        "y": 1.0711
+      },
+      "pose": {
+        "body": -14.7037,
+        "head": 1.6428,
+        "front_hip": -13.8144,
+        "front_knee": 9.7535,
+        "front_ankle": 17.2827,
+        "back_hip": 1.8943,
+        "back_knee": -16.9926,
+        "back_ankle": 18.0406,
+        "front_shoulder": -16.9836,
+        "front_elbow": -114.3602,
+        "front_wrist": 9.6605,
+        "back_shoulder": -274.1829,
+        "back_elbow": 154.5188,
+        "back_wrist": -67.1988
+      }
+    },
+    {
+      "timeMs": 2700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.9552,
+        "y": 1.1011
+      },
+      "pose": {
+        "body": -14.7189,
+        "head": 1.799,
+        "front_hip": -13.9053,
+        "front_knee": 9.8921,
+        "front_ankle": 17.5445,
+        "back_hip": 1.7173,
+        "back_knee": -16.6577,
+        "back_ankle": 18.0393,
+        "front_shoulder": -16.3714,
+        "front_elbow": -114.3642,
+        "front_wrist": 9.5995,
+        "back_shoulder": -279.8222,
+        "back_elbow": 154.5188,
+        "back_wrist": -61.4807
+      }
+    },
+    {
+      "timeMs": 2733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.9952,
+        "y": 1.1145
+      },
+      "pose": {
+        "body": -14.7179,
+        "head": 1.9386,
+        "front_hip": -13.9646,
+        "front_knee": 9.9559,
+        "front_ankle": 17.8372,
+        "back_hip": 1.5399,
+        "back_knee": -16.3242,
+        "back_ankle": 17.8098,
+        "front_shoulder": -15.8194,
+        "front_elbow": -114.4405,
+        "front_wrist": 9.6704,
+        "back_shoulder": -285.5263,
+        "back_elbow": 154.5188,
+        "back_wrist": -55.7309
+      }
+    },
+    {
+      "timeMs": 2767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.0355,
+        "y": 1.1144
+      },
+      "pose": {
+        "body": -14.6874,
+        "head": 2.0625,
+        "front_hip": -14.0146,
+        "front_knee": 9.9458,
+        "front_ankle": 18.0816,
+        "back_hip": 1.367,
+        "back_knee": -16.0279,
+        "back_ankle": 17.4751,
+        "front_shoulder": -15.3208,
+        "front_elbow": -114.5861,
+        "front_wrist": 9.6953,
+        "back_shoulder": -290.9943,
+        "back_elbow": 154.5188,
+        "back_wrist": -50.2086
+      }
+    },
+    {
+      "timeMs": 2800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.096,
+        "y": 1.1063
+      },
+      "pose": {
+        "body": -14.5998,
+        "head": 2.1713,
+        "front_hip": -14.081,
+        "front_knee": 9.8672,
+        "front_ankle": 18.222,
+        "back_hip": 1.1881,
+        "back_knee": -15.7729,
+        "back_ankle": 17.1413,
+        "front_shoulder": -14.8767,
+        "front_elbow": -114.8067,
+        "front_wrist": 9.6072,
+        "back_shoulder": -295.9693,
+        "back_elbow": 154.5188,
+        "back_wrist": -45.215
+      }
+    },
+    {
+      "timeMs": 2833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.1945,
+        "y": 1.0974
+      },
+      "pose": {
+        "body": -14.4254,
+        "head": 2.2664,
+        "front_hip": -14.1811,
+        "front_knee": 9.7322,
+        "front_ankle": 18.2369,
+        "back_hip": 0.9809,
+        "back_knee": -15.525,
+        "back_ankle": 16.8722,
+        "front_shoulder": -14.4767,
+        "front_elbow": -115.1065,
+        "front_wrist": 9.4309,
+        "back_shoulder": -300.4144,
+        "back_elbow": 154.5188,
+        "back_wrist": -40.9006
+      }
+    },
+    {
+      "timeMs": 2867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.3424,
+        "y": 1.0955
+      },
+      "pose": {
+        "body": -14.1444,
+        "head": 2.3525,
+        "front_hip": -14.317,
+        "front_knee": 9.559,
+        "front_ankle": 18.1192,
+        "back_hip": 0.7217,
+        "back_knee": -15.2224,
+        "back_ankle": 16.702,
+        "front_shoulder": -14.1373,
+        "front_elbow": -115.4576,
+        "front_wrist": 9.1878,
+        "back_shoulder": -304.5155,
+        "back_elbow": 154.5188,
+        "back_wrist": -37.1072
+      }
+    },
+    {
+      "timeMs": 2900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.5449,
+        "y": 1.1048
+      },
+      "pose": {
+        "body": -13.7436,
+        "head": 2.4404,
+        "front_hip": -14.4853,
+        "front_knee": 9.358,
+        "front_ankle": 17.8972,
+        "back_hip": 0.3776,
+        "back_knee": -14.7845,
+        "back_ankle": 16.6126,
+        "front_shoulder": -13.9086,
+        "front_elbow": -115.8032,
+        "front_wrist": 8.8559,
+        "back_shoulder": -308.5511,
+        "back_elbow": 154.5188,
+        "back_wrist": -33.4392
+      }
+    },
+    {
+      "timeMs": 2933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.7991,
+        "y": 1.1199
+      },
+      "pose": {
+        "body": -13.2131,
+        "head": 2.5439,
+        "front_hip": -14.6956,
+        "front_knee": 9.1003,
+        "front_ankle": 17.713,
+        "back_hip": -0.1173,
+        "back_knee": -14.1244,
+        "back_ankle": 16.5082,
+        "front_shoulder": -13.7719,
+        "front_elbow": -116.1167,
+        "front_wrist": 8.4255,
+        "back_shoulder": -312.676,
+        "back_elbow": 154.5188,
+        "back_wrist": -29.607
+      }
+    },
+    {
+      "timeMs": 2967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.0819,
+        "y": 1.1255
+      },
+      "pose": {
+        "body": -12.5978,
+        "head": 2.6652,
+        "front_hip": -14.9496,
+        "front_knee": 8.7543,
+        "front_ankle": 17.7692,
+        "back_hip": -0.7806,
+        "back_knee": -13.2723,
+        "back_ankle": 16.2693,
+        "front_shoulder": -13.5488,
+        "front_elbow": -116.4387,
+        "front_wrist": 7.9267,
+        "back_shoulder": -316.7714,
+        "back_elbow": 154.5188,
+        "back_wrist": -25.6679
+      }
+    },
+    {
+      "timeMs": 3000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.3449,
+        "y": 1.1077
+      },
+      "pose": {
+        "body": -12.0382,
+        "head": 2.7834,
+        "front_hip": -15.1911,
+        "front_knee": 8.392,
+        "front_ankle": 18.0968,
+        "back_hip": -1.4381,
+        "back_knee": -12.4901,
+        "back_ankle": 15.8344,
+        "front_shoulder": -13.0006,
+        "front_elbow": -116.8206,
+        "front_wrist": 7.3287,
+        "back_shoulder": -320.5434,
+        "back_elbow": 154.5186,
+        "back_wrist": -21.9023
+      }
+    },
+    {
+      "timeMs": 3033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.5386,
+        "y": 1.0672
+      },
+      "pose": {
+        "body": -11.6724,
+        "head": 2.8698,
+        "front_hip": -15.3454,
+        "front_knee": 8.1455,
+        "front_ankle": 18.5237,
+        "back_hip": -1.8601,
+        "back_knee": -12.0293,
+        "back_ankle": 15.2177,
+        "front_shoulder": -12.0467,
+        "front_elbow": -117.2399,
+        "front_wrist": 6.4865,
+        "back_shoulder": -323.7946,
+        "back_elbow": 154.5149,
+        "back_wrist": -18.5169
+      }
+    },
+    {
+      "timeMs": 3067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.6474,
+        "y": 1.0195
+      },
+      "pose": {
+        "body": -11.5098,
+        "head": 2.9149,
+        "front_hip": -15.4054,
+        "front_knee": 8.0462,
+        "front_ankle": 18.8876,
+        "back_hip": -2.0225,
+        "back_knee": -11.8656,
+        "back_ankle": 14.5412,
+        "front_shoulder": -10.8285,
+        "front_elbow": -117.6054,
+        "front_wrist": 5.3304,
+        "back_shoulder": -326.5973,
+        "back_elbow": 154.4815,
+        "back_wrist": -15.4859
+      }
+    },
+    {
+      "timeMs": 3100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.6929,
+        "y": 0.9848
+      },
+      "pose": {
+        "body": -11.4626,
+        "head": 2.9313,
+        "front_hip": -15.4184,
+        "front_knee": 8.0243,
+        "front_ankle": 19.1221,
+        "back_hip": -2.0571,
+        "back_knee": -11.8328,
+        "back_ankle": 14.0409,
+        "front_shoulder": -9.5486,
+        "front_elbow": -117.8441,
+        "front_wrist": 4.0226,
+        "back_shoulder": -329.2269,
+        "back_elbow": 154.3213,
+        "back_wrist": -12.6015
+      }
+    },
+    {
+      "timeMs": 3133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7067,
+        "y": 0.978
+      },
+      "pose": {
+        "body": -11.454,
+        "head": 2.9353,
+        "front_hip": -15.4198,
+        "front_knee": 8.0219,
+        "front_ankle": 19.2275,
+        "back_hip": -2.0608,
+        "back_knee": -11.8294,
+        "back_ankle": 13.9411,
+        "front_shoulder": -8.3185,
+        "front_elbow": -117.9516,
+        "front_wrist": 2.8026,
+        "back_shoulder": -331.9177,
+        "back_elbow": 153.8741,
+        "back_wrist": -9.6511
+      }
+    },
+    {
+      "timeMs": 3167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7097,
+        "y": 1.0019
+      },
+      "pose": {
+        "body": -11.4531,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 19.2846,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 14.2991,
+        "front_shoulder": -7.1793,
+        "front_elbow": -117.9626,
+        "front_wrist": 1.7822,
+        "back_shoulder": -334.6298,
+        "back_elbow": 153.0747,
+        "back_wrist": -6.559
+      }
+    },
+    {
+      "timeMs": 3200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.0452
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 19.4099,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 14.9456,
+        "front_shoulder": -6.1893,
+        "front_elbow": -117.8983,
+        "front_wrist": 0.9626,
+        "back_shoulder": -337.0723,
+        "back_elbow": 152.034,
+        "back_wrist": -3.3686
+      }
+    },
+    {
+      "timeMs": 3233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.0895
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 19.6413,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 15.5818,
+        "front_shoulder": -5.4367,
+        "front_elbow": -117.7504,
+        "front_wrist": 0.384,
+        "back_shoulder": -338.9894,
+        "back_elbow": 150.8737,
+        "back_wrist": -0.1764
+      }
+    },
+    {
+      "timeMs": 3267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.1215
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 19.8924,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 15.9938,
+        "front_shoulder": -4.983,
+        "front_elbow": -117.5065,
+        "front_wrist": 0.1365,
+        "back_shoulder": -340.37,
+        "back_elbow": 149.6286,
+        "back_wrist": 2.8226
+      }
+    },
+    {
+      "timeMs": 3300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.1406
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 20.0212,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 16.1944,
+        "front_shoulder": -4.8175,
+        "front_elbow": -117.1813,
+        "front_wrist": 0.1807,
+        "back_shoulder": -341.3526,
+        "back_elbow": 148.333,
+        "back_wrist": 5.2925
+      }
+    },
+    {
+      "timeMs": 3333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.1554
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 19.9316,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 16.3494,
+        "front_shoulder": -4.8659,
+        "front_elbow": -116.8167,
+        "front_wrist": 0.2674,
+        "back_shoulder": -342.0168,
+        "back_elbow": 147.1227,
+        "back_wrist": 6.9824
+      }
+    },
+    {
+      "timeMs": 3367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.173
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 19.6258,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 16.585,
+        "front_shoulder": -5.0517,
+        "front_elbow": -116.4482,
+        "front_wrist": 0.1702,
+        "back_shoulder": -342.3418,
+        "back_elbow": 146.2109,
+        "back_wrist": 7.9592
+      }
+    },
+    {
+      "timeMs": 3400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.193
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 19.1956,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 16.8806,
+        "front_shoulder": -5.3601,
+        "front_elbow": -116.0728,
+        "front_wrist": -0.0634,
+        "back_shoulder": -342.3138,
+        "back_elbow": 145.7452,
+        "back_wrist": 8.3644
+      }
+    },
+    {
+      "timeMs": 3433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.2093
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 18.7717,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 17.1214,
+        "front_shoulder": -5.8353,
+        "front_elbow": -115.6664,
+        "front_wrist": -0.2296,
+        "back_shoulder": -341.9847,
+        "back_elbow": 145.6959,
+        "back_wrist": 8.1616
+      }
+    },
+    {
+      "timeMs": 3467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.2168
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 18.4604,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 17.221,
+        "front_shoulder": -6.5018,
+        "front_elbow": -115.2364,
+        "front_wrist": -0.2115,
+        "back_shoulder": -341.4045,
+        "back_elbow": 145.8932,
+        "back_wrist": 7.3599
+      }
+    },
+    {
+      "timeMs": 3500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.2141
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 18.3038,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 17.1781,
+        "front_shoulder": -7.2921,
+        "front_elbow": -114.8446,
+        "front_wrist": 0.0174,
+        "back_shoulder": -340.5253,
+        "back_elbow": 146.1556,
+        "back_wrist": 6.1183
+      }
+    },
+    {
+      "timeMs": 3533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.202
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 18.2803,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 17.0239,
+        "front_shoulder": -8.0592,
+        "front_elbow": -114.5641,
+        "front_wrist": 0.4651,
+        "back_shoulder": -339.2344,
+        "back_elbow": 146.3807,
+        "back_wrist": 4.4879
+      }
+    },
+    {
+      "timeMs": 3567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.1791
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 18.331,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 16.7425,
+        "front_shoulder": -8.6612,
+        "front_elbow": -114.4206,
+        "front_wrist": 1.0662,
+        "back_shoulder": -337.5299,
+        "back_elbow": 146.5399,
+        "back_wrist": 2.4113
+      }
+    },
+    {
+      "timeMs": 3600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.1423
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 18.3862,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 16.2684,
+        "front_shoulder": -9.047,
+        "front_elbow": -114.3842,
+        "front_wrist": 1.6211,
+        "back_shoulder": -335.6358,
+        "back_elbow": 146.6316,
+        "back_wrist": 0.0334
+      }
+    },
+    {
+      "timeMs": 3633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.0916
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 18.3779,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 15.5774,
+        "front_shoulder": -9.2883,
+        "front_elbow": -114.4007,
+        "front_wrist": 1.9502,
+        "back_shoulder": -333.863,
+        "back_elbow": 146.6621,
+        "back_wrist": -2.2973
+      }
+    },
+    {
+      "timeMs": 3667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 1.0343
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 18.2414,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 14.7734,
+        "front_shoulder": -9.5403,
+        "front_elbow": -114.4141,
+        "front_wrist": 2.1247,
+        "back_shoulder": -332.3327,
+        "back_elbow": 146.6505,
+        "back_wrist": -4.402
+      }
+    },
+    {
+      "timeMs": 3700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 0.9845
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 17.9195,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 14.0647,
+        "front_shoulder": -9.9479,
+        "front_elbow": -114.3682,
+        "front_wrist": 2.3494,
+        "back_shoulder": -330.8767,
+        "back_elbow": 146.6301,
+        "back_wrist": -6.4484
+      }
+    },
+    {
+      "timeMs": 3733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 0.9551
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 17.382,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 13.6383,
+        "front_shoulder": -10.5528,
+        "front_elbow": -114.2224,
+        "front_wrist": 2.6339,
+        "back_shoulder": -329.226,
+        "back_elbow": 146.637,
+        "back_wrist": -8.7094
+      }
+    },
+    {
+      "timeMs": 3767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7102,
+        "y": 0.9481
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 16.6544,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 13.5545,
+        "front_shoulder": -11.2633,
+        "front_elbow": -113.994,
+        "front_wrist": 2.8156,
+        "back_shoulder": -327.27,
+        "back_elbow": 146.6883,
+        "back_wrist": -11.25
+      }
+    },
+    {
+      "timeMs": 3800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7105,
+        "y": 0.9595
+      },
+      "pose": {
+        "body": -11.453,
+        "head": 2.936,
+        "front_hip": -15.4199,
+        "front_knee": 8.0218,
+        "front_ankle": 15.834,
+        "back_hip": -2.061,
+        "back_knee": -11.8292,
+        "back_ankle": 13.754,
+        "front_shoulder": -11.9168,
+        "front_elbow": -113.7745,
+        "front_wrist": 2.8576,
+        "back_shoulder": -325.1233,
+        "back_elbow": 146.7598,
+        "back_wrist": -13.8727
+      }
+    },
+    {
+      "timeMs": 3833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7125,
+        "y": 0.9854
+      },
+      "pose": {
+        "body": -11.4535,
+        "head": 2.9356,
+        "front_hip": -15.42,
+        "front_knee": 8.0216,
+        "front_ankle": 15.0596,
+        "back_hip": -2.061,
+        "back_knee": -11.8293,
+        "back_ankle": 14.1396,
+        "front_shoulder": -12.4009,
+        "front_elbow": -113.6702,
+        "front_wrist": 2.8598,
+        "back_shoulder": -322.9971,
+        "back_elbow": 146.7875,
+        "back_wrist": -16.2846
+      }
+    },
+    {
+      "timeMs": 3867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7211,
+        "y": 1.0188
+      },
+      "pose": {
+        "body": -11.4581,
+        "head": 2.9331,
+        "front_hip": -15.4218,
+        "front_knee": 8.018,
+        "front_ankle": 14.4366,
+        "back_hip": -2.0613,
+        "back_knee": -11.8316,
+        "back_ankle": 14.624,
+        "front_shoulder": -12.7392,
+        "front_elbow": -113.7062,
+        "front_wrist": 2.8592,
+        "back_shoulder": -321.0632,
+        "back_elbow": 146.7114,
+        "back_wrist": -18.2806
+      }
+    },
+    {
+      "timeMs": 3900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7481,
+        "y": 1.0478
+      },
+      "pose": {
+        "body": -11.4817,
+        "head": 2.9226,
+        "front_hip": -15.4374,
+        "front_knee": 7.9838,
+        "front_ankle": 13.9782,
+        "back_hip": -2.0636,
+        "back_knee": -11.8518,
+        "back_ankle": 15.1154,
+        "front_shoulder": -13.0552,
+        "front_elbow": -113.7992,
+        "front_wrist": 2.8941,
+        "back_shoulder": -319.4172,
+        "back_elbow": 146.5214,
+        "back_wrist": -19.7962
+      }
+    },
+    {
+      "timeMs": 3933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.8089,
+        "y": 1.0572
+      },
+      "pose": {
+        "body": -11.5581,
+        "head": 2.8924,
+        "front_hip": -15.5033,
+        "front_knee": 7.8175,
+        "front_ankle": 13.65,
+        "back_hip": -2.0755,
+        "back_knee": -11.9396,
+        "back_ankle": 15.5183,
+        "front_shoulder": -13.4402,
+        "front_elbow": -113.8397,
+        "front_wrist": 3.1335,
+        "back_shoulder": -318.1037,
+        "back_elbow": 146.2544,
+        "back_wrist": -20.8494
+      }
+    },
+    {
+      "timeMs": 3967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.9082,
+        "y": 1.0361
+      },
+      "pose": {
+        "body": -11.7172,
+        "head": 2.8306,
+        "front_hip": -15.6473,
+        "front_knee": 7.3665,
+        "front_ankle": 13.4181,
+        "back_hip": -2.1098,
+        "back_knee": -12.1413,
+        "back_ankle": 15.7588,
+        "front_shoulder": -13.8582,
+        "front_elbow": -113.7937,
+        "front_wrist": 3.6805,
+        "back_shoulder": -317.1169,
+        "back_elbow": 145.9533,
+        "back_wrist": -21.5241
+      }
+    },
+    {
+      "timeMs": 4000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 13.0273,
+        "y": 0.9888
+      },
+      "pose": {
+        "body": -11.9429,
+        "head": 2.7347,
+        "front_hip": -15.8164,
+        "front_knee": 6.6362,
+        "front_ankle": 13.1569,
+        "back_hip": -2.1689,
+        "back_knee": -12.4015,
+        "back_ankle": 15.7773,
+        "front_shoulder": -14.1902,
+        "front_elbow": -113.704,
+        "front_wrist": 4.3721,
+        "back_shoulder": -316.3091,
+        "back_elbow": 145.6341,
+        "back_wrist": -22.0548
+      }
+    },
+    {
+      "timeMs": 4033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 13.1316,
+        "y": 0.9343
+      },
+      "pose": {
+        "body": -12.1799,
+        "head": 2.6113,
+        "front_hip": -15.9176,
+        "front_knee": 5.8885,
+        "front_ankle": 12.7028,
+        "back_hip": -2.2276,
+        "back_knee": -12.5984,
+        "back_ankle": 15.5741,
+        "front_shoulder": -14.3733,
+        "front_elbow": -113.594,
+        "front_wrist": 4.9483,
+        "back_shoulder": -315.3021,
+        "back_elbow": 145.2874,
+        "back_wrist": -22.8634
+      }
+    },
+    {
+      "timeMs": 4067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 13.1944,
+        "y": 0.8925
+      },
+      "pose": {
+        "body": -12.3995,
+        "head": 2.4622,
+        "front_hip": -15.9351,
+        "front_knee": 5.362,
+        "front_ankle": 12.1366,
+        "back_hip": -2.2506,
+        "back_knee": -12.6954,
+        "back_ankle": 15.2823,
+        "front_shoulder": -14.5012,
+        "front_elbow": -113.3955,
+        "front_wrist": 5.3248,
+        "back_shoulder": -313.6065,
+        "back_elbow": 144.9012,
+        "back_wrist": -24.3878
+      }
+    },
+    {
+      "timeMs": 4100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 13.209,
+        "y": 0.8732
+      },
+      "pose": {
+        "body": -12.6296,
+        "head": 2.2816,
+        "front_hip": -15.9242,
+        "front_knee": 5.0688,
+        "front_ankle": 11.7043,
+        "back_hip": -2.2231,
+        "back_knee": -12.7407,
+        "back_ankle": 15.0723,
+        "front_shoulder": -14.8032,
+        "front_elbow": -112.9737,
+        "front_wrist": 5.6384,
+        "back_shoulder": -310.9173,
+        "back_elbow": 144.4905,
+        "back_wrist": -26.8513
+      }
+    },
+    {
+      "timeMs": 4133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 13.1823,
+        "y": 0.8772
+      },
+      "pose": {
+        "body": -12.9212,
+        "head": 2.0702,
+        "front_hip": -15.9271,
+        "front_knee": 4.9275,
+        "front_ankle": 11.4189,
+        "back_hip": -2.1625,
+        "back_knee": -12.7437,
+        "back_ankle": 14.9934,
+        "front_shoulder": -15.5252,
+        "front_elbow": -112.2085,
+        "front_wrist": 6.0946,
+        "back_shoulder": -307.2784,
+        "back_elbow": 144.1205,
+        "back_wrist": -30.2048
+      }
+    },
+    {
+      "timeMs": 4167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 13.1254,
+        "y": 0.901
+      },
+      "pose": {
+        "body": -13.312,
+        "head": 1.8458,
+        "front_hip": -15.9515,
+        "front_knee": 4.8644,
+        "front_ankle": 11.0364,
+        "back_hip": -2.1123,
+        "back_knee": -12.6436,
+        "back_ankle": 14.9708,
+        "front_shoulder": -16.7998,
+        "front_elbow": -111.0675,
+        "front_wrist": 6.7747,
+        "back_shoulder": -302.9798,
+        "back_elbow": 143.8982,
+        "back_wrist": -34.2108
+      }
+    },
+    {
+      "timeMs": 4200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 13.0493,
+        "y": 0.9387
+      },
+      "pose": {
+        "body": -13.8123,
+        "head": 1.6365,
+        "front_hip": -15.9914,
+        "front_knee": 4.807,
+        "front_ankle": 10.3798,
+        "back_hip": -2.1228,
+        "back_knee": -12.3635,
+        "back_ankle": 14.8825,
+        "front_shoulder": -18.5853,
+        "front_elbow": -109.6426,
+        "front_wrist": 7.5926,
+        "back_shoulder": -298.362,
+        "back_elbow": 143.9024,
+        "back_wrist": -38.5443
+      }
+    },
+    {
+      "timeMs": 4233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.9654,
+        "y": 0.9824
+      },
+      "pose": {
+        "body": -14.4014,
+        "head": 1.4666,
+        "front_hip": -16.0417,
+        "front_knee": 4.6934,
+        "front_ankle": 9.5668,
+        "back_hip": -2.2219,
+        "back_knee": -11.8688,
+        "back_ankle": 14.6192,
+        "front_shoulder": -20.6913,
+        "front_elbow": -108.1319,
+        "front_wrist": 8.4588,
+        "back_shoulder": -293.7203,
+        "back_elbow": 144.0808,
+        "back_wrist": -42.846
+      }
+    },
+    {
+      "timeMs": 4267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.885,
+        "y": 1.0255
+      },
+      "pose": {
+        "body": -15.0354,
+        "head": 1.3468,
+        "front_hip": -16.1059,
+        "front_knee": 4.4981,
+        "front_ankle": 8.9218,
+        "back_hip": -2.3978,
+        "back_knee": -11.1985,
+        "back_ankle": 14.1475,
+        "front_shoulder": -22.8537,
+        "front_elbow": -106.7548,
+        "front_wrist": 9.4011,
+        "back_shoulder": -289.3341,
+        "back_elbow": 144.1999,
+        "back_wrist": -46.678
+      }
+    },
+    {
+      "timeMs": 4300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.8153,
+        "y": 1.0664
+      },
+      "pose": {
+        "body": -15.6696,
+        "head": 1.2733,
+        "front_hip": -16.1972,
+        "front_knee": 4.2449,
+        "front_ankle": 8.6603,
+        "back_hip": -2.6024,
+        "back_knee": -10.4572,
+        "back_ankle": 13.5615,
+        "front_shoulder": -24.8374,
+        "front_elbow": -105.6405,
+        "front_wrist": 10.464,
+        "back_shoulder": -285.5245,
+        "back_elbow": 143.9093,
+        "back_wrist": -49.4891
+      }
+    },
+    {
+      "timeMs": 4333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.7535,
+        "y": 1.1091
+      },
+      "pose": {
+        "body": -16.2843,
+        "head": 1.2344,
+        "front_hip": -16.3351,
+        "front_knee": 3.9972,
+        "front_ankle": 8.6584,
+        "back_hip": -2.7723,
+        "back_knee": -9.7762,
+        "back_ankle": 13.0625,
+        "front_shoulder": -26.5568,
+        "front_elbow": -104.7477,
+        "front_wrist": 11.6123,
+        "back_shoulder": -282.6119,
+        "back_elbow": 142.8891,
+        "back_wrist": -50.7371
+      }
+    },
+    {
+      "timeMs": 4367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.6845,
+        "y": 1.16
+      },
+      "pose": {
+        "body": -16.896,
+        "head": 1.2177,
+        "front_hip": -16.5373,
+        "front_knee": 3.834,
+        "front_ankle": 8.5603,
+        "back_hip": -2.8521,
+        "back_knee": -9.2665,
+        "back_ankle": 12.8558,
+        "front_shoulder": -28.1619,
+        "front_elbow": -103.8594,
+        "front_wrist": 12.7703,
+        "back_shoulder": -280.7335,
+        "back_elbow": 140.941,
+        "back_wrist": -50.106
+      }
+    },
+    {
+      "timeMs": 4400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.5858,
+        "y": 1.2211
+      },
+      "pose": {
+        "body": -17.5468,
+        "head": 1.2131,
+        "front_hip": -16.8121,
+        "front_knee": 3.8167,
+        "front_ankle": 8.1302,
+        "back_hip": -2.8117,
+        "back_knee": -8.9858,
+        "back_ankle": 13.0195,
+        "front_shoulder": -29.9908,
+        "front_elbow": -102.6678,
+        "front_wrist": 13.8778,
+        "back_shoulder": -279.668,
+        "back_elbow": 137.9332,
+        "back_wrist": -47.6496
+      }
+    },
+    {
+      "timeMs": 4433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.4395,
+        "y": 1.286
+      },
+      "pose": {
+        "body": -18.2762,
+        "head": 1.2123,
+        "front_hip": -17.15,
+        "front_knee": 3.9613,
+        "front_ankle": 7.4791,
+        "back_hip": -2.653,
+        "back_knee": -8.9265,
+        "back_ankle": 13.4422,
+        "front_shoulder": -32.3457,
+        "front_elbow": -100.9334,
+        "front_wrist": 14.9488,
+        "back_shoulder": -278.8916,
+        "back_elbow": 133.7517,
+        "back_wrist": -43.7778
+      }
+    },
+    {
+      "timeMs": 4467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.2439,
+        "y": 1.3435
+      },
+      "pose": {
+        "body": -19.0919,
+        "head": 1.2055,
+        "front_hip": -17.5229,
+        "front_knee": 4.2277,
+        "front_ankle": 6.924,
+        "back_hip": -2.4097,
+        "back_knee": -9.0232,
+        "back_ankle": 13.8853,
+        "front_shoulder": -35.2761,
+        "front_elbow": -98.6059,
+        "front_wrist": 16.0873,
+        "back_shoulder": -277.8463,
+        "back_elbow": 128.4309,
+        "back_wrist": -39.1293
+      }
+    },
+    {
+      "timeMs": 4500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 12.0186,
+        "y": 1.384
+      },
+      "pose": {
+        "body": -19.9566,
+        "head": 1.1808,
+        "front_hip": -17.8973,
+        "front_knee": 4.5437,
+        "front_ankle": 6.6604,
+        "back_hip": -2.1368,
+        "back_knee": -9.1758,
+        "back_ankle": 14.1245,
+        "front_shoulder": -38.6324,
+        "front_elbow": -95.7642,
+        "front_wrist": 17.3626,
+        "back_shoulder": -276.224,
+        "back_elbow": 122.3847,
+        "back_wrist": -34.4527
+      }
+    },
+    {
+      "timeMs": 4533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.7983,
+        "y": 1.4056
+      },
+      "pose": {
+        "body": -20.7998,
+        "head": 1.1265,
+        "front_hip": -18.2588,
+        "front_knee": 4.8543,
+        "front_ankle": 6.6252,
+        "back_hip": -1.8923,
+        "back_knee": -9.2822,
+        "back_ankle": 14.0604,
+        "front_shoulder": -42.226,
+        "front_elbow": -92.5301,
+        "front_wrist": 18.6722,
+        "back_shoulder": -274.0906,
+        "back_elbow": 116.4563,
+        "back_wrist": -30.4945
+      }
+    },
+    {
+      "timeMs": 4567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.6159,
+        "y": 1.414
+      },
+      "pose": {
+        "body": -21.5503,
+        "head": 1.0367,
+        "front_hip": -18.6241,
+        "front_knee": 5.153,
+        "front_ankle": 6.6438,
+        "back_hip": -1.7172,
+        "back_knee": -9.2711,
+        "back_ankle": 13.7374,
+        "front_shoulder": -45.8373,
+        "front_elbow": -89.1232,
+        "front_wrist": 19.7832,
+        "back_shoulder": -271.7716,
+        "back_elbow": 111.6141,
+        "back_wrist": -27.7894
+      }
+    },
+    {
+      "timeMs": 4600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.4864,
+        "y": 1.4182
+      },
+      "pose": {
+        "body": -22.1662,
+        "head": 0.9154,
+        "front_hip": -19.0224,
+        "front_knee": 5.4614,
+        "front_ankle": 6.6276,
+        "back_hip": -1.6251,
+        "back_knee": -9.1234,
+        "back_ankle": 13.2891,
+        "front_shoulder": -49.2676,
+        "front_elbow": -85.8163,
+        "front_wrist": 20.533,
+        "back_shoulder": -269.6023,
+        "back_elbow": 108.483,
+        "back_wrist": -26.4664
+      }
+    },
+    {
+      "timeMs": 4633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.404,
+        "y": 1.4254
+      },
+      "pose": {
+        "body": -22.6452,
+        "head": 0.7763,
+        "front_hip": -19.4587,
+        "front_knee": 5.7782,
+        "front_ankle": 6.6129,
+        "back_hip": -1.6058,
+        "back_knee": -8.8719,
+        "back_ankle": 12.8629,
+        "front_shoulder": -52.4166,
+        "front_elbow": -82.8091,
+        "front_wrist": 20.9597,
+        "back_shoulder": -267.7721,
+        "back_elbow": 107.097,
+        "back_wrist": -26.2821
+      }
+    },
+    {
+      "timeMs": 4667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.353,
+        "y": 1.4379
+      },
+      "pose": {
+        "body": -23.0098,
+        "head": 0.6356,
+        "front_hip": -19.8973,
+        "front_knee": 6.0569,
+        "front_ankle": 6.6696,
+        "back_hip": -1.637,
+        "back_knee": -8.5807,
+        "back_ankle": 12.564,
+        "front_shoulder": -55.2144,
+        "front_elbow": -80.2423,
+        "front_wrist": 21.2193,
+        "back_shoulder": -266.3588,
+        "back_elbow": 107.0264,
+        "back_wrist": -26.8238
+      }
+    },
+    {
+      "timeMs": 4700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.3203,
+        "y": 1.454
+      },
+      "pose": {
+        "body": -23.285,
+        "head": 0.5048,
+        "front_hip": -20.282,
+        "front_knee": 6.2381,
+        "front_ankle": 6.818,
+        "back_hip": -1.6943,
+        "back_knee": -8.3182,
+        "back_ankle": 12.4332,
+        "front_shoulder": -57.5465,
+        "front_elbow": -78.2512,
+        "front_wrist": 21.4413,
+        "back_shoulder": -265.4197,
+        "back_elbow": 107.6662,
+        "back_wrist": -27.6604
+      }
+    },
+    {
+      "timeMs": 4733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.3006,
+        "y": 1.4685
+      },
+      "pose": {
+        "body": -23.4861,
+        "head": 0.3864,
+        "front_hip": -20.5745,
+        "front_knee": 6.3021,
+        "front_ankle": 7.0249,
+        "back_hip": -1.7541,
+        "back_knee": -8.1389,
+        "back_ankle": 12.4486,
+        "front_shoulder": -59.3242,
+        "front_elbow": -76.8932,
+        "front_wrist": 21.6836,
+        "back_shoulder": -264.9963,
+        "back_elbow": 108.4384,
+        "back_wrist": -28.3914
+      }
+    },
+    {
+      "timeMs": 4767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2936,
+        "y": 1.4741
+      },
+      "pose": {
+        "body": -23.6207,
+        "head": 0.278,
+        "front_hip": -20.7749,
+        "front_knee": 6.2893,
+        "front_ankle": 7.2413,
+        "back_hip": -1.7962,
+        "back_knee": -8.0739,
+        "back_ankle": 12.5257,
+        "front_shoulder": -60.5821,
+        "front_elbow": -76.0492,
+        "front_wrist": 21.9284,
+        "back_shoulder": -265.0537,
+        "back_elbow": 108.8775,
+        "back_wrist": -28.6969
+      }
+    },
+    {
+      "timeMs": 4800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2984,
+        "y": 1.4629
+      },
+      "pose": {
+        "body": -23.6977,
+        "head": 0.1787,
+        "front_hip": -20.9112,
+        "front_knee": 6.2734,
+        "front_ankle": 7.4293,
+        "back_hip": -1.8094,
+        "back_knee": -8.1221,
+        "back_ankle": 12.5201,
+        "front_shoulder": -61.4393,
+        "front_elbow": -75.4896,
+        "front_wrist": 22.0984,
+        "back_shoulder": -265.4519,
+        "back_elbow": 108.6831,
+        "back_wrist": -28.3911
+      }
+    },
+    {
+      "timeMs": 4833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.3104,
+        "y": 1.43
+      },
+      "pose": {
+        "body": -23.7327,
+        "head": 0.0924,
+        "front_hip": -21.0161,
+        "front_knee": 6.3172,
+        "front_ankle": 7.5615,
+        "back_hip": -1.7975,
+        "back_knee": -8.2406,
+        "back_ankle": 12.2695,
+        "front_shoulder": -61.9825,
+        "front_elbow": -75.042,
+        "front_wrist": 22.1435,
+        "back_shoulder": -265.9795,
+        "back_elbow": 107.7491,
+        "back_wrist": -27.4126
+      }
+    },
+    {
+      "timeMs": 4867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.322,
+        "y": 1.3793
+      },
+      "pose": {
+        "body": -23.7464,
+        "head": 0.0253,
+        "front_hip": -21.111,
+        "front_knee": 6.4462,
+        "front_ankle": 7.6092,
+        "back_hip": -1.7795,
+        "back_knee": -8.3491,
+        "back_ankle": 11.6995,
+        "front_shoulder": -62.2315,
+        "front_elbow": -74.658,
+        "front_wrist": 22.1032,
+        "back_shoulder": -266.4189,
+        "back_elbow": 106.1119,
+        "back_wrist": -25.7989
+      }
+    },
+    {
+      "timeMs": 4900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.3257,
+        "y": 1.3271
+      },
+      "pose": {
+        "body": -23.7576,
+        "head": -0.0201,
+        "front_hip": -21.2029,
+        "front_knee": 6.6493,
+        "front_ankle": 7.545,
+        "back_hip": -1.7812,
+        "back_knee": -8.3553,
+        "back_ankle": 10.9295,
+        "front_shoulder": -62.2016,
+        "front_elbow": -74.3521,
+        "front_wrist": 22.0414,
+        "back_shoulder": -266.5997,
+        "back_elbow": 103.83,
+        "back_wrist": -23.6879
+      }
+    },
+    {
+      "timeMs": 4933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.3164,
+        "y": 1.2961
+      },
+      "pose": {
+        "body": -23.7768,
+        "head": -0.0486,
+        "front_hip": -21.2878,
+        "front_knee": 6.8923,
+        "front_ankle": 7.3701,
+        "back_hip": -1.8223,
+        "back_knee": -8.1912,
+        "back_ankle": 10.2432,
+        "front_shoulder": -61.9542,
+        "front_elbow": -74.142,
+        "front_wrist": 21.9461,
+        "back_shoulder": -266.4209,
+        "back_elbow": 100.9349,
+        "back_wrist": -21.2853
+      }
+    },
+    {
+      "timeMs": 4967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2932,
+        "y": 1.3012
+      },
+      "pose": {
+        "body": -23.8041,
+        "head": -0.0696,
+        "front_hip": -21.3541,
+        "front_knee": 7.1298,
+        "front_ankle": 7.1361,
+        "back_hip": -1.9091,
+        "back_knee": -7.8399,
+        "back_ankle": 9.8808,
+        "front_shoulder": -61.579,
+        "front_elbow": -74.042,
+        "front_wrist": 21.7541,
+        "back_shoulder": -265.8788,
+        "back_elbow": 97.5576,
+        "back_wrist": -18.8103
+      }
+    },
+    {
+      "timeMs": 5000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.261,
+        "y": 1.3365
+      },
+      "pose": {
+        "body": -23.8338,
+        "head": -0.0923,
+        "front_hip": -21.3863,
+        "front_knee": 7.3111,
+        "front_ankle": 6.9316,
+        "back_hip": -2.0338,
+        "back_knee": -7.3428,
+        "back_ankle": 9.824,
+        "front_shoulder": -61.1565,
+        "front_elbow": -74.0473,
+        "front_wrist": 21.4665,
+        "back_shoulder": -265.1133,
+        "back_elbow": 94.0872,
+        "back_wrist": -16.4913
+      }
+    },
+    {
+      "timeMs": 5033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2306,
+        "y": 1.3789
+      },
+      "pose": {
+        "body": -23.8607,
+        "head": -0.1197,
+        "front_hip": -21.3712,
+        "front_knee": 7.3886,
+        "front_ankle": 6.8348,
+        "back_hip": -2.1763,
+        "back_knee": -6.789,
+        "back_ankle": 9.8112,
+        "front_shoulder": -60.7431,
+        "front_elbow": -74.1139,
+        "front_wrist": 21.1874,
+        "back_shoulder": -264.3965,
+        "back_elbow": 91.1091,
+        "back_wrist": -14.559
+      }
+    },
+    {
+      "timeMs": 5067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2143,
+        "y": 1.4054
+      },
+      "pose": {
+        "body": -23.8847,
+        "head": -0.1484,
+        "front_hip": -21.3032,
+        "front_knee": 7.3329,
+        "front_ankle": 6.8691,
+        "back_hip": -2.3077,
+        "back_knee": -6.2916,
+        "back_ankle": 9.5994,
+        "front_shoulder": -60.3619,
+        "front_elbow": -74.1925,
+        "front_wrist": 21.0245,
+        "back_shoulder": -264.0083,
+        "back_elbow": 89.1194,
+        "back_wrist": -13.1796
+      }
+    },
+    {
+      "timeMs": 5100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2187,
+        "y": 1.4088
+      },
+      "pose": {
+        "body": -23.9109,
+        "head": -0.1707,
+        "front_hip": -21.1881,
+        "front_knee": 7.1481,
+        "front_ankle": 6.9902,
+        "back_hip": -2.3976,
+        "back_knee": -5.9522,
+        "back_ankle": 9.2031,
+        "front_shoulder": -59.993,
+        "front_elbow": -74.2914,
+        "front_wrist": 20.9927,
+        "back_shoulder": -264.0885,
+        "back_elbow": 88.2992,
+        "back_wrist": -12.3933
+      }
+    },
+    {
+      "timeMs": 5133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2394,
+        "y": 1.3977
+      },
+      "pose": {
+        "body": -23.9455,
+        "head": -0.1805,
+        "front_hip": -21.0424,
+        "front_knee": 6.8738,
+        "front_ankle": 7.1257,
+        "back_hip": -2.4262,
+        "back_knee": -5.8226,
+        "back_ankle": 8.8455,
+        "front_shoulder": -59.5959,
+        "front_elbow": -74.4713,
+        "front_wrist": 21.0431,
+        "back_shoulder": -264.6033,
+        "back_elbow": 88.5396,
+        "back_wrist": -12.1326
+      }
+    },
+    {
+      "timeMs": 5167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2631,
+        "y": 1.3829
+      },
+      "pose": {
+        "body": -23.9892,
+        "head": -0.1767,
+        "front_hip": -20.8883,
+        "front_knee": 6.5709,
+        "front_ankle": 7.2318,
+        "back_hip": -2.3964,
+        "back_knee": -5.8796,
+        "back_ankle": 8.6881,
+        "front_shoulder": -59.1573,
+        "front_elbow": -74.7699,
+        "front_wrist": 21.1326,
+        "back_shoulder": -265.4184,
+        "back_elbow": 89.5865,
+        "back_wrist": -12.2939
+      }
+    },
+    {
+      "timeMs": 5200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2769,
+        "y": 1.3661
+      },
+      "pose": {
+        "body": -24.0333,
+        "head": -0.1643,
+        "front_hip": -20.7482,
+        "front_knee": 6.2992,
+        "front_ankle": 7.3065,
+        "back_hip": -2.3364,
+        "back_knee": -6.0328,
+        "back_ankle": 8.6467,
+        "front_shoulder": -58.7174,
+        "front_elbow": -75.1483,
+        "front_wrist": 21.2177,
+        "back_shoulder": -266.3642,
+        "back_elbow": 91.0957,
+        "back_wrist": -12.7616
+      }
+    },
+    {
+      "timeMs": 5233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2758,
+        "y": 1.343
+      },
+      "pose": {
+        "body": -24.0634,
+        "head": -0.1514,
+        "front_hip": -20.639,
+        "front_knee": 6.1006,
+        "front_ankle": 7.355,
+        "back_hip": -2.2861,
+        "back_knee": -6.1665,
+        "back_ankle": 8.4749,
+        "front_shoulder": -58.3489,
+        "front_elbow": -75.5126,
+        "front_wrist": 21.2375,
+        "back_shoulder": -267.2504,
+        "back_elbow": 92.6293,
+        "back_wrist": -13.3665
+      }
+    },
+    {
+      "timeMs": 5267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2646,
+        "y": 1.3121
+      },
+      "pose": {
+        "body": -24.0672,
+        "head": -0.1461,
+        "front_hip": -20.5668,
+        "front_knee": 5.9914,
+        "front_ankle": 7.3682,
+        "back_hip": -2.2761,
+        "back_knee": -6.1984,
+        "back_ankle": 8.006,
+        "front_shoulder": -58.1168,
+        "front_elbow": -75.7743,
+        "front_wrist": 21.1688,
+        "back_shoulder": -267.8941,
+        "back_elbow": 93.7694,
+        "back_wrist": -13.909
+      }
+    },
+    {
+      "timeMs": 5300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2512,
+        "y": 1.2767
+      },
+      "pose": {
+        "body": -24.0423,
+        "head": -0.1529,
+        "front_hip": -20.5236,
+        "front_knee": 5.961,
+        "front_ankle": 7.3366,
+        "back_hip": -2.3115,
+        "back_knee": -6.1173,
+        "back_ankle": 7.3058,
+        "front_shoulder": -58.0524,
+        "front_elbow": -75.8925,
+        "front_wrist": 21.0713,
+        "back_shoulder": -268.1873,
+        "back_elbow": 94.3198,
+        "back_wrist": -14.2793
+      }
+    },
+    {
+      "timeMs": 5333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2404,
+        "y": 1.2447
+      },
+      "pose": {
+        "body": -23.9941,
+        "head": -0.1734,
+        "front_hip": -20.4887,
+        "front_knee": 5.9753,
+        "front_ankle": 7.2683,
+        "back_hip": -2.376,
+        "back_knee": -5.971,
+        "back_ankle": 6.6127,
+        "front_shoulder": -58.1439,
+        "front_elbow": -75.8893,
+        "front_wrist": 21.0302,
+        "back_shoulder": -268.144,
+        "back_elbow": 94.3801,
+        "back_wrist": -14.509
+      }
+    },
+    {
+      "timeMs": 5367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2333,
+        "y": 1.225
+      },
+      "pose": {
+        "body": -23.927,
+        "head": -0.2072,
+        "front_hip": -20.438,
+        "front_knee": 5.988,
+        "front_ankle": 7.1941,
+        "back_hip": -2.4497,
+        "back_knee": -5.8171,
+        "back_ankle": 6.1562,
+        "front_shoulder": -58.3387,
+        "front_elbow": -75.8517,
+        "front_wrist": 21.0795,
+        "back_shoulder": -267.8773,
+        "back_elbow": 94.211,
+        "back_wrist": -14.6975
+      }
+    },
+    {
+      "timeMs": 5400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2315,
+        "y": 1.2219
+      },
+      "pose": {
+        "body": -23.8372,
+        "head": -0.2538,
+        "front_hip": -20.357,
+        "front_knee": 5.9591,
+        "front_ankle": 7.1624,
+        "back_hip": -2.5234,
+        "back_knee": -5.681,
+        "back_ankle": 6.0292,
+        "front_shoulder": -58.5619,
+        "front_elbow": -75.9008,
+        "front_wrist": 21.21,
+        "back_shoulder": -267.5306,
+        "back_elbow": 94.0487,
+        "back_wrist": -14.9359
+      }
+    },
+    {
+      "timeMs": 5433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2396,
+        "y": 1.2343
+      },
+      "pose": {
+        "body": -23.7152,
+        "head": -0.3116,
+        "front_hip": -20.2475,
+        "front_knee": 5.8715,
+        "front_ankle": 7.2179,
+        "back_hip": -2.5979,
+        "back_knee": -5.5545,
+        "back_ankle": 6.1857,
+        "front_shoulder": -58.7623,
+        "front_elbow": -76.1103,
+        "front_wrist": 21.4139,
+        "back_shoulder": -267.2218,
+        "back_elbow": 94.0225,
+        "back_wrist": -15.2798
+      }
+    },
+    {
+      "timeMs": 5467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2606,
+        "y": 1.2574
+      },
+      "pose": {
+        "body": -23.5566,
+        "head": -0.376,
+        "front_hip": -20.123,
+        "front_knee": 5.7334,
+        "front_ankle": 7.3593,
+        "back_hip": -2.6708,
+        "back_knee": -5.4245,
+        "back_ankle": 6.5123,
+        "front_shoulder": -58.9459,
+        "front_elbow": -76.4337,
+        "front_wrist": 21.684,
+        "back_shoulder": -267.0207,
+        "back_elbow": 94.1718,
+        "back_wrist": -15.7303
+      }
+    },
+    {
+      "timeMs": 5500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2915,
+        "y": 1.2857
+      },
+      "pose": {
+        "body": -23.3712,
+        "head": -0.439,
+        "front_hip": -19.9961,
+        "front_knee": 5.567,
+        "front_ankle": 7.5217,
+        "back_hip": -2.7304,
+        "back_knee": -5.297,
+        "back_ankle": 6.8972,
+        "front_shoulder": -59.1416,
+        "front_elbow": -76.7453,
+        "front_wrist": 21.9675,
+        "back_shoulder": -266.9381,
+        "back_elbow": 94.4691,
+        "back_wrist": -16.2453
+      }
+    },
+    {
+      "timeMs": 5533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.3223,
+        "y": 1.3137
+      },
+      "pose": {
+        "body": -23.1806,
+        "head": -0.491,
+        "front_hip": -19.869,
+        "front_knee": 5.3922,
+        "front_ankle": 7.635,
+        "back_hip": -2.7621,
+        "back_knee": -5.1943,
+        "back_ankle": 7.2614,
+        "front_shoulder": -59.3263,
+        "front_elbow": -76.9766,
+        "front_wrist": 22.1785,
+        "back_shoulder": -266.9211,
+        "back_elbow": 94.8243,
+        "back_wrist": -16.7865
+      }
+    },
+    {
+      "timeMs": 5567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.342,
+        "y": 1.3367
+      },
+      "pose": {
+        "body": -23.0077,
+        "head": -0.5241,
+        "front_hip": -19.7343,
+        "front_knee": 5.2168,
+        "front_ankle": 7.7078,
+        "back_hip": -2.7646,
+        "back_knee": -5.1286,
+        "back_ankle": 7.5484,
+        "front_shoulder": -59.4103,
+        "front_elbow": -77.1965,
+        "front_wrist": 22.292,
+        "back_shoulder": -266.8812,
+        "back_elbow": 95.1178,
+        "back_wrist": -17.3337
+      }
+    },
+    {
+      "timeMs": 5600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.3439,
+        "y": 1.3508
+      },
+      "pose": {
+        "body": -22.8652,
+        "head": -0.5354,
+        "front_hip": -19.5817,
+        "front_knee": 5.0349,
+        "front_ankle": 7.823,
+        "back_hip": -2.7557,
+        "back_knee": -5.0825,
+        "back_ankle": 7.6979,
+        "front_shoulder": -59.3159,
+        "front_elbow": -77.537,
+        "front_wrist": 22.3725,
+        "back_shoulder": -266.7579,
+        "back_elbow": 95.2896,
+        "back_wrist": -17.86
+      }
+    },
+    {
+      "timeMs": 5633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.327,
+        "y": 1.3532
+      },
+      "pose": {
+        "body": -22.7517,
+        "head": -0.5282,
+        "front_hip": -19.4022,
+        "front_knee": 4.8321,
+        "front_ankle": 8.0353,
+        "back_hip": -2.7629,
+        "back_knee": -5.0175,
+        "back_ankle": 7.6423,
+        "front_shoulder": -59.0659,
+        "front_elbow": -78.0477,
+        "front_wrist": 22.5013,
+        "back_shoulder": -266.573,
+        "back_elbow": 95.4044,
+        "back_wrist": -18.3353
+      }
+    },
+    {
+      "timeMs": 5667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2935,
+        "y": 1.3438
+      },
+      "pose": {
+        "body": -22.656,
+        "head": -0.5103,
+        "front_hip": -19.1912,
+        "front_knee": 4.5954,
+        "front_ankle": 8.2992,
+        "back_hip": -2.802,
+        "back_knee": -4.9078,
+        "back_ankle": 7.3559,
+        "front_shoulder": -58.7827,
+        "front_elbow": -78.6287,
+        "front_wrist": 22.7022,
+        "back_shoulder": -266.4204,
+        "back_elbow": 95.5976,
+        "back_wrist": -18.7571
+      }
+    },
+    {
+      "timeMs": 5700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.2475,
+        "y": 1.3277
+      },
+      "pose": {
+        "body": -22.5661,
+        "head": -0.4909,
+        "front_hip": -18.9501,
+        "front_knee": 4.3257,
+        "front_ankle": 8.5132,
+        "back_hip": -2.8612,
+        "back_knee": -4.7673,
+        "back_ankle": 6.9237,
+        "front_shoulder": -58.601,
+        "front_elbow": -79.1019,
+        "front_wrist": 22.9168,
+        "back_shoulder": -266.3929,
+        "back_elbow": 95.9429,
+        "back_wrist": -19.1311
+      }
+    },
+    {
+      "timeMs": 5733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.1935,
+        "y": 1.3135
+      },
+      "pose": {
+        "body": -22.4758,
+        "head": -0.4767,
+        "front_hip": -18.6878,
+        "front_knee": 4.0436,
+        "front_ankle": 8.6171,
+        "back_hip": -2.904,
+        "back_knee": -4.6479,
+        "back_ankle": 6.5335,
+        "front_shoulder": -58.5701,
+        "front_elbow": -79.3574,
+        "front_wrist": 23.0573,
+        "back_shoulder": -266.5065,
+        "back_elbow": 96.3831,
+        "back_wrist": -19.438
+      }
+    },
+    {
+      "timeMs": 5767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.1329,
+        "y": 1.3088
+      },
+      "pose": {
+        "body": -22.3867,
+        "head": -0.4695,
+        "front_hip": -18.4177,
+        "front_knee": 3.7845,
+        "front_ankle": 8.6372,
+        "back_hip": -2.8885,
+        "back_knee": -4.6072,
+        "back_ankle": 6.3516,
+        "front_shoulder": -58.6261,
+        "front_elbow": -79.4422,
+        "front_wrist": 23.1016,
+        "back_shoulder": -266.6896,
+        "back_elbow": 96.7919,
+        "back_wrist": -19.6612
+      }
+    },
+    {
+      "timeMs": 5800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 11.061,
+        "y": 1.3145
+      },
+      "pose": {
+        "body": -22.3061,
+        "head": -0.4657,
+        "front_hip": -18.1537,
+        "front_knee": 3.5851,
+        "front_ankle": 8.6546,
+        "back_hip": -2.7901,
+        "back_knee": -4.6741,
+        "back_ankle": 6.3909,
+        "front_shoulder": -58.6668,
+        "front_elbow": -79.4917,
+        "front_wrist": 23.0939,
+        "back_shoulder": -266.839,
+        "back_elbow": 97.0777,
+        "back_wrist": -19.8179
+      }
+    },
+    {
+      "timeMs": 5833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.9704,
+        "y": 1.3252
+      },
+      "pose": {
+        "body": -22.241,
+        "head": -0.4591,
+        "front_hip": -17.9111,
+        "front_knee": 3.4725,
+        "front_ankle": 8.7478,
+        "back_hip": -2.6129,
+        "back_knee": -4.837,
+        "back_ankle": 6.5194,
+        "front_shoulder": -58.6576,
+        "front_elbow": -79.567,
+        "front_wrist": 23.0615,
+        "back_shoulder": -266.8871,
+        "back_elbow": 97.2189,
+        "back_wrist": -19.944
+      }
+    },
+    {
+      "timeMs": 5867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.8566,
+        "y": 1.3351
+      },
+      "pose": {
+        "body": -22.1908,
+        "head": -0.4442,
+        "front_hip": -17.7116,
+        "front_knee": 3.4631,
+        "front_ankle": 8.9526,
+        "back_hip": -2.3844,
+        "back_knee": -5.0582,
+        "back_ankle": 6.6016,
+        "front_shoulder": -58.6594,
+        "front_elbow": -79.5883,
+        "front_wrist": 22.9933,
+        "back_shoulder": -266.8363,
+        "back_elbow": 97.2435,
+        "back_wrist": -20.0667
+      }
+    },
+    {
+      "timeMs": 5900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.7139,
+        "y": 1.3428
+      },
+      "pose": {
+        "body": -22.1406,
+        "head": -0.4175,
+        "front_hip": -17.5807,
+        "front_knee": 3.5629,
+        "front_ankle": 9.2416,
+        "back_hip": -2.1386,
+        "back_knee": -5.2977,
+        "back_ankle": 6.6187,
+        "front_shoulder": -58.7555,
+        "front_elbow": -79.4438,
+        "front_wrist": 22.8775,
+        "back_shoulder": -266.754,
+        "back_elbow": 97.2166,
+        "back_wrist": -20.1907
+      }
+    },
+    {
+      "timeMs": 5933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.5227,
+        "y": 1.3519
+      },
+      "pose": {
+        "body": -22.0544,
+        "head": -0.3725,
+        "front_hip": -17.5266,
+        "front_knee": 3.7595,
+        "front_ankle": 9.5177,
+        "back_hip": -1.8889,
+        "back_knee": -5.5248,
+        "back_ankle": 6.6319,
+        "front_shoulder": -58.9718,
+        "front_elbow": -79.1318,
+        "front_wrist": 22.7155,
+        "back_shoulder": -266.7283,
+        "back_elbow": 97.2257,
+        "back_wrist": -20.3146
+      }
+    },
+    {
+      "timeMs": 5967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 10.2529,
+        "y": 1.3668
+      },
+      "pose": {
+        "body": -21.8838,
+        "head": -0.2976,
+        "front_hip": -17.5076,
+        "front_knee": 4.004,
+        "front_ankle": 9.6429,
+        "back_hip": -1.5957,
+        "back_knee": -5.7119,
+        "back_ankle": 6.6307,
+        "front_shoulder": -59.2631,
+        "front_elbow": -78.771,
+        "front_wrist": 22.5228,
+        "back_shoulder": -266.8008,
+        "back_elbow": 97.3344,
+        "back_wrist": -20.4674
+      }
+    },
+    {
+      "timeMs": 6000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.9021,
+        "y": 1.3871
+      },
+      "pose": {
+        "body": -21.6179,
+        "head": -0.1886,
+        "front_hip": -17.4471,
+        "front_knee": 4.2058,
+        "front_ankle": 9.5257,
+        "back_hip": -1.2124,
+        "back_knee": -5.8277,
+        "back_ankle": 6.5007,
+        "front_shoulder": -59.5496,
+        "front_elbow": -78.4876,
+        "front_wrist": 22.3211,
+        "back_shoulder": -266.9197,
+        "back_elbow": 97.5371,
+        "back_wrist": -20.7087
+      }
+    },
+    {
+      "timeMs": 6033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.5308,
+        "y": 1.4052
+      },
+      "pose": {
+        "body": -21.3294,
+        "head": -0.0665,
+        "front_hip": -17.3249,
+        "front_knee": 4.2968,
+        "front_ankle": 9.2009,
+        "back_hip": -0.8073,
+        "back_knee": -5.8643,
+        "back_ankle": 6.2076,
+        "front_shoulder": -59.7635,
+        "front_elbow": -78.3109,
+        "front_wrist": 22.1057,
+        "back_shoulder": -266.9628,
+        "back_elbow": 97.7627,
+        "back_wrist": -21.0785
+      }
+    },
+    {
+      "timeMs": 6067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.2307,
+        "y": 1.4135
+      },
+      "pose": {
+        "body": -21.1192,
+        "head": 0.0321,
+        "front_hip": -17.2096,
+        "front_knee": 4.3033,
+        "front_ankle": 8.7952,
+        "back_hip": -0.5253,
+        "back_knee": -5.8578,
+        "back_ankle": 5.8709,
+        "front_shoulder": -59.8891,
+        "front_elbow": -78.1653,
+        "front_wrist": 21.8505,
+        "back_shoulder": -266.823,
+        "back_elbow": 97.928,
+        "back_wrist": -21.5477
+      }
+    },
+    {
+      "timeMs": 6100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 9.0508,
+        "y": 1.4108
+      },
+      "pose": {
+        "body": -21.0189,
+        "head": 0.0876,
+        "front_hip": -17.154,
+        "front_knee": 4.2916,
+        "front_ankle": 8.4349,
+        "back_hip": -0.4087,
+        "back_knee": -5.848,
+        "back_ankle": 5.5931,
+        "front_shoulder": -59.9691,
+        "front_elbow": -77.9473,
+        "front_wrist": 21.5579,
+        "back_shoulder": -266.4889,
+        "back_elbow": 98.0069,
+        "back_wrist": -22.0411
+      }
+    },
+    {
+      "timeMs": 6133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.9721,
+        "y": 1.4017
+      },
+      "pose": {
+        "body": -20.9883,
+        "head": 0.109,
+        "front_hip": -17.1404,
+        "front_knee": 4.2871,
+        "front_ankle": 8.1988,
+        "back_hip": -0.3826,
+        "back_knee": -5.845,
+        "back_ankle": 5.3758,
+        "front_shoulder": -60.0633,
+        "front_elbow": -77.6124,
+        "front_wrist": 21.2607,
+        "back_shoulder": -266.0543,
+        "back_elbow": 98.0584,
+        "back_wrist": -22.5228
+      }
+    },
+    {
+      "timeMs": 6167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.9474,
+        "y": 1.3896
+      },
+      "pose": {
+        "body": -20.9826,
+        "head": 0.1145,
+        "front_hip": -17.1389,
+        "front_knee": 4.2865,
+        "front_ankle": 8.1003,
+        "back_hip": -0.3796,
+        "back_knee": -5.8446,
+        "back_ankle": 5.1815,
+        "front_shoulder": -60.1963,
+        "front_elbow": -77.2006,
+        "front_wrist": 20.9871,
+        "back_shoulder": -265.6547,
+        "back_elbow": 98.1786,
+        "back_wrist": -23.0072
+      }
+    },
+    {
+      "timeMs": 6200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.9419,
+        "y": 1.3746
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1154,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 8.0885,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.9508,
+        "front_shoulder": -60.3437,
+        "front_elbow": -76.7908,
+        "front_wrist": 20.7696,
+        "back_shoulder": -265.3779,
+        "back_elbow": 98.4066,
+        "back_wrist": -23.485
+      }
+    },
+    {
+      "timeMs": 6233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.9411,
+        "y": 1.3558
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 8.0914,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.6329,
+        "front_shoulder": -60.4671,
+        "front_elbow": -76.4325,
+        "front_wrist": 20.6366,
+        "back_shoulder": -265.208,
+        "back_elbow": 98.6731,
+        "back_wrist": -23.9062
+      }
+    },
+    {
+      "timeMs": 6267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3364
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 8.0698,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.2739,
+        "front_shoulder": -60.5604,
+        "front_elbow": -76.1176,
+        "front_wrist": 20.5594,
+        "back_shoulder": -265.0464,
+        "back_elbow": 98.8471,
+        "back_wrist": -24.2371
+      }
+    },
+    {
+      "timeMs": 6300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3245
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 8.0341,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.0367,
+        "front_shoulder": -60.6566,
+        "front_elbow": -75.8107,
+        "front_wrist": 20.4739,
+        "back_shoulder": -264.8024,
+        "back_elbow": 98.846,
+        "back_wrist": -24.4952
+      }
+    },
+    {
+      "timeMs": 6333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3267
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 8.0193,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.077,
+        "front_shoulder": -60.7807,
+        "front_elbow": -75.5101,
+        "front_wrist": 20.3631,
+        "back_shoulder": -264.4751,
+        "back_elbow": 98.7059,
+        "back_wrist": -24.7261
+      }
+    },
+    {
+      "timeMs": 6367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3421
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 8.0452,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.3822,
+        "front_shoulder": -60.9093,
+        "front_elbow": -75.2759,
+        "front_wrist": 20.2672,
+        "back_shoulder": -264.1516,
+        "back_elbow": 98.555,
+        "back_wrist": -24.9732
+      }
+    },
+    {
+      "timeMs": 6400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3611
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 8.0816,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.755,
+        "front_shoulder": -60.9958,
+        "front_elbow": -75.1845,
+        "front_wrist": 20.2383,
+        "back_shoulder": -263.9269,
+        "back_elbow": 98.5199,
+        "back_wrist": -25.2613
+      }
+    },
+    {
+      "timeMs": 6433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3729
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 8.0425,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.9706,
+        "front_shoulder": -61.0286,
+        "front_elbow": -75.2557,
+        "front_wrist": 20.3116,
+        "back_shoulder": -263.8324,
+        "back_elbow": 98.6521,
+        "back_wrist": -25.5762
+      }
+    },
+    {
+      "timeMs": 6467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.373
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.827,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.9463,
+        "front_shoulder": -61.0366,
+        "front_elbow": -75.4411,
+        "front_wrist": 20.4881,
+        "back_shoulder": -263.8335,
+        "back_elbow": 98.9217,
+        "back_wrist": -25.8626
+      }
+    },
+    {
+      "timeMs": 6500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3648
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.3993,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.7687,
+        "front_shoulder": -61.0402,
+        "front_elbow": -75.6781,
+        "front_wrist": 20.7237,
+        "back_shoulder": -263.875,
+        "back_elbow": 99.2577,
+        "back_wrist": -26.071
+      }
+    },
+    {
+      "timeMs": 6533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3556
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.8433,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.589,
+        "front_shoulder": -61.0267,
+        "front_elbow": -75.9267,
+        "front_wrist": 20.9507,
+        "back_shoulder": -263.9182,
+        "back_elbow": 99.5904,
+        "back_wrist": -26.2096
+      }
+    },
+    {
+      "timeMs": 6567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3511
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.3259,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.5081,
+        "front_shoulder": -60.9795,
+        "front_elbow": -76.1574,
+        "front_wrist": 21.1191,
+        "back_shoulder": -263.9481,
+        "back_elbow": 99.8784,
+        "back_wrist": -26.3324
+      }
+    },
+    {
+      "timeMs": 6600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3537
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9854,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.5502,
+        "front_shoulder": -60.9032,
+        "front_elbow": -76.3394,
+        "front_wrist": 21.2048,
+        "back_shoulder": -263.9629,
+        "back_elbow": 100.119,
+        "back_wrist": -26.4883
+      }
+    },
+    {
+      "timeMs": 6633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3637
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8492,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.7114,
+        "front_shoulder": -60.8111,
+        "front_elbow": -76.4502,
+        "front_wrist": 21.1986,
+        "back_shoulder": -263.9596,
+        "back_elbow": 100.3341,
+        "back_wrist": -26.6944
+      }
+    },
+    {
+      "timeMs": 6667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3807
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8462,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.9926,
+        "front_shoulder": -60.7086,
+        "front_elbow": -76.4815,
+        "front_wrist": 21.1004,
+        "back_shoulder": -263.9263,
+        "back_elbow": 100.5325,
+        "back_wrist": -26.9363
+      }
+    },
+    {
+      "timeMs": 6700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4029
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8837,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.3739,
+        "front_shoulder": -60.5949,
+        "front_elbow": -76.4341,
+        "front_wrist": 20.9081,
+        "back_shoulder": -263.8518,
+        "back_elbow": 100.6904,
+        "back_wrist": -27.1791
+      }
+    },
+    {
+      "timeMs": 6733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4264
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9089,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.7844,
+        "front_shoulder": -60.4695,
+        "front_elbow": -76.3255,
+        "front_wrist": 20.6457,
+        "back_shoulder": -263.7533,
+        "back_elbow": 100.7793,
+        "back_wrist": -27.3851
+      }
+    },
+    {
+      "timeMs": 6767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4469
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9155,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.1274,
+        "front_shoulder": -60.335,
+        "front_elbow": -76.1995,
+        "front_wrist": 20.394,
+        "back_shoulder": -263.6855,
+        "back_elbow": 100.8127,
+        "back_wrist": -27.531
+      }
+    },
+    {
+      "timeMs": 6800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4621
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9172,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.3454,
+        "front_shoulder": -60.2092,
+        "front_elbow": -76.1023,
+        "front_wrist": 20.2398,
+        "back_shoulder": -263.7017,
+        "back_elbow": 100.8442,
+        "back_wrist": -27.6161
+      }
+    },
+    {
+      "timeMs": 6833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4721
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9201,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.459,
+        "front_shoulder": -60.132,
+        "front_elbow": -76.0499,
+        "front_wrist": 20.1986,
+        "back_shoulder": -263.8025,
+        "back_elbow": 100.9296,
+        "back_wrist": -27.6641
+      }
+    },
+    {
+      "timeMs": 6867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.479
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9146,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.5366,
+        "front_shoulder": -60.1344,
+        "front_elbow": -76.0389,
+        "front_wrist": 20.2268,
+        "back_shoulder": -263.9366,
+        "back_elbow": 101.108,
+        "back_wrist": -27.726
+      }
+    },
+    {
+      "timeMs": 6900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4842
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8862,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.6162,
+        "front_shoulder": -60.1972,
+        "front_elbow": -76.0847,
+        "front_wrist": 20.3076,
+        "back_shoulder": -264.0507,
+        "back_elbow": 101.4049,
+        "back_wrist": -27.867
+      }
+    },
+    {
+      "timeMs": 6933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4852
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8339,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.6533,
+        "front_shoulder": -60.2606,
+        "front_elbow": -76.2127,
+        "front_wrist": 20.4574,
+        "back_shoulder": -264.1184,
+        "back_elbow": 101.8077,
+        "back_wrist": -28.1286
+      }
+    },
+    {
+      "timeMs": 6967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4783
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.7742,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.5656,
+        "front_shoulder": -60.2885,
+        "front_elbow": -76.3996,
+        "front_wrist": 20.6506,
+        "back_shoulder": -264.1268,
+        "back_elbow": 102.2409,
+        "back_wrist": -28.5025
+      }
+    },
+    {
+      "timeMs": 7000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.464
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.7298,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.3445,
+        "front_shoulder": -60.3102,
+        "front_elbow": -76.5487,
+        "front_wrist": 20.8125,
+        "back_shoulder": -264.0623,
+        "back_elbow": 102.6128,
+        "back_wrist": -28.9402
+      }
+    },
+    {
+      "timeMs": 7033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4493
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.7263,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.0977,
+        "front_shoulder": -60.3885,
+        "front_elbow": -76.5473,
+        "front_wrist": 20.8802,
+        "back_shoulder": -263.9302,
+        "back_elbow": 102.9061,
+        "back_wrist": -29.3844
+      }
+    },
+    {
+      "timeMs": 7067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4406
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8026,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.954,
+        "front_shoulder": -60.5451,
+        "front_elbow": -76.3633,
+        "front_wrist": 20.8454,
+        "back_shoulder": -263.7794,
+        "back_elbow": 103.193,
+        "back_wrist": -29.8031
+      }
+    },
+    {
+      "timeMs": 7100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.439
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9896,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.9465,
+        "front_shoulder": -60.7191,
+        "front_elbow": -76.0979,
+        "front_wrist": 20.7553,
+        "back_shoulder": -263.6889,
+        "back_elbow": 103.5466,
+        "back_wrist": -30.197
+      }
+    },
+    {
+      "timeMs": 7133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4419
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.2494,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.0127,
+        "front_shoulder": -60.8034,
+        "front_elbow": -75.9345,
+        "front_wrist": 20.678,
+        "back_shoulder": -263.7162,
+        "back_elbow": 103.9556,
+        "back_wrist": -30.5676
+      }
+    },
+    {
+      "timeMs": 7167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4459
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.4591,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.0862,
+        "front_shoulder": -60.7373,
+        "front_elbow": -75.9998,
+        "front_wrist": 20.6614,
+        "back_shoulder": -263.8485,
+        "back_elbow": 104.335,
+        "back_wrist": -30.8799
+      }
+    },
+    {
+      "timeMs": 7200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4494
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.4982,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.147,
+        "front_shoulder": -60.5672,
+        "front_elbow": -76.254,
+        "front_wrist": 20.7172,
+        "back_shoulder": -264.0011,
+        "back_elbow": 104.5977,
+        "back_wrist": -31.0879
+      }
+    },
+    {
+      "timeMs": 7233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4511
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.3546,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.1876,
+        "front_shoulder": -60.4138,
+        "front_elbow": -76.5286,
+        "front_wrist": 20.822,
+        "back_shoulder": -264.0717,
+        "back_elbow": 104.7147,
+        "back_wrist": -31.2008
+      }
+    },
+    {
+      "timeMs": 7267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4488
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.1271,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.1671,
+        "front_shoulder": -60.3787,
+        "front_elbow": -76.6704,
+        "front_wrist": 20.9301,
+        "back_shoulder": -264.0162,
+        "back_elbow": 104.7326,
+        "back_wrist": -31.2825
+      }
+    },
+    {
+      "timeMs": 7300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.44
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9349,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 6.0269,
+        "front_shoulder": -60.4761,
+        "front_elbow": -76.6464,
+        "front_wrist": 21.0002,
+        "back_shoulder": -263.8774,
+        "back_elbow": 104.7482,
+        "back_wrist": -31.3999
+      }
+    },
+    {
+      "timeMs": 7333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4241
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8488,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.7516,
+        "front_shoulder": -60.6341,
+        "front_elbow": -76.5347,
+        "front_wrist": 21.0256,
+        "back_shoulder": -263.738,
+        "back_elbow": 104.8466,
+        "back_wrist": -31.5946
+      }
+    },
+    {
+      "timeMs": 7367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.404
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8949,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.3985,
+        "front_shoulder": -60.7459,
+        "front_elbow": -76.4526,
+        "front_wrist": 21.0352,
+        "back_shoulder": -263.6443,
+        "back_elbow": 105.0453,
+        "back_wrist": -31.8687
+      }
+    },
+    {
+      "timeMs": 7400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3841
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.0781,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.0563,
+        "front_shoulder": -60.729,
+        "front_elbow": -76.4913,
+        "front_wrist": 21.0622,
+        "back_shoulder": -263.5748,
+        "back_elbow": 105.292,
+        "back_wrist": -32.1811
+      }
+    },
+    {
+      "timeMs": 7433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3678
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.3711,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.7863,
+        "front_shoulder": -60.5657,
+        "front_elbow": -76.6785,
+        "front_wrist": 21.1239,
+        "back_shoulder": -263.4763,
+        "back_elbow": 105.5143,
+        "back_wrist": -32.4866
+      }
+    },
+    {
+      "timeMs": 7467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.357
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.6968,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.6105,
+        "front_shoulder": -60.3143,
+        "front_elbow": -76.9607,
+        "front_wrist": 21.214,
+        "back_shoulder": -263.3311,
+        "back_elbow": 105.6757,
+        "back_wrist": -32.7809
+      }
+    },
+    {
+      "timeMs": 7500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3523
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.9532,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.5336,
+        "front_shoulder": -60.0804,
+        "front_elbow": -77.2216,
+        "front_wrist": 21.2905,
+        "back_shoulder": -263.1881,
+        "back_elbow": 105.805,
+        "back_wrist": -33.0751
+      }
+    },
+    {
+      "timeMs": 7533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3542
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.0728,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.5609,
+        "front_shoulder": -59.9531,
+        "front_elbow": -77.358,
+        "front_wrist": 21.2989,
+        "back_shoulder": -263.1218,
+        "back_elbow": 105.9722,
+        "back_wrist": -33.3493
+      }
+    },
+    {
+      "timeMs": 7567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.363
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.0565,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.702,
+        "front_shoulder": -59.945,
+        "front_elbow": -77.3698,
+        "front_wrist": 21.2381,
+        "back_shoulder": -263.1513,
+        "back_elbow": 106.2135,
+        "back_wrist": -33.5819
+      }
+    },
+    {
+      "timeMs": 7600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3784
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.9615,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.9613,
+        "front_shoulder": -59.9922,
+        "front_elbow": -77.3653,
+        "front_wrist": 21.1986,
+        "back_shoulder": -263.2096,
+        "back_elbow": 106.484,
+        "back_wrist": -33.7985
+      }
+    },
+    {
+      "timeMs": 7633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3977
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.8667,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.3055,
+        "front_shoulder": -60.0198,
+        "front_elbow": -77.4522,
+        "front_wrist": 21.2833,
+        "back_shoulder": -263.2076,
+        "back_elbow": 106.7079,
+        "back_wrist": -34.0543
+      }
+    },
+    {
+      "timeMs": 7667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.415
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.8367,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.6306,
+        "front_shoulder": -60.0032,
+        "front_elbow": -77.6254,
+        "front_wrist": 21.4736,
+        "back_shoulder": -263.121,
+        "back_elbow": 106.8686,
+        "back_wrist": -34.3782
+      }
+    },
+    {
+      "timeMs": 7700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.423
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.8902,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.7894,
+        "front_shoulder": -59.9727,
+        "front_elbow": -77.7712,
+        "front_wrist": 21.6343,
+        "back_shoulder": -263.0022,
+        "back_elbow": 107.0131,
+        "back_wrist": -34.7275
+      }
+    },
+    {
+      "timeMs": 7733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4174
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.994,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.6859,
+        "front_shoulder": -59.9759,
+        "front_elbow": -77.7717,
+        "front_wrist": 21.6653,
+        "back_shoulder": -262.9127,
+        "back_elbow": 107.1722,
+        "back_wrist": -35.0112
+      }
+    },
+    {
+      "timeMs": 7767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4003
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.0917,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.3613,
+        "front_shoulder": -60.0435,
+        "front_elbow": -77.6028,
+        "front_wrist": 21.5871,
+        "back_shoulder": -262.8638,
+        "back_elbow": 107.3148,
+        "back_wrist": -35.1789
+      }
+    },
+    {
+      "timeMs": 7800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3791
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.1466,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.9744,
+        "front_shoulder": -60.1703,
+        "front_elbow": -77.3523,
+        "front_wrist": 21.4878,
+        "back_shoulder": -262.815,
+        "back_elbow": 107.3943,
+        "back_wrist": -35.266
+      }
+    },
+    {
+      "timeMs": 7833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3608
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.1614,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.6724,
+        "front_shoulder": -60.3099,
+        "front_elbow": -77.1567,
+        "front_wrist": 21.4507,
+        "back_shoulder": -262.7159,
+        "back_elbow": 107.4162,
+        "back_wrist": -35.3561
+      }
+    },
+    {
+      "timeMs": 7867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3468
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.1594,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.4736,
+        "front_shoulder": -60.3952,
+        "front_elbow": -77.0987,
+        "front_wrist": 21.5088,
+        "back_shoulder": -262.5498,
+        "back_elbow": 107.4515,
+        "back_wrist": -35.5284
+      }
+    },
+    {
+      "timeMs": 7900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3344
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.1484,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.2896,
+        "front_shoulder": -60.3869,
+        "front_elbow": -77.1464,
+        "front_wrist": 21.6059,
+        "back_shoulder": -262.3493,
+        "back_elbow": 107.5818,
+        "back_wrist": -35.8182
+      }
+    },
+    {
+      "timeMs": 7933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3216
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 7.0985,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.0651,
+        "front_shoulder": -60.3086,
+        "front_elbow": -77.194,
+        "front_wrist": 21.6334,
+        "back_shoulder": -262.172,
+        "back_elbow": 107.8249,
+        "back_wrist": -36.1828
+      }
+    },
+    {
+      "timeMs": 7967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3118
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.9597,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 3.871,
+        "front_shoulder": -60.2228,
+        "front_elbow": -77.1662,
+        "front_wrist": 21.5431,
+        "back_shoulder": -262.0583,
+        "back_elbow": 108.1084,
+        "back_wrist": -36.5178
+      }
+    },
+    {
+      "timeMs": 8000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3102
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.7161,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 3.8373,
+        "front_shoulder": -60.175,
+        "front_elbow": -77.0741,
+        "front_wrist": 21.3842,
+        "back_shoulder": -262.0113,
+        "back_elbow": 108.3164,
+        "back_wrist": -36.7389
+      }
+    },
+    {
+      "timeMs": 8033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3172
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.4232,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 3.9927,
+        "front_shoulder": -60.1688,
+        "front_elbow": -76.9669,
+        "front_wrist": 21.2237,
+        "back_shoulder": -262.0081,
+        "back_elbow": 108.367,
+        "back_wrist": -36.8304
+      }
+    },
+    {
+      "timeMs": 8067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3256
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.1729,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.1908,
+        "front_shoulder": -60.1887,
+        "front_elbow": -76.855,
+        "front_wrist": 21.0734,
+        "back_shoulder": -262.0219,
+        "back_elbow": 108.26,
+        "back_wrist": -36.8254
+      }
+    },
+    {
+      "timeMs": 8100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3257
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.0163,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.218,
+        "front_shoulder": -60.2255,
+        "front_elbow": -76.7006,
+        "front_wrist": 20.894,
+        "back_shoulder": -262.0353,
+        "back_elbow": 108.0695,
+        "back_wrist": -36.7783
+      }
+    },
+    {
+      "timeMs": 8133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3137
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9318,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 3.9864,
+        "front_shoulder": -60.2784,
+        "front_elbow": -76.4753,
+        "front_wrist": 20.6601,
+        "back_shoulder": -262.043,
+        "back_elbow": 107.9002,
+        "back_wrist": -36.7384
+      }
+    },
+    {
+      "timeMs": 8167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.2962
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.87,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 3.6291,
+        "front_shoulder": -60.3474,
+        "front_elbow": -76.2064,
+        "front_wrist": 20.4121,
+        "back_shoulder": -262.0484,
+        "back_elbow": 107.8353,
+        "back_wrist": -36.7426
+      }
+    },
+    {
+      "timeMs": 8200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.2863
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8093,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 3.4096,
+        "front_shoulder": -60.4346,
+        "front_elbow": -75.9611,
+        "front_wrist": 20.2311,
+        "back_shoulder": -262.052,
+        "back_elbow": 107.9036,
+        "back_wrist": -36.8286
+      }
+    },
+    {
+      "timeMs": 8233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.2943
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.7624,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 3.5334,
+        "front_shoulder": -60.5461,
+        "front_elbow": -75.7991,
+        "front_wrist": 20.1756,
+        "back_shoulder": -262.0412,
+        "back_elbow": 108.0699,
+        "back_wrist": -37.0159
+      }
+    },
+    {
+      "timeMs": 8267,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3207
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.7486,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.0107,
+        "front_shoulder": -60.6779,
+        "front_elbow": -75.7494,
+        "front_wrist": 20.2533,
+        "back_shoulder": -261.9908,
+        "back_elbow": 108.2541,
+        "back_wrist": -37.2682
+      }
+    },
+    {
+      "timeMs": 8300,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3562
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.7773,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 4.6565,
+        "front_shoulder": -60.8029,
+        "front_elbow": -75.813,
+        "front_wrist": 20.4365,
+        "back_shoulder": -261.8848,
+        "back_elbow": 108.3831,
+        "back_wrist": -37.5197
+      }
+    },
+    {
+      "timeMs": 8333,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.3875
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.8485,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.213,
+        "front_shoulder": -60.8797,
+        "front_elbow": -75.9691,
+        "front_wrist": 20.6904,
+        "back_shoulder": -261.748,
+        "back_elbow": 108.4539,
+        "back_wrist": -37.7391
+      }
+    },
+    {
+      "timeMs": 8367,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4057
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 5.9526,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.5068,
+        "front_shoulder": -60.873,
+        "front_elbow": -76.191,
+        "front_wrist": 20.9766,
+        "back_shoulder": -261.6553,
+        "back_elbow": 108.5493,
+        "back_wrist": -37.9259
+      }
+    },
+    {
+      "timeMs": 8400,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.941,
+        "y": 1.4106
+      },
+      "pose": {
+        "body": -20.9819,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.0708,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.5402,
+        "front_shoulder": -60.7554,
+        "front_elbow": -76.4729,
+        "front_wrist": 21.2356,
+        "back_shoulder": -261.702,
+        "back_elbow": 108.7904,
+        "back_wrist": -38.073
+      }
+    },
+    {
+      "timeMs": 8433,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.9407,
+        "y": 1.4099
+      },
+      "pose": {
+        "body": -20.9818,
+        "head": 0.1155,
+        "front_hip": -17.1388,
+        "front_knee": 4.2865,
+        "front_ankle": 6.1881,
+        "back_hip": -0.3795,
+        "back_knee": -5.8446,
+        "back_ankle": 5.4681,
+        "front_shoulder": -60.4933,
+        "front_elbow": -76.8343,
+        "front_wrist": 21.3917,
+        "back_shoulder": -261.9608,
+        "back_elbow": 109.2709,
+        "back_wrist": -38.1976
+      }
+    },
+    {
+      "timeMs": 8467,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.939,
+        "y": 1.4132
+      },
+      "pose": {
+        "body": -20.9808,
+        "head": 0.1159,
+        "front_hip": -17.1388,
+        "front_knee": 4.2866,
+        "front_ankle": 6.3006,
+        "back_hip": -0.3795,
+        "back_knee": -5.8445,
+        "back_ankle": 5.4871,
+        "front_shoulder": -60.0434,
+        "front_elbow": -77.2894,
+        "front_wrist": 21.3942,
+        "back_shoulder": -262.4768,
+        "back_elbow": 110.0268,
+        "back_wrist": -38.3523
+      }
+    },
+    {
+      "timeMs": 8500,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.9314,
+        "y": 1.4263
+      },
+      "pose": {
+        "body": -20.9715,
+        "head": 0.1183,
+        "front_hip": -17.1386,
+        "front_knee": 4.2882,
+        "front_ankle": 6.4054,
+        "back_hip": -0.3789,
+        "back_knee": -5.8426,
+        "back_ankle": 5.7057,
+        "front_shoulder": -59.3783,
+        "front_elbow": -77.8258,
+        "front_wrist": 21.248,
+        "back_shoulder": -263.3008,
+        "back_elbow": 111.0493,
+        "back_wrist": -38.5483
+      }
+    },
+    {
+      "timeMs": 8533,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.9077,
+        "y": 1.4492
+      },
+      "pose": {
+        "body": -20.9218,
+        "head": 0.1282,
+        "front_hip": -17.1367,
+        "front_knee": 4.3035,
+        "front_ankle": 6.4812,
+        "back_hip": -0.3743,
+        "back_knee": -5.824,
+        "back_ankle": 6.0621,
+        "front_shoulder": -58.5092,
+        "front_elbow": -78.4233,
+        "front_wrist": 20.9937,
+        "back_shoulder": -264.5233,
+        "back_elbow": 112.326,
+        "back_wrist": -38.7265
+      }
+    },
+    {
+      "timeMs": 8567,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.8549,
+        "y": 1.477
+      },
+      "pose": {
+        "body": -20.7574,
+        "head": 0.1561,
+        "front_hip": -17.1282,
+        "front_knee": 4.3745,
+        "front_ankle": 6.4729,
+        "back_hip": -0.3601,
+        "back_knee": -5.7272,
+        "back_ankle": 6.3325,
+        "front_shoulder": -57.4483,
+        "front_elbow": -79.1051,
+        "front_wrist": 20.654,
+        "back_shoulder": -266.2545,
+        "back_elbow": 113.8792,
+        "back_wrist": -38.828
+      }
+    },
+    {
+      "timeMs": 8600,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.7681,
+        "y": 1.502
+      },
+      "pose": {
+        "body": -20.407,
+        "head": 0.2112,
+        "front_hip": -17.106,
+        "front_knee": 4.5584,
+        "front_ankle": 6.3259,
+        "back_hip": -0.3476,
+        "back_knee": -5.4421,
+        "back_ankle": 6.269,
+        "front_shoulder": -56.1141,
+        "front_elbow": -79.9719,
+        "front_wrist": 20.2116,
+        "back_shoulder": -268.547,
+        "back_elbow": 115.7634,
+        "back_wrist": -38.8444
+      }
+    },
+    {
+      "timeMs": 8633,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.6598,
+        "y": 1.5175
+      },
+      "pose": {
+        "body": -19.9059,
+        "head": 0.2893,
+        "front_hip": -17.0646,
+        "front_knee": 4.8463,
+        "front_ankle": 6.0891,
+        "back_hip": -0.3661,
+        "back_knee": -4.9373,
+        "back_ankle": 5.8267,
+        "front_shoulder": -54.3005,
+        "front_elbow": -81.1472,
+        "front_wrist": 19.6089,
+        "back_shoulder": -271.3371,
+        "back_elbow": 118.0246,
+        "back_wrist": -38.7918
+      }
+    },
+    {
+      "timeMs": 8667,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.5483,
+        "y": 1.5201
+      },
+      "pose": {
+        "body": -19.3953,
+        "head": 0.3721,
+        "front_hip": -16.9977,
+        "front_knee": 5.1453,
+        "front_ankle": 5.9489,
+        "back_hip": -0.4097,
+        "back_knee": -4.3656,
+        "back_ankle": 5.1919,
+        "front_shoulder": -51.8053,
+        "front_elbow": -82.6456,
+        "front_wrist": 18.7337,
+        "back_shoulder": -274.4985,
+        "back_elbow": 120.6604,
+        "back_wrist": -38.6549
+      }
+    },
+    {
+      "timeMs": 8700,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.4391,
+        "y": 1.5075
+      },
+      "pose": {
+        "body": -18.9736,
+        "head": 0.4432,
+        "front_hip": -16.893,
+        "front_knee": 5.39,
+        "front_ankle": 6.1311,
+        "back_hip": -0.4265,
+        "back_knee": -3.9092,
+        "back_ankle": 4.4932,
+        "front_shoulder": -48.5778,
+        "front_elbow": -84.3376,
+        "front_wrist": 17.4614,
+        "back_shoulder": -277.9681,
+        "back_elbow": 123.6014,
+        "back_wrist": -38.3518
+      }
+    },
+    {
+      "timeMs": 8733,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.3211,
+        "y": 1.4782
+      },
+      "pose": {
+        "body": -18.618,
+        "head": 0.4986,
+        "front_hip": -16.7354,
+        "front_knee": 5.606,
+        "front_ankle": 6.8302,
+        "back_hip": -0.3761,
+        "back_knee": -3.6156,
+        "back_ankle": 3.636,
+        "front_shoulder": -44.6044,
+        "front_elbow": -86.1722,
+        "front_wrist": 15.775,
+        "back_shoulder": -281.8544,
+        "back_elbow": 126.7483,
+        "back_wrist": -37.6878
+      }
+    },
+    {
+      "timeMs": 8767,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.1805,
+        "y": 1.4325
+      },
+      "pose": {
+        "body": -18.2578,
+        "head": 0.5423,
+        "front_hip": -16.5142,
+        "front_knee": 5.8423,
+        "front_ankle": 8.1755,
+        "back_hip": -0.2582,
+        "back_knee": -3.4555,
+        "back_ankle": 2.5169,
+        "front_shoulder": -39.5378,
+        "front_elbow": -88.4496,
+        "front_wrist": 13.8162,
+        "back_shoulder": -286.6144,
+        "back_elbow": 130.1186,
+        "back_wrist": -36.2332
+      }
+    },
+    {
+      "timeMs": 8800,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 8.0141,
+        "y": 1.3781
+      },
+      "pose": {
+        "body": -17.8504,
+        "head": 0.5787,
+        "front_hip": -16.2231,
+        "front_knee": 6.1154,
+        "front_ankle": 10.0935,
+        "back_hip": -0.0993,
+        "back_knee": -3.3879,
+        "back_ankle": 1.2686,
+        "front_shoulder": -32.7308,
+        "front_elbow": -91.4969,
+        "front_wrist": 11.8107,
+        "back_shoulder": -293.3781,
+        "back_elbow": 133.9601,
+        "back_wrist": -33.1424
+      }
+    },
+    {
+      "timeMs": 8833,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.8304,
+        "y": 1.332
+      },
+      "pose": {
+        "body": -17.389,
+        "head": 0.6126,
+        "front_hip": -15.859,
+        "front_knee": 6.399,
+        "front_ankle": 12.213,
+        "back_hip": 0.0687,
+        "back_knee": -3.3632,
+        "back_ankle": 0.2245,
+        "front_shoulder": -24.0955,
+        "front_elbow": -94.7772,
+        "front_wrist": 10.0162,
+        "back_shoulder": -303.9114,
+        "back_elbow": 138.3377,
+        "back_wrist": -27.2389
+      }
+    },
+    {
+      "timeMs": 8867,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.6411,
+        "y": 1.3083
+      },
+      "pose": {
+        "body": -16.8841,
+        "head": 0.6486,
+        "front_hip": -15.4236,
+        "front_knee": 6.6285,
+        "front_ankle": 14.0498,
+        "back_hip": 0.2268,
+        "back_knee": -3.3319,
+        "back_ankle": -0.3575,
+        "front_shoulder": -14.7288,
+        "front_elbow": -96.8192,
+        "front_wrist": 8.8208,
+        "back_shoulder": -319.4083,
+        "back_elbow": 142.2644,
+        "back_wrist": -18.0118
+      }
+    },
+    {
+      "timeMs": 8900,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.449,
+        "y": 1.3069
+      },
+      "pose": {
+        "body": -16.3424,
+        "head": 0.6881,
+        "front_hip": -14.925,
+        "front_knee": 6.7273,
+        "front_ankle": 15.369,
+        "back_hip": 0.3775,
+        "back_knee": -3.2537,
+        "back_ankle": -0.5358,
+        "front_shoulder": -6.3075,
+        "front_elbow": -96.3605,
+        "front_wrist": 8.8956,
+        "back_shoulder": -338.5077,
+        "back_elbow": 143.7411,
+        "back_wrist": -7.2404
+      }
+    },
+    {
+      "timeMs": 8933,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.242,
+        "y": 1.3133
+      },
+      "pose": {
+        "body": -15.7524,
+        "head": 0.7256,
+        "front_hip": -14.3793,
+        "front_knee": 6.6447,
+        "front_ankle": 16.342,
+        "back_hip": 0.5364,
+        "back_knee": -3.0981,
+        "back_ankle": -0.6554,
+        "front_shoulder": -0.0196,
+        "front_elbow": -93.2088,
+        "front_wrist": 11.0049,
+        "back_shoulder": -356.9527,
+        "back_elbow": 141.3434,
+        "back_wrist": 0.947
+      }
+    },
+    {
+      "timeMs": 8967,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 7.0027,
+        "y": 1.3103
+      },
+      "pose": {
+        "body": -15.092,
+        "head": 0.7501,
+        "front_hip": -13.8085,
+        "front_knee": 6.3827,
+        "front_ankle": 17.2994,
+        "back_hip": 0.7185,
+        "back_knee": -2.8515,
+        "back_ankle": -1.08,
+        "front_shoulder": 3.8513,
+        "front_elbow": -88.0173,
+        "front_wrist": 15.1607,
+        "back_shoulder": -370.5054,
+        "back_elbow": 135.4908,
+        "back_wrist": 3.1231
+      }
+    },
+    {
+      "timeMs": 9000,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 6.7232,
+        "y": 1.2898
+      },
+      "pose": {
+        "body": -14.3548,
+        "head": 0.7535,
+        "front_hip": -13.2352,
+        "front_knee": 5.9903,
+        "front_ankle": 18.3501,
+        "back_hip": 0.9303,
+        "back_knee": -2.5313,
+        "back_ankle": -1.9243,
+        "front_shoulder": 5.6443,
+        "front_elbow": -81.6072,
+        "front_wrist": 19.9895,
+        "back_shoulder": -377.9399,
+        "back_elbow": 127.692,
+        "back_wrist": -0.2668
+      }
+    },
+    {
+      "timeMs": 9033,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 6.4103,
+        "y": 1.2567
+      },
+      "pose": {
+        "body": -13.5702,
+        "head": 0.7372,
+        "front_hip": -12.6714,
+        "front_knee": 5.5332,
+        "front_ankle": 19.2869,
+        "back_hip": 1.1721,
+        "back_knee": -2.186,
+        "back_ankle": -3.0037,
+        "front_shoulder": 5.8792,
+        "front_elbow": -74.4822,
+        "front_wrist": 23.6615,
+        "back_shoulder": -380.643,
+        "back_elbow": 119.0249,
+        "back_wrist": -6.0214
+      }
+    },
+    {
+      "timeMs": 9067,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 6.0757,
+        "y": 1.222
+      },
+      "pose": {
+        "body": -12.7965,
+        "head": 0.7137,
+        "front_hip": -12.1144,
+        "front_knee": 5.067,
+        "front_ankle": 19.827,
+        "back_hip": 1.4407,
+        "back_knee": -1.866,
+        "back_ankle": -4.0264,
+        "front_shoulder": 4.9579,
+        "front_elbow": -66.6505,
+        "front_wrist": 25.2935,
+        "back_shoulder": -380.4868,
+        "back_elbow": 109.6579,
+        "back_wrist": -11.7597
+      }
+    },
+    {
+      "timeMs": 9100,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 5.7255,
+        "y": 1.1932
+      },
+      "pose": {
+        "body": -12.0916,
+        "head": 0.6995,
+        "front_hip": -11.5552,
+        "front_knee": 4.6366,
+        "front_ankle": 19.8673,
+        "back_hip": 1.7271,
+        "back_knee": -1.5892,
+        "back_ankle": -4.8311,
+        "front_shoulder": 3.0535,
+        "front_elbow": -57.7323,
+        "front_wrist": 24.9183,
+        "back_shoulder": -378.6717,
+        "back_elbow": 99.3395,
+        "back_wrist": -17.0292
+      }
+    },
+    {
+      "timeMs": 9133,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 5.3669,
+        "y": 1.1703
+      },
+      "pose": {
+        "body": -11.4873,
+        "head": 0.7065,
+        "front_hip": -10.9955,
+        "front_knee": 4.2926,
+        "front_ankle": 19.5077,
+        "back_hip": 2.0115,
+        "back_knee": -1.3342,
+        "back_ankle": -5.4568,
+        "front_shoulder": 0.1824,
+        "front_elbow": -47.3361,
+        "front_wrist": 22.836,
+        "back_shoulder": -375.7588,
+        "back_elbow": 88.0211,
+        "back_wrist": -21.9842
+      }
+    },
+    {
+      "timeMs": 9167,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 5.0231,
+        "y": 1.1491
+      },
+      "pose": {
+        "body": -10.9867,
+        "head": 0.7361,
+        "front_hip": -10.4569,
+        "front_knee": 4.0874,
+        "front_ankle": 18.9208,
+        "back_hip": 2.267,
+        "back_knee": -1.0681,
+        "back_ankle": -6.0261,
+        "front_shoulder": -3.585,
+        "front_elbow": -35.5989,
+        "front_wrist": 19.5905,
+        "back_shoulder": -372.1422,
+        "back_elbow": 76.2601,
+        "back_wrist": -26.2331
+      }
+    },
+    {
+      "timeMs": 9200,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 4.7332,
+        "y": 1.1282
+      },
+      "pose": {
+        "body": -10.5908,
+        "head": 0.7784,
+        "front_hip": -9.9852,
+        "front_knee": 4.0333,
+        "front_ankle": 18.277,
+        "back_hip": 2.4683,
+        "back_knee": -0.7929,
+        "back_ankle": -6.5834,
+        "front_shoulder": -7.7506,
+        "front_elbow": -23.8696,
+        "front_wrist": 16.0918,
+        "back_shoulder": -368.4942,
+        "back_elbow": 65.5393,
+        "back_wrist": -29.044
+      }
+    },
+    {
+      "timeMs": 9233,
+      "flip": true,
+      "easing": "linear",
+      "root": {
+        "angle": 0,
+        "x": 4.5302,
+        "y": 1.1127
+      },
+      "pose": {
+        "body": -10.3203,
+        "head": 0.8174,
+        "front_hip": -9.6559,
+        "front_knee": 4.0659,
+        "front_ankle": 17.7722,
+        "back_hip": 2.5954,
+        "back_knee": -0.5728,
+        "back_ankle": -7.0222,
+        "front_shoulder": -11.1238,
+        "front_elbow": -14.9628,
+        "front_wrist": 13.2837,
+        "back_shoulder": -365.7987,
+        "back_elbow": 58.0414,
+        "back_wrist": -30.3046
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "category": "idle",
+  "enabled": true,
+  "engineVersion": 1,
+  "keyframes": [
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 0
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -10.818,
+        "back_hip": -19.227,
+        "back_knee": 30.045,
+        "back_shoulder": -8.0,
+        "body": -3.0,
+        "front_ankle": -13.033,
+        "front_hip": -21.417,
+        "front_knee": 34.45,
+        "front_shoulder": 5.0,
+        "head": 2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.7,
+        "y": -2.1
+      },
+      "timeMs": 245
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -17.12,
+        "back_hip": -24.567,
+        "back_knee": 41.687,
+        "back_shoulder": -10.0,
+        "body": -4.0,
+        "front_ankle": -4.879,
+        "front_hip": -46.099,
+        "front_knee": 65.978,
+        "front_shoulder": 7.0,
+        "head": 4.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.2,
+        "y": -3.8
+      },
+      "timeMs": 430
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -24.023,
+        "back_hip": -25.025,
+        "back_knee": 49.048,
+        "back_shoulder": 1.0,
+        "body": 2.0,
+        "front_ankle": -4.199,
+        "front_hip": -38.502,
+        "front_knee": 42.701,
+        "front_shoulder": -6.0,
+        "head": 4.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -0.5,
+        "y": -5.1
+      },
+      "timeMs": 670
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -29.553,
+        "back_hip": -13.555,
+        "back_knee": 43.108,
+        "back_shoulder": 7.0,
+        "body": 9.0,
+        "front_ankle": -15.471,
+        "front_hip": -33.034,
+        "front_knee": 48.505,
+        "front_shoulder": -11.0,
+        "head": -6.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 6.6,
+        "y": -4.6
+      },
+      "timeMs": 940
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -30.85,
+        "back_hip": -10.171,
+        "back_knee": 41.021,
+        "back_shoulder": 11.0,
+        "body": 9.0,
+        "front_ankle": -18.483,
+        "front_hip": -31.274,
+        "front_knee": 49.757,
+        "front_shoulder": -11.0,
+        "head": -8.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 8.6,
+        "y": -4.6
+      },
+      "timeMs": 1280
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -29.629,
+        "back_hip": -14.303,
+        "back_knee": 43.932,
+        "back_shoulder": 8.0,
+        "body": 7.0,
+        "front_ankle": -15.26,
+        "front_hip": -33.569,
+        "front_knee": 48.829,
+        "front_shoulder": -8.0,
+        "head": -8.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 6.3,
+        "y": -4.7
+      },
+      "timeMs": 1540
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -16.535,
+        "back_hip": -23.959,
+        "back_knee": 40.494,
+        "back_shoulder": -7.0,
+        "body": -3.0,
+        "front_ankle": 2.192,
+        "front_hip": -32.702,
+        "front_knee": 30.51,
+        "front_shoulder": 5.0,
+        "head": 3.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.2,
+        "y": -3.6
+      },
+      "timeMs": 1870
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -13.615,
+        "back_hip": -21.649,
+        "back_knee": 35.264,
+        "back_shoulder": -6.0,
+        "body": -4.0,
+        "front_ankle": 0.785,
+        "front_hip": -43.164,
+        "front_knee": 62.379,
+        "front_shoulder": 7.0,
+        "head": 5.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.5,
+        "y": -2.8
+      },
+      "timeMs": 2040
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -10.629,
+        "back_hip": -13.974,
+        "back_knee": 24.603,
+        "body": -2.0,
+        "front_ankle": -12.842,
+        "front_hip": -16.166,
+        "front_knee": 29.008,
+        "front_shoulder": 3.0,
+        "head": 2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -1.5,
+        "y": -1.4
+      },
+      "timeMs": 2220
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 2540
+    }
+  ],
+  "name": {
+    "en": "Shift weight",
+    "zh-CN": "换换重心"
+  }
+}

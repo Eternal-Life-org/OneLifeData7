@@ -1,0 +1,196 @@
+{
+  "category": "idle",
+  "enabled": true,
+  "engineVersion": 1,
+  "keyframes": [
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 0
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -9.806,
+        "back_hip": -16.337,
+        "back_knee": 26.143,
+        "back_shoulder": 7.0,
+        "body": -3.0,
+        "front_ankle": -12.019,
+        "front_hip": -18.529,
+        "front_knee": 30.549,
+        "front_shoulder": -5.0,
+        "head": 2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -2.9,
+        "y": -1.6
+      },
+      "timeMs": 280
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -13.673,
+        "back_hip": -21.0,
+        "back_knee": 34.672,
+        "back_shoulder": 11.0,
+        "body": -4.0,
+        "front_ankle": -29.24,
+        "front_hip": -38.508,
+        "front_knee": 55.748,
+        "front_shoulder": -5.0,
+        "head": 6.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.2,
+        "y": -2.7
+      },
+      "timeMs": 520
+    },
+    {
+      "flip": false,
+      "pose": {
+        "back_ankle": -13.748,
+        "back_hip": -21.55,
+        "back_knee": 35.298,
+        "back_shoulder": 8.0,
+        "body": -3.0,
+        "front_ankle": -62.899,
+        "front_hip": -34.62,
+        "front_knee": 53.518,
+        "front_shoulder": -3.0,
+        "head": 6.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.4,
+        "y": -2.8
+      },
+      "timeMs": 710
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -14.477,
+        "back_hip": -21.592,
+        "back_knee": 36.069,
+        "back_shoulder": 8.0,
+        "body": -1.0,
+        "front_ankle": -9.282,
+        "front_hip": -27.927,
+        "front_knee": 37.209,
+        "front_shoulder": -3.0,
+        "head": 7.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.1,
+        "y": -2.9
+      },
+      "timeMs": 880
+    },
+    {
+      "flip": false,
+      "pose": {
+        "back_ankle": -13.748,
+        "back_hip": -21.55,
+        "back_knee": 35.298,
+        "back_shoulder": 8.0,
+        "body": -3.0,
+        "front_ankle": -55.705,
+        "front_hip": -34.236,
+        "front_knee": 51.941,
+        "front_shoulder": -3.0,
+        "head": 6.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.4,
+        "y": -2.8
+      },
+      "timeMs": 1090
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -14.477,
+        "back_hip": -21.592,
+        "back_knee": 36.069,
+        "back_shoulder": 8.0,
+        "body": -1.0,
+        "front_ankle": -9.282,
+        "front_hip": -27.927,
+        "front_knee": 37.209,
+        "front_shoulder": -3.0,
+        "head": 7.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -3.1,
+        "y": -2.9
+      },
+      "timeMs": 1240
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -13.623,
+        "back_hip": -19.773,
+        "back_knee": 33.396,
+        "back_shoulder": 8.0,
+        "body": -3.0,
+        "front_ankle": -15.013,
+        "front_hip": -35.49,
+        "front_knee": 59.503,
+        "front_shoulder": -4.0,
+        "head": 5.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -2.7,
+        "y": -2.5
+      },
+      "timeMs": 1460
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -10.556,
+        "back_hip": -12.091,
+        "back_knee": 22.647,
+        "back_shoulder": 3.0,
+        "body": -1.0,
+        "front_ankle": -12.768,
+        "front_hip": -14.284,
+        "front_knee": 27.052,
+        "head": 2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -0.7,
+        "y": -1.2
+      },
+      "timeMs": 1640
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 1920
+    }
+  ],
+  "name": {
+    "en": "Tap toes",
+    "zh-CN": "点点脚尖"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "category": "idle",
+  "enabled": true,
+  "engineVersion": 1,
+  "keyframes": [
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 0
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -12.154,
+        "back_hip": -11.878,
+        "back_knee": 24.032,
+        "back_shoulder": 3.0,
+        "body": 1.0,
+        "front_ankle": -14.366,
+        "front_elbow": -36.0,
+        "front_hip": -14.071,
+        "front_knee": 28.437,
+        "front_shoulder": -26.0,
+        "front_wrist": 5.0,
+        "head": 3.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 0.1,
+        "y": -1.35
+      },
+      "timeMs": 300
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -8.306,
+        "back_elbow": -7.0,
+        "back_hip": -9.845,
+        "back_knee": 18.15,
+        "back_shoulder": 8.0,
+        "body": -3.0,
+        "front_ankle": -10.516,
+        "front_elbow": -133.2,
+        "front_hip": -12.04,
+        "front_knee": 22.555,
+        "front_shoulder": -83.9,
+        "front_wrist": 9.2,
+        "head": -9.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -0.7,
+        "y": -0.8
+      },
+      "timeMs": 650
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -6.389,
+        "back_elbow": -7.0,
+        "back_hip": -8.375,
+        "back_knee": 14.764,
+        "back_shoulder": 12.0,
+        "body": -6.0,
+        "front_ankle": -8.598,
+        "front_elbow": -137.1,
+        "front_hip": -10.571,
+        "front_knee": 19.169,
+        "front_shoulder": -92.9,
+        "front_wrist": 13.0,
+        "head": -15.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -0.9,
+        "y": -0.55
+      },
+      "timeMs": 1020
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -6.389,
+        "back_elbow": -7.0,
+        "back_hip": -8.375,
+        "back_knee": 14.764,
+        "back_shoulder": 10.0,
+        "body": -5.0,
+        "front_ankle": -8.598,
+        "front_elbow": -137.3,
+        "front_hip": -10.571,
+        "front_knee": 19.169,
+        "front_shoulder": -91.5,
+        "front_wrist": 12.7,
+        "head": -13.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -0.9,
+        "y": -0.55
+      },
+      "timeMs": 1370
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -10.249,
+        "back_elbow": -3.0,
+        "back_hip": -11.335,
+        "back_knee": 21.585,
+        "back_shoulder": 5.0,
+        "body": -1.0,
+        "front_ankle": -12.461,
+        "front_elbow": -140.2,
+        "front_hip": -13.529,
+        "front_knee": 25.99,
+        "front_shoulder": -68.5,
+        "front_wrist": 3.6,
+        "head": -4.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": -0.5,
+        "y": -1.1
+      },
+      "timeMs": 1630
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -11.452,
+        "back_hip": -11.07,
+        "back_knee": 22.523,
+        "back_shoulder": 4.0,
+        "body": 1.0,
+        "front_ankle": -13.664,
+        "front_elbow": -40.0,
+        "front_hip": -13.264,
+        "front_knee": 26.928,
+        "front_shoulder": -35.0,
+        "head": 3.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 0.15,
+        "y": -1.2
+      },
+      "timeMs": 1890
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 2340
+    }
+  ],
+  "name": {
+    "en": "Cover a yawn",
+    "zh-CN": "掩嘴打哈欠"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "engineVersion": 1,
+  "enabled": false,
+  "category": "dance",
+  "name": {
+    "zh-CN": "左右摇摆",
+    "en": "Side sway"
+  },
+  "keyframes": [
+    {
+      "flip": false,
+      "timeMs": 0,
+      "easing": "smooth",
+      "root": {
+        "x": 0,
+        "y": 0
+      },
+      "pose": {
+        "body": 0,
+        "head": 0,
+        "front_shoulder": 0,
+        "back_shoulder": 0,
+        "front_knee": 0,
+        "back_knee": 0
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 400,
+      "easing": "smooth",
+      "root": {
+        "x": 6,
+        "y": 3
+      },
+      "pose": {
+        "body": 8,
+        "head": -8,
+        "front_shoulder": -30,
+        "back_shoulder": 30,
+        "front_knee": 18,
+        "back_knee": 0
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 800,
+      "easing": "smooth",
+      "root": {
+        "x": -6,
+        "y": 3
+      },
+      "pose": {
+        "body": -8,
+        "head": 8,
+        "front_shoulder": 30,
+        "back_shoulder": -30,
+        "front_knee": 0,
+        "back_knee": 18
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 1200,
+      "easing": "smooth",
+      "root": {
+        "x": 6,
+        "y": 3
+      },
+      "pose": {
+        "body": 8,
+        "head": -8,
+        "front_shoulder": -30,
+        "back_shoulder": 30,
+        "front_knee": 18,
+        "back_knee": 0
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 1600,
+      "easing": "smooth",
+      "root": {
+        "x": -6,
+        "y": 3
+      },
+      "pose": {
+        "body": -8,
+        "head": 8,
+        "front_shoulder": 30,
+        "back_shoulder": -30,
+        "front_knee": 0,
+        "back_knee": 18
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 2000,
+      "easing": "smooth",
+      "root": {
+        "x": 0,
+        "y": 0
+      },
+      "pose": {
+        "body": 0,
+        "head": 0,
+        "front_shoulder": 0,
+        "back_shoulder": 0,
+        "front_knee": 0,
+        "back_knee": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "engineVersion": 1,
+  "enabled": true,
+  "category": "idle",
+  "name": {
+    "zh-CN": "低头看脚边",
+    "en": "Look down at feet"
+  },
+  "keyframes": [
+    {
+      "timeMs": 0,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {}
+    },
+    {
+      "timeMs": 220,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 4,
+        "head": 9,
+        "front_shoulder": 3,
+        "front_elbow": -5,
+        "back_shoulder": -4
+      }
+    },
+    {
+      "timeMs": 540,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 22,
+        "head": 17,
+        "front_shoulder": 9,
+        "front_elbow": -10,
+        "front_wrist": 5,
+        "back_shoulder": -9,
+        "back_elbow": -9
+      }
+    },
+    {
+      "timeMs": 820,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 31,
+        "head": 17,
+        "front_shoulder": 13,
+        "front_elbow": -12,
+        "front_wrist": 7,
+        "back_shoulder": -14,
+        "back_elbow": -8
+      }
+    },
+    {
+      "timeMs": 1190,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 29,
+        "head": 14,
+        "front_shoulder": 11,
+        "front_elbow": -10,
+        "front_wrist": 6,
+        "back_shoulder": -12,
+        "back_elbow": -8
+      }
+    },
+    {
+      "timeMs": 1460,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 18,
+        "head": 9,
+        "front_shoulder": 6,
+        "front_elbow": -7,
+        "front_wrist": 3,
+        "back_shoulder": -10,
+        "back_elbow": -5
+      }
+    },
+    {
+      "timeMs": 1870,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 2,
+        "head": 3,
+        "front_shoulder": -3,
+        "front_elbow": -4,
+        "back_shoulder": -3
+      }
+    },
+    {
+      "timeMs": 2160,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {}
+    }
+  ]
+}

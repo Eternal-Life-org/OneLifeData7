@@ -1,0 +1,114 @@
+{
+  "engineVersion": 1,
+  "enabled": true,
+  "category": "idle",
+  "name": {
+    "zh-CN": "挠挠头",
+    "en": "Scratch head"
+  },
+  "keyframes": [
+    {
+      "timeMs": 0,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {}
+    },
+    {
+      "timeMs": 230,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 1,
+        "head": -3,
+        "front_shoulder": -56,
+        "front_elbow": -33,
+        "front_wrist": -5,
+        "back_shoulder": 4
+      }
+    },
+    {
+      "timeMs": 575,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 3,
+        "head": -4,
+        "back_shoulder": 7,
+        "front_shoulder": -133.8,
+        "front_elbow": -34.4,
+        "front_wrist": -74.8
+      }
+    },
+    {
+      "timeMs": 730,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 3,
+        "head": -2,
+        "back_shoulder": 7,
+        "front_shoulder": -120.2,
+        "front_elbow": -51.2,
+        "front_wrist": -93.6
+      }
+    },
+    {
+      "timeMs": 890,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 2,
+        "head": -4,
+        "back_shoulder": 6,
+        "front_shoulder": -138.5,
+        "front_elbow": -26.0,
+        "front_wrist": -77.6
+      }
+    },
+    {
+      "timeMs": 1050,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 3,
+        "head": -2,
+        "back_shoulder": 7,
+        "front_shoulder": -120.2,
+        "front_elbow": -51.2,
+        "front_wrist": -93.6
+      }
+    },
+    {
+      "timeMs": 1210,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 2,
+        "head": -3,
+        "back_shoulder": 5,
+        "front_shoulder": -133.8,
+        "front_elbow": -34.4,
+        "front_wrist": -70.8
+      }
+    },
+    {
+      "timeMs": 1470,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 1,
+        "head": 1,
+        "front_shoulder": -83,
+        "front_elbow": -44,
+        "front_wrist": -6,
+        "back_shoulder": 3
+      }
+    },
+    {
+      "timeMs": 2060,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {}
+    }
+  ]
+}

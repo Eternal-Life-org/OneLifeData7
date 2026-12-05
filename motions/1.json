@@ -1,0 +1,59 @@
+{
+  "engineVersion": 1,
+  "enabled": false,
+  "category": "social",
+  "name": {
+    "zh-CN": "挥手",
+    "en": "Wave"
+  },
+  "keyframes": [
+    {
+      "flip": false,
+      "timeMs": 0,
+      "easing": "smooth",
+      "pose": {}
+    },
+    {
+      "flip": false,
+      "timeMs": 300,
+      "easing": "smooth",
+      "pose": {
+        "front_shoulder": -125,
+        "front_elbow": -25
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 600,
+      "easing": "smooth",
+      "pose": {
+        "front_shoulder": -125,
+        "front_elbow": 25
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 900,
+      "easing": "smooth",
+      "pose": {
+        "front_shoulder": -125,
+        "front_elbow": -25
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 1200,
+      "easing": "smooth",
+      "pose": {
+        "front_shoulder": -125,
+        "front_elbow": 25
+      }
+    },
+    {
+      "flip": false,
+      "timeMs": 1600,
+      "easing": "smooth",
+      "pose": {}
+    }
+  ]
+}

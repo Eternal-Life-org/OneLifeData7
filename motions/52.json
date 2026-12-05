@@ -1,0 +1,100 @@
+{
+  "engineVersion": 1,
+  "enabled": true,
+  "category": "idle",
+  "name": {
+    "zh-CN": "掸掸衣服",
+    "en": "Brush off clothes"
+  },
+  "keyframes": [
+    {
+      "timeMs": 0,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {}
+    },
+    {
+      "timeMs": 180,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 2,
+        "head": 6,
+        "front_shoulder": -22,
+        "front_elbow": 37,
+        "back_shoulder": 5
+      }
+    },
+    {
+      "timeMs": 470,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 5,
+        "head": 10,
+        "back_shoulder": 10,
+        "front_shoulder": -16.1,
+        "front_elbow": 158.1,
+        "front_wrist": -20.0
+      }
+    },
+    {
+      "timeMs": 700,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 7,
+        "head": 12,
+        "back_shoulder": 12,
+        "front_shoulder": -54.4,
+        "front_elbow": 109.8,
+        "front_wrist": -18.4
+      }
+    },
+    {
+      "timeMs": 950,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 6,
+        "head": 9,
+        "back_shoulder": 11,
+        "front_shoulder": -80.8,
+        "front_elbow": 163.6,
+        "front_wrist": 18.2
+      }
+    },
+    {
+      "timeMs": 1200,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 8,
+        "head": 13,
+        "back_shoulder": 10,
+        "front_shoulder": -54.9,
+        "front_elbow": 87.7,
+        "front_wrist": -38.8
+      }
+    },
+    {
+      "timeMs": 1410,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {
+        "body": 5,
+        "head": 8,
+        "front_shoulder": -23,
+        "front_elbow": 33,
+        "front_wrist": -10,
+        "back_shoulder": 5
+      }
+    },
+    {
+      "timeMs": 1820,
+      "flip": false,
+      "easing": "smooth",
+      "pose": {}
+    }
+  ]
+}

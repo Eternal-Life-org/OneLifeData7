@@ -1,0 +1,195 @@
+{
+  "category": "idle",
+  "enabled": true,
+  "engineVersion": 1,
+  "keyframes": [
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 0
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -21.326,
+        "back_elbow": -10.0,
+        "back_hip": -18.586,
+        "back_knee": 39.912,
+        "back_shoulder": -10.0,
+        "body": 19.0,
+        "front_ankle": -23.545,
+        "front_elbow": -16.0,
+        "front_hip": -20.773,
+        "front_knee": 44.317,
+        "front_shoulder": -13.0,
+        "head": 2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 1.1,
+        "y": -3.5
+      },
+      "timeMs": 300
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -36.959,
+        "back_elbow": -21.0,
+        "back_hip": -29.066,
+        "back_knee": 66.025,
+        "back_shoulder": -17.0,
+        "body": 47.0,
+        "front_ankle": -39.19,
+        "front_elbow": 69.3,
+        "front_hip": -31.24,
+        "front_knee": 70.43,
+        "front_shoulder": -46.3,
+        "front_wrist": -75.0,
+        "head": -1.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 2.8,
+        "y": -9.1
+      },
+      "timeMs": 610
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -39.541,
+        "back_elbow": -23.0,
+        "back_hip": -30.57,
+        "back_knee": 70.111,
+        "back_shoulder": -19.0,
+        "body": 57.0,
+        "front_ankle": -41.774,
+        "front_elbow": 28.2,
+        "front_hip": -32.742,
+        "front_knee": 74.516,
+        "front_shoulder": -27.6,
+        "front_wrist": -60.6,
+        "head": -6.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 3.1,
+        "y": -10.2
+      },
+      "timeMs": 810
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -37.487,
+        "back_elbow": -22.0,
+        "back_hip": -29.282,
+        "back_knee": 66.769,
+        "back_shoulder": -18.0,
+        "body": 49.0,
+        "front_ankle": -39.719,
+        "front_elbow": 69.6,
+        "front_hip": -31.455,
+        "front_knee": 71.174,
+        "front_shoulder": -51.6,
+        "front_wrist": -70.0,
+        "head": -3.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 2.9,
+        "y": -9.3
+      },
+      "timeMs": 980
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -39.141,
+        "back_elbow": -23.0,
+        "back_hip": -30.223,
+        "back_knee": 69.365,
+        "back_shoulder": -20.0,
+        "body": 56.0,
+        "front_ankle": -41.374,
+        "front_elbow": 30.5,
+        "front_hip": -32.395,
+        "front_knee": 73.77,
+        "front_shoulder": -28.8,
+        "front_wrist": -61.7,
+        "head": -6.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 3.1,
+        "y": -10.0
+      },
+      "timeMs": 1150
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -32.28,
+        "back_elbow": -19.0,
+        "back_hip": -26.082,
+        "back_knee": 58.362,
+        "back_shoulder": -13.0,
+        "body": 35.0,
+        "front_ankle": -34.507,
+        "front_elbow": 62.4,
+        "front_hip": -28.259,
+        "front_knee": 62.767,
+        "front_shoulder": -37.7,
+        "front_wrist": -60.7,
+        "head": 5.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 2.3,
+        "y": -7.2
+      },
+      "timeMs": 1360
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {
+        "back_ankle": -16.04,
+        "back_hip": -14.353,
+        "back_knee": 30.393,
+        "back_shoulder": -7.0,
+        "body": 13.0,
+        "front_ankle": -18.255,
+        "front_elbow": -8.0,
+        "front_hip": -16.543,
+        "front_knee": 34.798,
+        "front_shoulder": -9.0,
+        "head": 2.0
+      },
+      "root": {
+        "angle": 0.0,
+        "x": 0.7,
+        "y": -2.1
+      },
+      "timeMs": 1680
+    },
+    {
+      "easing": "smooth",
+      "flip": false,
+      "pose": {},
+      "timeMs": 2100
+    }
+  ],
+  "name": {
+    "en": "Brush off pant leg",
+    "zh-CN": "拍拍裤腿"
+  }
+}

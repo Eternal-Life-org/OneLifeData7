@@ -1,0 +1,28 @@
+{
+  "engineVersion": 1,
+  "enabled": false,
+  "category": "idle",
+  "name": { "zh-CN": "伸懒腰", "en": "Stretch" },
+  "keyframes": [
+    { "timeMs": 0, "easing": "smooth", "pose": {} },
+    { "timeMs": 320, "easing": "smooth", "pose": {
+      "body": 3, "head": 2, "front_shoulder": -26, "front_elbow": -48,
+      "back_shoulder": 33, "back_elbow": 39, "front_hip": -3, "back_hip": -3
+    } },
+    { "timeMs": 850, "easing": "smooth", "pose": {
+      "body": -4, "head": -4, "front_shoulder": -142, "front_elbow": -20,
+      "front_wrist": 12, "back_shoulder": 149, "back_elbow": 14,
+      "back_wrist": -9, "front_hip": 4, "back_hip": 4
+    } },
+    { "timeMs": 1320, "easing": "smooth", "pose": {
+      "body": -2, "head": -7, "front_shoulder": -150, "front_elbow": -10,
+      "front_wrist": 6, "back_shoulder": 154, "back_elbow": 8,
+      "back_wrist": -5, "front_hip": 2, "back_hip": 2
+    } },
+    { "timeMs": 1840, "easing": "smooth", "pose": {
+      "body": 1, "head": 1, "front_shoulder": -56, "front_elbow": -29,
+      "back_shoulder": 59, "back_elbow": 24, "front_hip": -1, "back_hip": -1
+    } },
+    { "timeMs": 2430, "easing": "smooth", "pose": {} }
+  ]
+}

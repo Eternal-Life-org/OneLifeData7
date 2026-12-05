@@ -1,0 +1,22 @@
+{
+  "engineVersion": 1,
+  "enabled": false,
+  "category": "idle",
+  "name": { "zh-CN": "张望", "en": "Look around" },
+  "keyframes": [
+    { "timeMs": 0, "easing": "smooth", "pose": {} },
+    { "timeMs": 480, "easing": "smooth", "pose": {
+      "body": 4, "head": -11, "front_shoulder": -83, "front_elbow": -117,
+      "front_wrist": 22, "back_shoulder": 8, "front_hip": -4, "back_hip": -4
+    } },
+    { "timeMs": 960, "easing": "smooth", "pose": {
+      "body": 6, "head": -14, "front_shoulder": -85, "front_elbow": -115,
+      "front_wrist": 18, "back_shoulder": 9, "front_hip": -6, "back_hip": -6
+    } },
+    { "timeMs": 1440, "easing": "smooth", "pose": {
+      "body": 3, "head": 1, "front_shoulder": -80, "front_elbow": -119,
+      "front_wrist": 25, "back_shoulder": 5, "front_hip": -3, "back_hip": -3
+    } },
+    { "timeMs": 2140, "easing": "smooth", "pose": {} }
+  ]
+}
