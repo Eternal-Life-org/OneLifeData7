@@ -1,5 +1,5 @@
 id=35806
-剑桥学院包Poipack
+剑桥学院包Cambridge College Bag
 containable=1
 containSize=2.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

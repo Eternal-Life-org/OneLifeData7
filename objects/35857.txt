@@ -1,5 +1,5 @@
 id=35857
-纸翅膀与战剑Paper Wings# 竹篁绿 30S
+纸翅膀与战剑Paper Wings and Battle Sword# 竹篁绿 30S
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

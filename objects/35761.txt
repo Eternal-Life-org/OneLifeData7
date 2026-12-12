@@ -1,5 +1,5 @@
 id=35761
-干球形仙人掌切割Dry Cactus Sapling Cutting
+干球形仙人掌切割Dry Globular Cactus Cutting
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

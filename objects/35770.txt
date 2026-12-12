@@ -1,5 +1,5 @@
 id=35770
-大芦荟big Aloe
+大芦荟Big Aloe Vera
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

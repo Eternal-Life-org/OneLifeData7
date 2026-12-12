@@ -1,5 +1,5 @@
 id=35934
-一碗开孔菠萝Pineapple
+一碗开孔菠萝Bowl of Cored Pineapple
 containable=1
 containSize=2.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

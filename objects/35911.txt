@@ -1,5 +1,5 @@
 id=35911
-蓝花楹树Small Wisteria Tree# W
+蓝花楹树Jacaranda Tree# W
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3
@@ -31,7 +31,7 @@ slotSize=1.000000
 slotsLocked=0
 numSprites=1
 spriteID=116334
-pos=-5.000000,105.000000
+pos=-5.000000,110.000000
 rot=0.000000
 hFlip=1
 color=1.000000,1.000000,1.000000
@@ -46,4 +46,4 @@ frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
-pixHeight=224
+pixHeight=229

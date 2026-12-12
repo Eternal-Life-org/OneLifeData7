@@ -1,5 +1,5 @@
 id=35700
-木桌上的西瓜Wooden Table
+木桌上的西瓜Watermelon on Wooden Table
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

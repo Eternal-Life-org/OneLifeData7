@@ -1,5 +1,5 @@
 id=35929
-去头菠萝Pineapple# +emotEat_28_5
+去头菠萝Topped Pineapple# +emotEat_28_5
 containable=1
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

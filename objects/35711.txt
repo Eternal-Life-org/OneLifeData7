@@ -1,5 +1,5 @@
 id=35711
-半个西瓜Watermelon
+半个西瓜Half Watermelon
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

@@ -1,5 +1,5 @@
 id=35914
-带蓝花楹树剪枝的剪刀Shears with Ash Cutting
+带蓝花楹树剪枝的剪刀Shears with Jacaranda Cutting
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

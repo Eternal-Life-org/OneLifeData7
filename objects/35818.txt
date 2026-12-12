@@ -1,5 +1,5 @@
 id=35818
-苏格兰学院包Poipack
+苏格兰学院包Scottish College Bag
 containable=1
 containSize=2.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

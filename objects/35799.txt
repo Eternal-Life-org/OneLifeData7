@@ -1,5 +1,5 @@
 id=35799
-也许喷了芦荟Perhaps sprayed Watermelon
+也许喷了芦荟Perhaps sprayed Aloe Vera
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

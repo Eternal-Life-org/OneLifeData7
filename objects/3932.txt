@@ -1,5 +1,5 @@
 id=3932
-一堆金锭Stack of Electrum Ingots
+一堆琥珀金锭Stack of Electrum Ingots
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

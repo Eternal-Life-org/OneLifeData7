@@ -1,5 +1,5 @@
 id=35913
-干蓝花楹苗Dry Cactus Sapling Cutting
+干蓝花楹苗Dry Jacaranda Sapling
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

@@ -1,6 +1,6 @@
 parentID=35682
 pattern
-numObjects=24
+numObjects=23
 31416
 7283
 7269
@@ -24,4 +24,3 @@ numObjects=24
 7285
 7278
 7271
-35795

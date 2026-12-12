@@ -1,5 +1,5 @@
 id=35684
-查询 全服不可购买与获得
+查询全服不可购买与获得Query Not Obtainable on Any Server
 containable=0
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

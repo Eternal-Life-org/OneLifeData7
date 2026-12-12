@@ -1,5 +1,5 @@
 id=35505
-工作台上的细弹簧和黄铜阀体
+工作台上的细弹簧和黄铜阀体Fine Spring and Brass Valve Body on Work Bench
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

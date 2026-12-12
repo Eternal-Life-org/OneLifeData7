@@ -1,5 +1,5 @@
 id=35508
-工作台上的灌溉喷嘴
+工作台上的灌溉喷嘴Irrigation Nozzle on Work Bench
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

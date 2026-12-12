@@ -1,5 +1,5 @@
 id=33333
-1
+占位符Placeholders
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3
@@ -31,8 +31,8 @@ slotSize=1.000000
 slotStyle=1
 slotsLocked=0
 numSprites=1
-spriteID=72
-pos=-3.000000,-27.000000
+spriteID=30292
+pos=-8.000000,-22.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000

@@ -16,4 +16,6 @@ working/
 imgui.ini
 log.txt
 OneLife*
+
 /.onelife-server/
+.onelife-server.lock

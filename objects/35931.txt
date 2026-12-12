@@ -1,5 +1,5 @@
 id=35931
-去头菠萝Pineapple# +yum35929
+去头菠萝Topped Pineapple# +yum35929
 containable=1
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

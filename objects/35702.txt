@@ -1,5 +1,5 @@
 id=35702
-木桌上的半个西瓜Wooden Table
+木桌上的半个西瓜Half Watermelon on Wooden Table
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

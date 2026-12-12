@@ -1,5 +1,5 @@
 id=35805
-怪兽包Poipack
+怪兽包Monster Backpack
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=14

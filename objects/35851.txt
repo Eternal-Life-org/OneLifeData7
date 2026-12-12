@@ -1,5 +1,5 @@
 id=35851
-纸翅膀与战剑Paper Wings# 淡罗云紫
+纸翅膀与战剑Paper Wings and Battle Sword# 淡罗云紫
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

@@ -1,5 +1,5 @@
 id=35759
-球形仙人掌剪枝Cactus Cutting
+球形仙人掌剪枝Globular Cactus Cutting
 containable=1
 containSize=1.000000,vertSlotRot=-0.500000
 permanent=0,minPickupAge=3

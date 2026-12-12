@@ -1,5 +1,5 @@
 id=35801
-也许喷了柱形仙人掌Perhaps sprayed Watermelon# 2
+也许喷了柱形仙人掌Perhaps sprayed Columnar Cactus# 2
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

@@ -1,5 +1,5 @@
 id=35683
-查询 主服不可购买与获得
+查询主服不可购买与获得Query Not Obtainable on Main Server
 containable=0
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

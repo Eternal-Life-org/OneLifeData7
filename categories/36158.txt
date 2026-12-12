@@ -1,0 +1,5 @@
+parentID=36158
+probSet
+numObjects=2
+33989 0.667000
+618 0.333000

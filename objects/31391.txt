@@ -31,7 +31,7 @@ slotSize=1.000000
 slotsLocked=0
 numSprites=7
 spriteID=30434
-pos=2.000000,-37.000000
+pos=-3.000000,-32.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -40,7 +40,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=30435
-pos=10.000000,-42.000000
+pos=5.000000,-37.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -49,7 +49,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=30448
-pos=-8.000000,-3.000000
+pos=-13.000000,2.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -58,7 +58,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=30448
-pos=24.000000,0.000000
+pos=19.000000,5.000000
 rot=0.000000
 hFlip=1
 color=1.000000,1.000000,1.000000
@@ -67,7 +67,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=30448
-pos=47.000000,-51.000000
+pos=42.000000,-46.000000
 rot=0.250000
 hFlip=1
 color=1.000000,1.000000,1.000000
@@ -76,7 +76,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=30448
-pos=4.000000,-80.000000
+pos=-1.000000,-75.000000
 rot=0.500000
 hFlip=1
 color=1.000000,1.000000,1.000000
@@ -85,7 +85,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=30448
-pos=14.000000,11.000000
+pos=9.000000,16.000000
 rot=0.000000
 hFlip=1
 color=1.000000,1.000000,1.000000

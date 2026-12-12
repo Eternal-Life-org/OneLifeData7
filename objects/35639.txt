@@ -1,5 +1,5 @@
 id=35639
-地质检测仪# 岩体严重变形 3x3 2S
+地质检测仪Geological Detector# 岩体严重变形 3x3 2S
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

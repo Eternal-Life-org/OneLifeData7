@@ -29,7 +29,7 @@ creationSoundForce=0
 numSlots=1#timeStretch=1.000000
 slotSize=1.000000
 slotsLocked=0
-slotPos=0.000000,-27.000000,vert=1,parent=-1
+slotPos=1.000000,-27.000000,vert=1,parent=-1
 numSprites=9
 spriteID=1549
 pos=-9.000000,-8.000000

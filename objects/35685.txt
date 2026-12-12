@@ -1,5 +1,5 @@
 id=35685
-查询 主服不可购买 特殊获得
+查询主服不可购买特殊获得Query Special Obtainment on Main Server
 containable=0
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

@@ -1,8 +1,8 @@
 id=35428
 一堆绿柱石Beryl Pile
-containable=1
+containable=0
 containSize=1.000000,vertSlotRot=0.000000
-permanent=0,minPickupAge=3
+permanent=1,minPickupAge=3
 noFlip=0
 sideAccess=0
 heldInHand=1
@@ -29,7 +29,7 @@ creationSoundForce=0
 numSlots=0#timeStretch=1.000000
 slotSize=1.000000
 slotsLocked=0
-numSprites=13
+numSprites=14
 spriteID=31179
 pos=-13.000000,0.000000
 rot=0.000000
@@ -142,12 +142,21 @@ spriteID=2278
 pos=0.000000,-19.000000
 rot=0.000000
 hFlip=0
-color=0.133403,0.392606,0.181775
+color=0.133403,0.392606,0.181096
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spritesAdditiveBlend=1,5,7,9,10,12
+spriteID=31124
+pos=-6.000000,-25.000000
+rot=0.000000
+hFlip=0
+color=0.333000,0.193806,0.000000
+ageRange=-1.000000,-1.000000
+parent=-1
+invisHolding=0,invisWorn=0,behindSlots=0
+invisCont=0
+spritesAdditiveBlend=1,5,7,9,10,12,13
 headIndex=-1
 bodyIndex=-1
 backFootIndex=-1

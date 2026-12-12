@@ -1,5 +1,5 @@
 id=11628
-一堆金金银Pile of Electrum
+一堆琥珀金矿Pile of Electrum
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

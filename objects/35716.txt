@@ -1,5 +1,5 @@
 id=35716
-一碗浸泡西瓜种子Watermelon in Clay Bowl
+一碗浸泡西瓜种子Bowl of Soaked Watermelon Seeds
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

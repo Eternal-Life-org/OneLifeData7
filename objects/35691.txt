@@ -1,5 +1,5 @@
 id=35691
-干燥的西瓜苗Dry Planted Watermelon Seed
+干燥的西瓜苗Dry Watermelon Sprout
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

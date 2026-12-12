@@ -1,5 +1,5 @@
 id=35776
-菠萝冠芽Pineapple
+菠萝冠芽Pineapple Crown
 containable=1
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

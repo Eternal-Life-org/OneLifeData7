@@ -1,5 +1,5 @@
 id=35613
-一碗高岭土粉和无水乙醇
+一碗高岭土粉和无水乙醇Bowl of Kaolin Powder and Ethanol
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

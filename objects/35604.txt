@@ -1,5 +1,5 @@
 id=35604
-被木钳夹着的一碗偏高岭土粉
+被木钳夹着的一碗偏高岭土粉Bowl of Metakaolin Powder in Wooden Tongs
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

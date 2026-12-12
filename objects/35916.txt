@@ -1,5 +1,5 @@
 id=35916
-生根的蓝花楹树剪枝Cactus Cutting
+生根的蓝花楹树剪枝Rooting Jacaranda Cutting
 containable=1
 containSize=1.000000,vertSlotRot=-0.500000
 permanent=0,minPickupAge=3

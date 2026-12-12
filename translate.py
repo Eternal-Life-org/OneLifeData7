@@ -37,10 +37,18 @@ xlsx 结构 (Elife sheet, 按表头识别列):
 后缀规范: 每个 # 后必须有一个空格(行业规范)。脚本读表时自动规范化,
 '#Flowering' 与 '# Flowering' 视为同一后缀, 输出统一为 '# Flowering'。
 
+词条(机制标签): 名字行里 +xxx / &xxx 这类以特殊符号开头的空白分隔 token
+是引擎 strstr 读取的功能标签(全表见 claude AI/_tags_pdf.txt
+「OneLifeData7 描述行标签大全」)。它们属于 # 后面的后缀区, 不算名字:
+    - 读本地行(菜单1/2)时: 名字区里的 +/& 词条被拆出去, 只进 D 列后缀
+    - 写本地行(模式1/2/3)时: B/C 里若仍残留词条, 也只会写一份, 不重复
+    - 后缀与词条按 token 去重, 同一个 +xxx 永远只出现一次
+    - 顺带清掉零宽字符(U+200B 等隐形字符会切断 strstr 匹配)
+
 三种模式构建的第2行:
-    1 翻译英文:  English + 后缀
-    2 翻译中文:  Chinese + 后缀
-    3 追加英文:  Chinese + English + 后缀   (名字与后缀拼接均无额外空格)
+    1 翻译英文:  English + 后缀(含词条)
+    2 翻译中文:  Chinese + 后缀(含词条)
+    3 追加英文:  Chinese + English + 后缀(含词条)   (名字与后缀拼接均无额外空格)
 
 扫描规则(覆盖前) —— 只检查名字, 不检查后缀:
     - object 文件不存在       -> warning (跳过, 不阻止覆盖)
@@ -197,12 +205,12 @@ def read_xlsx(xlsx_path):
 
 
 def clean_cell(s):
-    """单元格清洗: 去内部回车换行, 去前后空白"""
+    """单元格清洗: 去内部回车换行, 去前后空白, 去零宽隐形字符"""
     if s is None:
         return ''
     s = str(s)
     s = s.replace('\r', '').replace('\n', '')
-    return s.strip()
+    return strip_invisible(s).strip()
 
 
 def normalize_suffix(s):
@@ -210,6 +218,60 @@ def normalize_suffix(s):
     '#Flowering' -> '# Flowering';  '#W #cart' -> '# W # cart'
     行尾的 # 不处理(后面没内容)"""
     return re.sub(r'#(?=\S)', '# ', s or '')
+
+
+# ---------- 词条(机制标签) ----------
+# 见 claude AI/_tags_pdf.txt「OneLifeData7 描述行标签大全」:
+#   +xxx = 加载期/运行时功能标签(+cont / +road / +default / +yum / +tag...)
+#   &xxx = 书写状态标签(&written / &writable)
+# 这些 token 靠 strstr 在整条描述里找, 放 # 前或 # 后都生效, 但它们在
+# 可见名字里会跟着显示, 而且会把中文/英文名字切开。所以统一挪到 # 后面。
+INVISIBLE_CHARS = dict.fromkeys(
+    map(ord, '\u200b\u200c\u200d\u2060\ufeff'), None)
+
+# 空白分隔、以 + 或 & 开头的 token
+TAG_TOKEN_RE = re.compile(r'(?:^|\s)([+&]\S+)')
+
+
+def strip_invisible(s):
+    """去零宽字符(U+200B/200C/200D/2060/BOM): 它们会切断 strstr 匹配"""
+    return (s or '').translate(INVISIBLE_CHARS)
+
+
+def tag_tokens(text):
+    """取出文本里所有 +/& 词条 token"""
+    return TAG_TOKEN_RE.findall(text or '')
+
+
+def split_name_tags(text):
+    """把名字区拆成 (纯名字, 词条文本)
+    词条 = 空白分隔、以 + 或 & 开头的 token; 从第一个词条起全算词条区。
+    没有词条时词条文本为空, 名字原样返回。"""
+    text = strip_invisible(text)
+    m = TAG_TOKEN_RE.search(text)
+    if m is None:
+        return text, ''
+    return text[:m.start(1)].rstrip(), text[m.start(1):].strip()
+
+
+def merge_tags_into_suffix(tag_src, suffix):
+    """把词条并进后缀, 统一成 '# ...' 形式; 同一 token 只保留一份"""
+    suffix = strip_invisible(suffix or '').strip()
+    had_hash = suffix.startswith('#')
+    body = (suffix[1:] if had_hash else suffix).strip()
+
+    have = set(tag_tokens(body))
+    extra = []
+    for tok in tag_tokens(tag_src):
+        if tok not in have:
+            have.add(tok)
+            extra.append(tok)
+
+    parts = ([body] if body else []) + extra
+    if not parts:
+        return '#' if had_hash else ''
+    return normalize_suffix('# ' + ' '.join(parts))
+
 
 
 # ---------- object 文件读写 ----------
@@ -274,6 +336,16 @@ def has_name(mode, t):
     return False
 
 
+# 机制名前缀: @ = 类别母物品, > * ! = 触发器, $ = 变量对象, & = 书写, + = 功能标签
+# 这些名字按约定不翻译(表里 C 列常是同一串的另一种写法), 拼接会变成
+# '@X@X' 这种结构垃圾, 所以 mode 3 只取英文名。
+MECH_NAME_PREFIXES = ('@', '>', '$', '*', '!', '&', '+')
+
+
+def is_mech_name(name):
+    return bool(name) and name[0] in MECH_NAME_PREFIXES
+
+
 def build_name(mode, t):
     """构建名称部分(不含后缀)"""
     if mode == 1:
@@ -283,6 +355,9 @@ def build_name(mode, t):
     if mode == 3:
         cn = t['chinese']
         en = t['english']
+        # 机制名不翻译: 只用英文列, 避免中英两列各带一份 '@...' 拼成两份
+        if is_mech_name(en):
+            return en
         if cn and en:
             # 中英文都有: 一致则保留一份, 否则拼接
             return cn if cn == en else cn + en
@@ -292,8 +367,11 @@ def build_name(mode, t):
 
 
 def build_line2(mode, t):
-    """构建完整第2行: 名字 + 后缀 (后缀自带 #, 无空格)"""
-    return build_name(mode, t) + t['label']
+    """构建完整第2行: 名字 + 后缀(含词条)
+    B/C 里若残留 +/& 词条, 这里把它们归到后缀里, 保证同一词条只出现一次"""
+    name, name_tags = split_name_tags(build_name(mode, t))
+    label = merge_tags_into_suffix(name_tags, t['label'])
+    return name + label
 
 
 # ---------- 扫描 ----------
@@ -422,15 +500,37 @@ def split_cn_en(name):
     return name[:i].rstrip(), name[i:].lstrip()
 
 
+def is_doubled_mech_name(line2):
+    """'@ X@ Y' / '（已过时）@ X@ X' 这种机制名被复制过一遍的脏行
+    判据: 只看 # 前的可见名, 第一个 @ 之后按 @ 切开, 去掉空白后完全相同(>=2 段)"""
+    v = strip_invisible(line2 or '')
+    pound = v.find('#')
+    if pound >= 0:
+        v = v[:pound]
+    at = v.find('@')
+    if at < 0:
+        return False
+    parts = [p for p in v[at:].split('@') if p.strip()]
+    if len(parts) < 2:
+        return False
+    return len({re.sub(r'\s+', '', p) for p in parts}) == 1
+
+
 def parse_line2(line2):
-    """'轨道终点Track End# W cart' -> (cn, en, suffix); 无#时后缀为空"""
+    """'轨道终点Track End +x# W cart' -> (cn, en, suffix)
+    - 名字区里的 +/& 词条(机制标签)拆进后缀, 不再算进中英文名字
+    - 无 # 但名字区带词条时, 后缀由词条生成('# +x'), 不会丢
+    - 后缀与词条按 token 去重, 同一条只保留一份
+    """
+    line2 = strip_invisible(line2)
     idx = line2.find('#')
     if idx < 0:
-        name, suf = line2, ''
+        pre, suf = line2, ''
     else:
-        name, suf = line2[:idx], line2[idx:]
+        pre, suf = line2[:idx], line2[idx:]
+    name, tags = split_name_tags(pre)
     cn, en = split_cn_en(name)
-    return cn, en, suf
+    return cn, en, merge_tags_into_suffix(tags, suf)
 
 
 def load_table():
@@ -524,6 +624,7 @@ def action_import():
     report_transfer_actions(det, moved_dests, deleted, skipped)
 
     changed = []
+    skipped_doubled = []
     for k in sorted(key2row, key=int):
         if k in moved_dests:
             continue  # 转移目标行: 保留原翻译, 不覆盖
@@ -532,15 +633,19 @@ def action_import():
         c = ws.cell(row=r, column=3).value
         d = ws.cell(row=r, column=4).value
         t = {
-            'english': str(b).strip() if b is not None else '',
-            'chinese': str(c).strip() if c is not None else '',
-            'label': normalize_suffix(str(d).strip() if d is not None else ''),
+            'english': clean_cell(b),
+            'chinese': clean_cell(c),
+            'label': normalize_suffix(clean_cell(d)),
         }
         line2 = read_obj_line2(os.path.join(DEFAULT_OBJ_DIR, f'{k}.txt'))
         if line2 is None:
             continue  # object 不存在, 不管
         if build_line2(3, t) == line2:
             continue  # 表与本地一致
+        if is_doubled_mech_name(line2):
+            # 本地是 '@X@X' 脏行: 别把它回收进表, 交给菜单3用表里的干净版本覆盖
+            skipped_doubled.append(k)
+            continue
         cn, en, suf = parse_line2(line2)
         ws.cell(row=r, column=2).value = en or None
         ws.cell(row=r, column=3).value = cn or None
@@ -550,6 +655,9 @@ def action_import():
         save_table_backup()
         wb.save(DEFAULT_XLSX)
     print(f'[导入修改] 用本地覆盖 {len(changed)} 行: {", ".join(changed[:20])}{" ..." if len(changed) > 20 else ""}')
+    if skipped_doubled:
+        print(f'[导入修改] 跳过 {len(skipped_doubled)} 个本地重复机制名(@X@X, 用表里干净版): '
+              f'{", ".join(skipped_doubled[:20])}{" ..." if len(skipped_doubled) > 20 else ""}')
 
 
 def action_delete_old():

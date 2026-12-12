@@ -1,5 +1,5 @@
 id=35729
-板结的耕地与花生Hardened Row
+板结的耕地与花生Hardened Row with Peanuts
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

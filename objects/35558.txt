@@ -1,5 +1,5 @@
 id=35558
-橙彩椒种子袋Orangs Sweet Pepper Seed Bag
+橙彩椒种子袋Orange Sweet Pepper Seed Bag
 containable=1
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

@@ -1,5 +1,5 @@
 id=35870
-蓝白睡衣
+蓝白睡衣Blue and White Pajamas
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

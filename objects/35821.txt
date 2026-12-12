@@ -1,5 +1,5 @@
 id=35821
-红维希格学院包Poipack
+红维希格学院包Red Gingham College Bag
 containable=1
 containSize=2.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

@@ -1,5 +1,5 @@
 id=35936
-一碗菠萝Pineapple# +yum35929
+一碗菠萝Bowl of Pineapple# +yum35929
 containable=1
 containSize=2.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

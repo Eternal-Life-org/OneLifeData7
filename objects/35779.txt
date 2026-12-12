@@ -1,5 +1,5 @@
 id=35779
-生根的菠萝冠芽Pineapple
+生根的菠萝冠芽Rooting Pineapple Crown
 containable=1
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

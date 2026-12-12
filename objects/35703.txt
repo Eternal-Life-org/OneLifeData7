@@ -1,5 +1,5 @@
 id=35703
-木桌上的西瓜片Wooden Table
+木桌上的西瓜片Watermelon Slice on Wooden Table
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

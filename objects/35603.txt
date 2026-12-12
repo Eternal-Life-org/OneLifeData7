@@ -1,5 +1,5 @@
 id=35603
-被木钳夹着的一碗高岭土粉和无水乙醇
+被木钳夹着的一碗高岭土粉和无水乙醇Bowl of Kaolin Powder and Ethanol in Wooden Tongs
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

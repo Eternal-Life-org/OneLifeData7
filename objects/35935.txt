@@ -1,5 +1,5 @@
 id=35935
-菠萝片Pineapple# +yum35929 +emotEat_28_5
+菠萝片Pineapple Slice# +yum35929 +emotEat_28_5
 containable=1
 containSize=1.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

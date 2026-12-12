@@ -1,5 +1,5 @@
 id=35507
-工作台上的细弹簧和黄铜阀体以及喷油嘴
+工作台上的细弹簧和黄铜阀体以及喷油嘴Fine Spring, Brass Valve Body and Fuel Injector on Work Bench
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3
