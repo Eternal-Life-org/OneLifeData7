@@ -1,0 +1,23 @@
+{
+  "earth": {
+    "foodConsumption": 1.0,
+    "objectDensity": 0.4,
+    "biomes": [
+      { "id": 7, "name": "深水", "weight": 0.18, "role": "river" },
+      { "id": 9, "name": "浅水", "weight": 0.00, "role": "crossing" },
+      { "id": 8, "name": "花园", "weight": 0.04 },
+      { "id": 0, "name": "沃土", "weight": 0.18 },
+      { "id": 1, "name": "沼泽", "weight": 0.13 },
+      { "id": 2, "name": "草原", "weight": 0.08 },
+      { "id": 3, "name": "荒地", "weight": 0.09 },
+      { "id": 6, "name": "雨林", "weight": 0.09, "role": "special" },
+      { "id": 5, "name": "沙漠", "weight": 0.11, "role": "special" },
+      { "id": 4, "name": "苔原", "weight": 0.12, "role": "special" }
+    ]
+  },
+  "tutorial": {
+    "terrain": "earth",
+    "radius": 1000,
+    "foodConsumption": 1.0
+  }
+}
