@@ -10,7 +10,7 @@ on:
         required: true
         type: string
       publish:
-        description: 'Publish a newer version to techtree_static/main'
+        description: 'Publish to main (current data tag: frontend only; newer tag: full site)'
         default: false
         type: boolean
 
@@ -22,12 +22,52 @@ jobs:
     if: github.repository == 'Eternal-Life-org/OneLifeData7' && (github.event_name == 'workflow_dispatch' || !github.event.deleted)
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    outputs:
+      published: ${{ steps.frontend-push.outputs.published || steps.full-push.outputs.published }}
     env:
       DATA7_TAG: ${{ inputs.tag || github.ref_name }}
     steps:
       - name: Validate version tag
         run: '[[ "$DATA7_TAG" =~ ^v(0|[1-9][0-9]*)(\.(0|[1-9][0-9]*))*$ ]]'
+      - name: Read published data version
+        id: snapshot
+        uses: actions/checkout@v6
+        with:
+          repository: Eternal-Life-org/techtree_static
+          ref: main
+          path: published
+          sparse-checkout: /static/version.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Choose build before downloading Data7
+        id: plan
+        shell: bash
+        env:
+          PUBLISH: ${{ github.event_name == 'push' || inputs.publish }}
+        run: |
+          mode=full
+          manifest=published/static/version.json
+          if [[ -f "$manifest" ]]; then
+            current=$(jq -er '.version' "$manifest")
+            [[ "$current" =~ ^[0-9]+(\.[0-9]+)*$ ]]
+            if [[ "v$current" == "$DATA7_TAG" ]]; then
+              # An annotated tag has a second, peeled ref pointing at the data commit.
+              ref="refs/tags/$DATA7_TAG"
+              sha=$(git ls-remote --exit-code "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$ref" "$ref^{}" |
+                awk '/\^\{\}$/ { peeled=$1; next } { tag=$1 } END { print peeled ? peeled : tag }')
+              if [[ ! "$sha" =~ ^[0-9a-f]{40}$ || "$sha" != "$(jq -er '.commit' "$manifest")" ]]; then
+                echo "::error::$DATA7_TAG no longer matches the published data commit. Use a new patch tag."
+                exit 1
+              fi
+              mode=frontend
+            elif [[ "$PUBLISH" == true && "$(printf '%s\n' "v$current" "$DATA7_TAG" | sort -V | tail -1)" == "v$current" ]]; then
+              mode=skip
+            fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          echo "### $DATA7_TAG: $mode (published: ${current:-none})" | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/checkout@v6
+        if: steps.plan.outputs.mode == 'full'
         with:
           path: OneLifeData7
           ref: ${{ github.event_name == 'push' && github.sha || format('refs/tags/{0}', inputs.tag) }}
@@ -36,6 +76,7 @@ jobs:
           filter: blob:none
           persist-credentials: false
       - uses: actions/checkout@v6
+        if: steps.plan.outputs.mode != 'skip'
         with:
           repository: Eternal-Life-org/techtree
           ref: master
@@ -43,6 +84,7 @@ jobs:
           path: techtree
           persist-credentials: false
       - uses: actions/setup-node@v6
+        if: steps.plan.outputs.mode != 'skip'
         with:
           node-version-file: techtree/.nvmrc
           cache: npm
@@ -50,6 +92,7 @@ jobs:
             techtree/package-lock.json
             techtree/process/package-lock.json
       - name: Install build dependencies
+        if: steps.plan.outputs.mode == 'full'
         working-directory: techtree
         run: |
           sudo apt-get update
@@ -57,28 +100,38 @@ jobs:
           npm ci --replace-registry-host=always
           npm ci --prefix process --replace-registry-host=always
           npm test
-      - uses: actions/checkout@v6
-        if: github.event_name == 'workflow_dispatch' && !inputs.publish
-        with:
-          repository: Eternal-Life-org/techtree_static
-          ref: main
-          path: techtree_static
-          sparse-checkout: static/versions
-          persist-credentials: false
+      - name: Read historical diffs for full preview
+        if: steps.plan.outputs.mode == 'full' && github.event_name == 'workflow_dispatch' && !inputs.publish
+        run: git -C published sparse-checkout set --no-cone /static/versions/
       - name: Build and verify standalone site
         id: build
+        if: steps.plan.outputs.mode == 'full'
         working-directory: techtree
         env:
           DATA7_DIR: ${{ github.workspace }}/OneLifeData7
-          TECHTREE_HISTORY_DIR: ${{ github.workspace }}/techtree_static/static/versions
+          TECHTREE_HISTORY_DIR: ${{ github.workspace }}/published/static/versions
           IMAGEMAGICK_LEGACY: '1'
         run: npm run release
+      - name: Test and build frontend only
+        id: frontend
+        if: steps.plan.outputs.mode == 'frontend'
+        working-directory: techtree
+        run: |
+          npm ci --replace-registry-host=always
+          node --test test/*.test.mjs
+          site=$(mktemp -d "$RUNNER_TEMP/techtree.XXXXXX")
+          node node_modules/webpack/bin/webpack.js --output-path "$site"
+          cp -R public/favicons public/robots.txt "$site/"
+          entry=$(grep -Eo 'dist/build\.[0-9a-f]+\.js' "$site/index.html")
+          test -s "$site/$entry"
+          echo "site=$site" >> "$GITHUB_OUTPUT"
+          echo "Frontend: $entry" >> "$GITHUB_STEP_SUMMARY"
       - name: Report build inputs
+        if: steps.plan.outputs.mode != 'skip'
         env:
-          SITE: ${{ steps.build.outputs.site }}
+          SITE: ${{ steps.build.outputs.site || 'published' }}
         run: |
           {
-            echo "### $DATA7_TAG"
             echo "Builder: $(git -C techtree rev-parse HEAD)"
             echo
             cat "$SITE/static/version.json"
@@ -87,8 +140,13 @@ jobs:
       - name: Package preview
         if: github.event_name == 'workflow_dispatch' && !inputs.publish
         env:
-          SITE: ${{ steps.build.outputs.site }}
-        run: tar -C "$SITE" -czf techtree_static.tar.gz .
+          SITE: ${{ steps.build.outputs.site || steps.frontend.outputs.site }}
+        run: |
+          if [[ ! -d "$SITE/static" ]]; then
+            git -C published sparse-checkout set --no-cone /static/ /sitemap.xml
+            mv published/static published/sitemap.xml "$SITE/"
+          fi
+          tar -C "$SITE" -czf techtree_static.tar.gz .
       - uses: actions/upload-artifact@v7
         if: github.event_name == 'workflow_dispatch' && !inputs.publish
         with:
@@ -97,15 +155,48 @@ jobs:
           compression-level: 0
           if-no-files-found: error
           retention-days: 3
+      - name: Check out frontend files at the inspected commit
+        if: steps.plan.outputs.mode == 'frontend' && (github.event_name == 'push' || inputs.publish)
+        uses: actions/checkout@v6
+        with:
+          repository: Eternal-Life-org/techtree_static
+          ref: ${{ steps.snapshot.outputs.commit }}
+          path: techtree_static
+          sparse-checkout: |
+            dist
+            favicons
+          token: ${{ secrets.TECHTREE_STATIC_TOKEN }}
+      - name: Publish changed frontend without touching data
+        id: frontend-push
+        if: steps.plan.outputs.mode == 'frontend' && (github.event_name == 'push' || inputs.publish)
+        working-directory: techtree_static
+        env:
+          SITE: ${{ steps.frontend.outputs.site }}
+        run: |
+          # Keep old hashed chunks for already-open pages. Never stage static/ or sitemap.xml.
+          cp -R "$SITE/dist" "$SITE/favicons" "$SITE/index.html" "$SITE/robots.txt" .
+          git add -- dist favicons index.html robots.txt
+          if git diff --cached --quiet; then
+            echo 'Frontend unchanged. No push.' | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update techtree frontend for $DATA7_TAG" -m "Builder: $(git -C ../techtree rev-parse HEAD)"
+          # A concurrent release must reject this push, never rebase stale assets onto it.
+          git push origin HEAD:refs/heads/main
+          echo 'published=true' >> "$GITHUB_OUTPUT"
+          echo "Published frontend: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/checkout@v6
-        if: github.event_name == 'push' || inputs.publish
+        if: steps.plan.outputs.mode == 'full' && (github.event_name == 'push' || inputs.publish)
         with:
           repository: Eternal-Life-org/techtree_static
           ref: main
           path: techtree_static
           token: ${{ secrets.TECHTREE_STATIC_TOKEN }}
       - name: Publish without overwriting a newer release
-        if: github.event_name == 'push' || inputs.publish
+        id: full-push
+        if: steps.plan.outputs.mode == 'full' && (github.event_name == 'push' || inputs.publish)
         working-directory: techtree_static
         env:
           SITE: ${{ steps.build.outputs.site }}
@@ -133,6 +224,7 @@ jobs:
             git add -- dist favicons index.html robots.txt sitemap.xml static
             git commit -m "Build techtree for $DATA7_TAG"
             if git push origin HEAD:refs/heads/main; then
+              echo 'published=true' >> "$GITHUB_OUTPUT"
               echo "Published techtree_static/main: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
@@ -141,7 +233,7 @@ jobs:
 
   sync-gitee:
     needs: build
-    if: github.event_name == 'push' || inputs.publish
+    if: needs.build.outputs.published == 'true'
     uses: ./.github/workflows/sync-techtree-gitee.yml
     with:
       dry_run: false
