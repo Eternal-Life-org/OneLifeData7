@@ -138,3 +138,12 @@ jobs:
             fi
           done
           exit 1
+
+  sync-gitee:
+    needs: build
+    if: github.event_name == 'push' || inputs.publish
+    uses: ./.github/workflows/sync-techtree-gitee.yml
+    with:
+      dry_run: false
+    secrets:
+      GITEE_TECHTREE_TOKEN: ${{ secrets.GITEE_TECHTREE_TOKEN }}

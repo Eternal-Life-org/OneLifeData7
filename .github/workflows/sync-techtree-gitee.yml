@@ -1,0 +1,73 @@
+name: Sync techtree_static to Gitee
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Check connectivity and simulate push without updating Gitee'
+        type: boolean
+        default: true
+  workflow_call:
+    inputs:
+      dry_run:
+        type: boolean
+        required: true
+    secrets:
+      GITEE_TECHTREE_TOKEN:
+        required: true
+
+permissions: {}
+
+jobs:
+  mirror:
+    if: github.repository == 'Eternal-Life-org/OneLifeData7'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    concurrency:
+      group: techtree-static-gitee-main
+      cancel-in-progress: false
+    env:
+      GIT_TERMINAL_PROMPT: '0'
+      GITEE_REPO: https://gitee.com/MessInWind/techtree_static.git
+    steps:
+      - name: Check Gitee connectivity and read GitHub main
+        shell: bash
+        run: |
+          git ls-remote --exit-code "$GITEE_REPO" refs/heads/main
+          git clone --bare --single-branch --branch main --no-tags \
+            https://github.com/Eternal-Life-org/techtree_static.git site.git
+      - name: Fast-forward Gitee main
+        working-directory: site.git
+        shell: bash
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          GITEE_USERNAME: ${{ vars.GITEE_USERNAME || 'MessInWind' }}
+          GITEE_TECHTREE_TOKEN: ${{ secrets.GITEE_TECHTREE_TOKEN }}
+          # Supply credentials only to Git's Gitee HTTPS transport, not to the URL or git config file.
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: credential.https://gitee.com.helper
+          GIT_CONFIG_VALUE_0: >-
+            !f() { if test "$1" = get; then printf "username=%s\npassword=%s\n" "$GITEE_USERNAME" "$GITEE_TECHTREE_TOKEN"; fi; }; f
+        run: |
+          if [[ -z "$GITEE_TECHTREE_TOKEN" ]]; then
+            echo '::error::Missing OneLifeData7 Actions secret GITEE_TECHTREE_TOKEN'
+            exit 1
+          fi
+          source_sha=$(git rev-parse refs/heads/main)
+          remote_main() {
+            git ls-remote --exit-code "$GITEE_REPO" refs/heads/main | cut -f1
+          }
+          target_sha=$(remote_main)
+          echo "Gitee: $target_sha | GitHub: $source_sha" >> "$GITHUB_STEP_SUMMARY"
+          if ! git merge-base --is-ancestor "$target_sha" "$source_sha"; then
+            echo '::error::Gitee main is ahead or has diverged. Check both histories before retrying.'
+            exit 1
+          fi
+          if [[ "$DRY_RUN" == true ]]; then
+            git push --dry-run "$GITEE_REPO" refs/heads/main:refs/heads/main
+            echo 'Dry run only. Gitee was not changed.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git push "$GITEE_REPO" refs/heads/main:refs/heads/main
+          [[ "$(remote_main)" == "$source_sha" ]]
+          echo "Verified Gitee main: $source_sha" >> "$GITHUB_STEP_SUMMARY"
