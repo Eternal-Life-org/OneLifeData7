@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 from datetime import datetime, timezone
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 
@@ -26,8 +27,16 @@ def request(method, path, *, file=None, **fields):
         data = json.dumps(fields).encode() if fields else None
         headers['Content-Type'] = 'application/json'
         req = Request(API + path, data, headers, method=method)
-    with urlopen(req, timeout=180) as response:
-        return json.loads(response.read() or b'null')
+    try:
+        with urlopen(req, timeout=180) as response:
+            return json.loads(response.read() or b'null')
+    except HTTPError as error:
+        try:
+            message = json.load(error).get('message', error.reason)
+        except ValueError:
+            message = error.reason
+        print(f'::error::GitHub {method} {path}: HTTP {error.code} {message}')
+        raise
 
 
 def find_release(tag):
@@ -121,7 +130,10 @@ def main():
     release_tag = f'client-{code}'
     release = find_release(release_tag)
     if not release:
-        release = request('POST', '/releases', tag_name=release_tag, target_commitish=data,
+        # client-* is a download channel shared by builds of the same data version.
+        # Let GitHub tag the default branch: GITHUB_TOKEN cannot always tag older
+        # commits with different workflows. The exact data tag and SHA are in the notes.
+        release = request('POST', '/releases', tag_name=release_tag,
                           name=f'轮回人生客户端 {code}', draft=True)
     if release.get('immutable'):
         raise RuntimeError(f'{release_tag} is immutable; GitHub does not allow replacing its files')
