@@ -1,4 +1,4 @@
-"""Publish a validated Windows artifact without deleting the last good downloads first."""
+"""Publish client artifacts; keep this path for older Windows workflows using master."""
 
 import hashlib
 import json
@@ -113,16 +113,26 @@ def main():
     env = os.environ
     code, tag = env['CODE'], env['DATA7_TAG']
     data, native = env['DATA_SHA'], env['NATIVE_SHA']
+    platform = env.get('CLIENT_PLATFORM', 'windows')
     run, attempt = int(env['GITHUB_RUN_NUMBER']), int(env['GITHUB_RUN_ATTEMPT'])
     if not re.fullmatch(r'[0-9]+', code) or not re.fullmatch(rf'v{code}(?:\.[0-9]+)*', tag):
         raise ValueError('Invalid data version')
-    if not all(re.fullmatch('[0-9a-f]{40}', sha) for sha in (data, native)):
+    sources = {'物品库': data, '客户端': native}
+    if platform == 'windows':
+        title, label = 'Windows x64', 'Windows'
+        names = [f'Eternal-Life-Windows-{code}.rar', f'EternalLife-Win-{code}.7z']
+    elif platform == 'android':
+        title, label = 'Android · arm64-v8a / x86_64', 'Android'
+        names = [f'Eternal-Life-Android-{code}.apk']
+        sources['Android 工程'] = env['APP_SHA']
+    else:
+        raise ValueError('Unsupported platform')
+    if not all(re.fullmatch('[0-9a-f]{40}', sha) for sha in sources.values()):
         raise ValueError('Missing source commit')
     validate_tag(tag, data)
     packages = Path('packages')
-    files = {name: packages / name for name in (f'Eternal-Life-Windows-{code}.rar',
-                                                f'EternalLife-Win-{code}.7z')}
-    sums = packages / 'SHA256SUMS-Windows.txt'
+    files = {name: packages / name for name in names}
+    sums = packages / f'SHA256SUMS-{label}.txt'
     if sums.read_text() != ''.join(f'{checksum(file)}  {name}\n' for name, file in files.items()):
         raise ValueError('Package checksums do not match the build')
     files[sums.name] = sums
@@ -140,15 +150,17 @@ def main():
 
     # Older builds can finish later. Serialize publishing in Actions and compare inside the lock.
     body = release.get('body') or ''
-    previous = re.search(r'<!-- windows:(\d+)\.(\d+) -->.*?<!-- /windows -->', body, re.S)
+    previous = re.search(rf'<!-- {platform}:(\d+)\.(\d+) -->.*?<!-- /{platform} -->', body, re.S)
     if previous and tuple(map(int, previous.groups())) >= (run, attempt):
-        print(f'::notice::{release_tag} already has this or a newer Windows build; skipped')
+        print(f'::notice::{release_tag} already has this or a newer {label} build; skipped')
         return
     timestamp = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
     url = f"https://github.com/{REPO}/actions/runs/{env['GITHUB_RUN_ID']}"
-    notes = (f'<!-- windows:{run}.{attempt} -->\n### Windows x64\n'
-             f'- 物品库：`{tag}` · `{data}`\n- 客户端：`{native}`\n'
-             f'- [构建 #{run}.{attempt}]({url}) · {timestamp}\n<!-- /windows -->')
+    notes = f'<!-- {platform}:{run}.{attempt} -->\n### {title}\n'
+    for source, sha in sources.items():
+        version = f'`{tag}` · ' if source == '物品库' else ''
+        notes += f'- {source}：{version}`{sha}`\n'
+    notes += f'- [构建 #{run}.{attempt}]({url}) · {timestamp}\n<!-- /{platform} -->'
     if previous:
         body = body[:previous.start()] + notes + body[previous.end():]
     else:

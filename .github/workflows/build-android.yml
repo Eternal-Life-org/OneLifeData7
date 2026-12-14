@@ -1,0 +1,212 @@
+name: Build and publish Android client
+run-name: Android · ${{ inputs.tag || github.ref_name }}
+
+on:
+  push:
+    tags: ['v[0-9]*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Existing Data7 tag (e.g. v20322.1)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  DATA7_TAG: ${{ inputs.tag || github.ref_name }}
+  BUILD_TOOLS: '36.0.0'
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    if: >-
+      github.repository == 'Eternal-Life-org/OneLifeData7' &&
+      ((github.event_name == 'push' && !github.event.deleted) || github.ref == 'refs/heads/master')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    outputs:
+      code: ${{ steps.version.outputs.code }}
+      data_sha: ${{ steps.data.outputs.commit }}
+      native_sha: ${{ steps.native.outputs.commit }}
+      app_sha: ${{ steps.app.outputs.commit }}
+      artifact: ${{ steps.unsigned.outputs.artifact-id }}
+    steps:
+      - name: Validate Data7 tag
+        run: |
+          [[ "$DATA7_TAG" =~ ^v[1-9][0-9]*(\.(0|[1-9][0-9]*))*$ ]] || {
+            echo '::error::Expected an existing Data7 tag such as v20322.1'; exit 1;
+          }
+      - name: Check out Data7 release
+        id: data
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event_name == 'push' && github.sha || format('refs/tags/{0}', inputs.tag) }}
+          path: OneLifeData7
+          persist-credentials: false
+      - name: Match tag and dataVersionNumber
+        id: version
+        run: |
+          code=$(tr -d '\r' < OneLifeData7/dataVersionNumber.txt)
+          [[ "$code" =~ ^[1-9][0-9]*$ && "v$code" == "${DATA7_TAG%%.*}" ]] || {
+            echo '::error::Data7 tag and dataVersionNumber.txt differ'; exit 1;
+          }
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Check out Android main
+        id: app
+        uses: actions/checkout@v6
+        with:
+          repository: Eternal-Life-org/Eternal-Life-app
+          ref: main
+          path: android
+          token: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
+          persist-credentials: false
+      - name: Check out native master instead of the wrapper's submodule revision
+        id: native
+        uses: actions/checkout@v6
+        with:
+          repository: Eternal-Life-org/Eternal-Life
+          ref: master
+          path: android/app/src/main/cpp/Eternal-Life
+          token: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
+          persist-credentials: false
+      - name: Generate mobile assets from the selected Data7 tag
+        run: |
+          python3 android/app/src/main/cpp/Eternal-Life/mobile/prepare_assets.py OneLifeData7 android/app/src/main/assets
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install Android toolchain
+        run: |
+          sdkmanager --channel=3 --include_obsolete 'platforms;android-36' 'build-tools;34.0.0' \
+            "build-tools;$BUILD_TOOLS" 'ndk;30.0.15729638' 'cmake;4.1.2'
+      - name: Assemble unsigned release APK
+        working-directory: android
+        run: |
+          # Compiler diagnostics may contain private source lines. Only report build stages.
+          ./gradlew --no-daemon --console=plain --max-workers=3 :app:assembleRelease > "$RUNNER_TEMP/gradle.log" 2>&1 || {
+            grep -E '^> Task |^Execution failed for task |^Could not resolve |^BUILD FAILED|^\[CXX[0-9]+\]' "$RUNNER_TEMP/gradle.log" | tail -n 16 || true
+            exit 1
+          }
+          apk=app/build/outputs/apk/release/app-release-unsigned.apk
+          "$ANDROID_HOME/build-tools/$BUILD_TOOLS/zipalign" -P 16 -f 4 "$apk" ../unsigned.apk
+      - name: Check packaged assets, ABI libraries and application ID
+        env:
+          CODE: ${{ steps.version.outputs.code }}
+        run: |
+          "$ANDROID_HOME/build-tools/$BUILD_TOOLS/aapt" dump badging unsigned.apk > "$RUNNER_TEMP/badging"
+          grep -F "package: name='com.lhrs.app' " "$RUNNER_TEMP/badging"
+          python3 - <<'PY'
+          import os, zipfile
+          from pathlib import Path
+          code = os.environ['CODE']
+          assets = Path('android/app/src/main/assets')
+          with zipfile.ZipFile('unsigned.apk') as apk:
+              assert apk.read('assets/dataVersionNumber.txt').decode().strip() == code
+              for abi in ('arm64-v8a', 'x86_64'):
+                  for lib in ('libmain.so', 'libSDL3.so'):
+                      assert apk.getinfo(f'lib/{abi}/{lib}').file_size > 0
+              for entry in apk.namelist():
+                  assert Path(entry).name.lower() not in ('email.ini', 'accountkey.ini')
+              for file in assets.rglob('*'):
+                  if file.is_file() and file.stat().st_size:
+                      assert apk.read('assets/' + file.relative_to(assets).as_posix()) == file.read_bytes(), file
+          PY
+      - uses: actions/upload-artifact@v7
+        id: unsigned
+        with:
+          name: unsigned-Android-${{ steps.version.outputs.code }}-${{ github.run_attempt }}
+          path: unsigned.apk
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  sign:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      artifact: ${{ steps.signed.outputs.artifact-id }}
+    env:
+      CODE: ${{ needs.build.outputs.code }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact }}
+          merge-multiple: true
+          digest-mismatch: error
+      - name: Prepare signing tools
+        run: |
+          sdkmanager "build-tools;$BUILD_TOOLS"
+          echo "$ANDROID_HOME/build-tools/$BUILD_TOOLS" >> "$GITHUB_PATH"
+          zipfile="Eternal-Life-Android-$CODE.apk"
+          echo "APK=$zipfile" >> "$GITHUB_ENV"
+          mkdir packages
+      - name: Sign APK with the production key
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          umask 077
+          store=$(mktemp "$RUNNER_TEMP/android.XXXXXXXX")
+          trap 'rm -f "$store"' EXIT
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$store"
+          unset ANDROID_KEYSTORE_BASE64
+          apksigner sign --ks "$store" --ks-key-alias key0 \
+            --ks-pass env:ANDROID_KEYSTORE_PASSWORD --key-pass env:ANDROID_KEYSTORE_PASSWORD \
+            --v4-signing-enabled false --out "packages/$APK" unsigned.apk
+      - name: Verify alignment, signature and signing identity against the previous release
+        working-directory: packages
+        run: |
+          zipalign -c -P 16 4 "$APK"
+          apksigner verify --verbose --print-certs "$APK" > "$RUNNER_TEMP/signature"
+          fingerprint=$(awk '/certificate SHA-256 digest:/ {print $NF}' "$RUNNER_TEMP/signature")
+          [[ "$fingerprint" == e0757e2b35ba3a8d01d4371a722613f82eb8697156d0bdd69be6470693633cda ]] || {
+            echo '::error::Unexpected Android signing certificate'; exit 1;
+          }
+          sha256sum "$APK" > SHA256SUMS-Android.txt
+      - uses: actions/upload-artifact@v7
+        id: signed
+        with:
+          name: Android-${{ needs.build.outputs.code }}-${{ github.run_attempt }}
+          path: packages/
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
+
+  publish:
+    needs: [build, sign]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: client-release-${{ needs.build.outputs.code }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: master
+          sparse-checkout: /.github/scripts/publish-windows.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          artifact-ids: ${{ needs.sign.outputs.artifact }}
+          merge-multiple: true
+          path: packages
+          digest-mismatch: error
+      - name: Publish signed Android APK to the data version release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLIENT_PLATFORM: android
+          CODE: ${{ needs.build.outputs.code }}
+          DATA_SHA: ${{ needs.build.outputs.data_sha }}
+          NATIVE_SHA: ${{ needs.build.outputs.native_sha }}
+          APP_SHA: ${{ needs.build.outputs.app_sha }}
+        run: python3 .github/scripts/publish-windows.py
