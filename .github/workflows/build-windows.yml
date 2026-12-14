@@ -22,7 +22,7 @@ jobs:
     if: >-
       github.repository == 'Eternal-Life-org/OneLifeData7' &&
       ((github.event_name == 'push' && !github.event.deleted) || github.ref == 'refs/heads/master')
-    runs-on: macos-15
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     defaults:
       run:
@@ -67,18 +67,20 @@ jobs:
           path: Eternal-Life
           persist-credentials: false
       - name: Install Windows toolchain and archivers
-        env:
-          HOMEBREW_NO_AUTO_UPDATE: '1'
-          HOMEBREW_NO_INSTALL_CLEANUP: '1'
         run: |
-          brew install mingw-w64 sevenzip
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake ninja-build g++-mingw-w64-x86-64-posix libarchive-tools 7zip-standalone
           cd "$RUNNER_TEMP"
-          curl -fsSL --retry 3 -o rar.tar.gz https://www.rarlab.com/rar/rarmacos-arm-723.tar.gz
-          echo '68b393c000758d477fde43c955ff7542f12f76f3f5e87cdda923152fc791bd4d  rar.tar.gz' | shasum -a 256 -c -
+          curl -fsSL --retry 3 -o rar.tar.gz https://www.rarlab.com/rar/rarlinux-x64-723.tar.gz
+          echo '759b4b6aa0d9f77131882162951193f3a0e54bf60e1d8dc4255aa308accab588  rar.tar.gz' | sha256sum -c -
           tar xzf rar.tar.gz rar/rar
           echo "RAR=$RUNNER_TEMP/rar/rar" >> "$GITHUB_ENV"
       - name: Build client, editors and updater; verify RAR
         working-directory: Eternal-Life
+        env:
+          CC: x86_64-w64-mingw32-gcc-posix
+          CXX: x86_64-w64-mingw32-g++-posix
         run: |
           # Compiler diagnostics can include lines of private source in this public run.
           if ! ./build_win/build_win.sh > "$RUNNER_TEMP/windows.log" 2>&1; then
@@ -100,7 +102,7 @@ jobs:
           mv Eternal-Life/dist/Eternal-Life-Windows.rar "packages/Eternal-Life-Windows-$CODE.rar"
           mv "Eternal-Life/dist/EternalLife-Win-$CODE.7z" packages/
           cd packages
-          shasum -a 256 "Eternal-Life-Windows-$CODE.rar" "EternalLife-Win-$CODE.7z" > SHA256SUMS-Windows.txt
+          sha256sum "Eternal-Life-Windows-$CODE.rar" "EternalLife-Win-$CODE.7z" > SHA256SUMS-Windows.txt
           echo "artifact=Windows-$CODE-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v7
         with:
