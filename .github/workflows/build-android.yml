@@ -29,6 +29,8 @@ jobs:
       ((github.event_name == 'push' && !github.event.deleted) || github.ref == 'refs/heads/master')
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    env:
+      NDK_VERSION: '30.0.16248370'
     outputs:
       code: ${{ steps.version.outputs.code }}
       data_sha: ${{ steps.data.outputs.commit }}
@@ -83,15 +85,17 @@ jobs:
           java-version: '17'
       - name: Install Android toolchain
         run: |
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --channel=3 --include_obsolete \
-            'platforms;android-36' 'build-tools;34.0.0' \
-            "build-tools;$BUILD_TOOLS" 'ndk;30.0.15729638' 'cmake;4.1.2'
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-36' 'build-tools;34.0.0' \
+            "build-tools;$BUILD_TOOLS" "ndk;$NDK_VERSION" 'cmake;4.1.2'
+          test -f "$ANDROID_HOME/ndk/$NDK_VERSION/source.properties"
+          test -x "$ANDROID_HOME/cmake/4.1.2/bin/cmake"
       - name: Assemble unsigned release APK
         working-directory: android
         run: |
           # Compiler diagnostics may contain private source lines. Only report build stages.
-          ./gradlew --no-daemon --console=plain --max-workers=3 :app:assembleRelease > "$RUNNER_TEMP/gradle.log" 2>&1 || {
-            grep -E '^> Task |^Execution failed for task |^Could not resolve |^BUILD FAILED|^\[CXX[0-9]+\]' "$RUNNER_TEMP/gradle.log" | tail -n 16 || true
+          ./gradlew --no-daemon --console=plain --max-workers=3 -PeternalLifeNdkVersion="$NDK_VERSION" \
+            :app:assembleRelease > "$RUNNER_TEMP/gradle.log" 2>&1 || {
+            grep -E '^> Task |^Execution failed for task |^Could not resolve |^BUILD FAILED|^\[CXX[0-9]+\]|^> (Failed to install|Could not |A problem |SDK |NDK |com.android.builder)|^CMake Error|: (fatal )?error:' "$RUNNER_TEMP/gradle.log" | tail -n 16 | cut -c1-240 || true
             exit 1
           }
           apk=app/build/outputs/apk/release/app-release-unsigned.apk
