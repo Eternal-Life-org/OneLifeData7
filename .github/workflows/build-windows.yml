@@ -150,3 +150,14 @@ jobs:
           DATA_SHA: ${{ needs.build.outputs.data_sha }}
           NATIVE_SHA: ${{ needs.build.outputs.native_sha }}
         run: python3 .github/scripts/publish-windows.py
+
+  upload-oss:
+    needs: [build, publish]
+    uses: ./.github/workflows/upload-windows-oss.yml
+    with:
+      code: ${{ needs.build.outputs.code }}
+    secrets:
+      OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
+      OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+      OSS_BUCKET: ${{ secrets.OSS_BUCKET }}
+      OSS_ENDPOINT: ${{ secrets.OSS_ENDPOINT }}
