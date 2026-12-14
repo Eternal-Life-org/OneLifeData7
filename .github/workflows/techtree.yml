@@ -22,8 +22,6 @@ jobs:
     if: github.repository == 'Eternal-Life-org/OneLifeData7' && (github.event_name == 'workflow_dispatch' || !github.event.deleted)
     runs-on: ubuntu-24.04
     timeout-minutes: 60
-    outputs:
-      published: ${{ steps.frontend-push.outputs.published || steps.full-push.outputs.published }}
     env:
       DATA7_TAG: ${{ inputs.tag || github.ref_name }}
     steps:
@@ -167,7 +165,6 @@ jobs:
             favicons
           token: ${{ secrets.TECHTREE_STATIC_TOKEN }}
       - name: Publish changed frontend without touching data
-        id: frontend-push
         if: steps.plan.outputs.mode == 'frontend' && (github.event_name == 'push' || inputs.publish)
         working-directory: techtree_static
         env:
@@ -185,7 +182,6 @@ jobs:
           git commit -m "Update techtree frontend for $DATA7_TAG" -m "Builder: $(git -C ../techtree rev-parse HEAD)"
           # A concurrent release must reject this push, never rebase stale assets onto it.
           git push origin HEAD:refs/heads/main
-          echo 'published=true' >> "$GITHUB_OUTPUT"
           echo "Published frontend: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/checkout@v6
         if: steps.plan.outputs.mode == 'full' && (github.event_name == 'push' || inputs.publish)
@@ -195,7 +191,6 @@ jobs:
           path: techtree_static
           token: ${{ secrets.TECHTREE_STATIC_TOKEN }}
       - name: Publish without overwriting a newer release
-        id: full-push
         if: steps.plan.outputs.mode == 'full' && (github.event_name == 'push' || inputs.publish)
         working-directory: techtree_static
         env:
@@ -224,18 +219,8 @@ jobs:
             git add -- dist favicons index.html robots.txt sitemap.xml static
             git commit -m "Build techtree for $DATA7_TAG"
             if git push origin HEAD:refs/heads/main; then
-              echo 'published=true' >> "$GITHUB_OUTPUT"
               echo "Published techtree_static/main: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
           done
           exit 1
-
-  sync-gitee:
-    needs: build
-    if: needs.build.outputs.published == 'true'
-    uses: ./.github/workflows/sync-techtree-gitee.yml
-    with:
-      dry_run: false
-    secrets:
-      GITEE_TECHTREE_TOKEN: ${{ secrets.GITEE_TECHTREE_TOKEN }}
