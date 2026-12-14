@@ -83,11 +83,20 @@ jobs:
           CXX: x86_64-w64-mingw32-g++-posix
         run: |
           # Compiler diagnostics can include lines of private source in this public run.
-          if ! ./build_win/build_win.sh > "$RUNNER_TEMP/windows.log" 2>&1; then
-            grep '^==> ' "$RUNNER_TEMP/windows.log" || true
-            echo '::error::Windows build failed. Reproduce locally with ./build_win/build_win.sh'
-            exit 1
-          fi
+          log="$RUNNER_TEMP/windows.log"
+          ./build_win/build_win.sh > "$log" 2>&1 || {
+            status=$?
+            stage=$(awk '/^==> / { last = substr($0, 5) } END { print last }' "$log")
+            grep '^==> ' "$log" || true
+            case "$stage" in
+              'Extracting full RAR with bsdtar'|'Comparing extracted files with the Windows package')
+                bsdtar --version
+                grep -E '^(bsdtar: |Eternal-Life-Windows/|Files |Only in |diff: )' "$log" | head -n 10 || true
+                ;;
+            esac
+            echo "::error::Windows build failed at: ${stage:-initialization} (exit $status)"
+            exit "$status"
+          }
           for exe in 轮回人生 物品编辑器 家园编辑器 updater; do
             x86_64-w64-mingw32-objdump -p "dist/Eternal-Life-Windows/$exe.exe" > "$RUNNER_TEMP/pe.txt"
             grep -E '^Subsystem[[:space:]]+0*2[[:space:]]' "$RUNNER_TEMP/pe.txt"
