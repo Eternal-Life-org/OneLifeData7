@@ -83,7 +83,8 @@ jobs:
           java-version: '17'
       - name: Install Android toolchain
         run: |
-          sdkmanager --channel=3 --include_obsolete 'platforms;android-36' 'build-tools;34.0.0' \
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --channel=3 --include_obsolete \
+            'platforms;android-36' 'build-tools;34.0.0' \
             "build-tools;$BUILD_TOOLS" 'ndk;30.0.15729638' 'cmake;4.1.2'
       - name: Assemble unsigned release APK
         working-directory: android
@@ -142,10 +143,9 @@ jobs:
           digest-mismatch: error
       - name: Prepare signing tools
         run: |
-          sdkmanager "build-tools;$BUILD_TOOLS"
+          test -x "$ANDROID_HOME/build-tools/$BUILD_TOOLS/apksigner"
           echo "$ANDROID_HOME/build-tools/$BUILD_TOOLS" >> "$GITHUB_PATH"
-          zipfile="Eternal-Life-Android-$CODE.apk"
-          echo "APK=$zipfile" >> "$GITHUB_ENV"
+          echo "APK=Eternal-Life-Android-$CODE.apk" >> "$GITHUB_ENV"
           mkdir packages
       - name: Sign APK with the production key
         env:
