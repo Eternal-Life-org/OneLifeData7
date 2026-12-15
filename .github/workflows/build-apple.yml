@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Data7 tag (e.g. v20322.1), or check for read-only status'
+        description: 'Data7 tag (v20322.1); read-only status: check or check:v20322.1'
         required: true
         type: string
 
@@ -15,7 +15,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: apple-${{ (inputs.tag == 'check' || startsWith(inputs.tag, 'review:')) && github.run_id || 'release' }}
+  group: apple-${{ (startsWith(inputs.tag, 'check') || startsWith(inputs.tag, 'review:')) && github.run_id || 'release' }}
   cancel-in-progress: false
 
 jobs:
@@ -25,7 +25,7 @@ jobs:
       ((github.event_name == 'push' && !github.event.deleted) || github.ref == 'refs/heads/master')
     runs-on: ubuntu-latest
     environment: testflight
-    timeout-minutes: 40
+    timeout-minutes: 70
     outputs:
       iOS: ${{ steps.apple.outputs.iOS }}
       macOS: ${{ steps.apple.outputs.macOS }}
@@ -43,17 +43,20 @@ jobs:
         env:
           DATA7_TAG: ${{ inputs.tag || github.ref_name }}
           GH_TOKEN: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
+          DATA_TOKEN: ${{ github.token }}
         run: |
+          DATA7_TAG=${DATA7_TAG#check:}
           [[ "$DATA7_TAG" =~ ^v[1-9][0-9]*(\.(0|[1-9][0-9]*))*$ ]] || {
             echo '::error::Expected a Data7 tag such as v20322.1'; exit 1;
           }
           data="$GITHUB_SHA"
           if [[ $GITHUB_EVENT_NAME == workflow_dispatch ]]; then
-            data=$(gh api "repos/$GITHUB_REPOSITORY/commits/refs/tags/$DATA7_TAG" --jq .sha)
+            data=$(GH_TOKEN="$DATA_TOKEN" gh api "repos/$GITHUB_REPOSITORY/commits/refs/tags/$DATA7_TAG" --jq .sha)
           fi
           native=$(gh api repos/Eternal-Life-org/Eternal-Life/commits/master --jq .sha)
           shell=$(gh api repos/Eternal-Life-org/Eternal-Life-ios/commits/main --jq .sha)
           for sha in "$data" "$native" "$shell"; do [[ "$sha" =~ ^[a-f0-9]{40}$ ]]; done
+          echo "Verified source revisions: $DATA7_TAG ${data:0:9}, native ${native:0:9}, shell ${shell:0:9}"
           printf 'native=%s\nshell=%s\ndata=%s\n' "$native" "$shell" "$data" >> "$GITHUB_OUTPUT"
       - name: Verify Apple app and builds or resume Beta App Review
         id: apple
@@ -67,7 +70,7 @@ jobs:
 
   archive:
     needs: preflight
-    if: inputs.tag != 'check' && !startsWith(inputs.tag, 'review:')
+    if: ${{ !startsWith(inputs.tag, 'check') && !startsWith(inputs.tag, 'review:') }}
     environment: testflight
     strategy:
       fail-fast: false
@@ -168,7 +171,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Wait for processing and submit for Beta App Review
         if: steps.delivery.outputs.receipt != ''
-        timeout-minutes: 40
+        timeout-minutes: 70
         env:
           REVIEW: review:${{ matrix.platform }}:${{ steps.delivery.outputs.receipt }}
           ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}

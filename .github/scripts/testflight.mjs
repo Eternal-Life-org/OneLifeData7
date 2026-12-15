@@ -84,19 +84,14 @@ async function preflight() {
     check(result.data.length === 1, `${platform}: no existing ${VERSION} builds`);
     const { version, processingState } = result.data[0].attributes;
     report(`${platform} ${VERSION} latest build: ${version} (${processingState})`);
-    const recent = await uploads(platform, { include: 'build' });
+    const recent = await uploads(platform);
     const delivered = recent.data.filter(row => ['COMPLETE', 'PROCESSING'].includes(row.attributes.state.state));
     // Xcode creates AWAITING_UPLOAD reservations even during an export without upload.
-    for (const row of recent.data.slice(0, 3)) {
-      const { cfBundleVersion, state } = row.attributes;
-      if (state.state !== 'AWAITING_UPLOAD') {
-        const ref = createHash('sha256').update(row.id.toLowerCase()).digest('hex').slice(0, 10);
-        console.log(`${platform} upload ${cfBundleVersion}: ${state.state} (${ref}) ${(state.errors ?? []).map(e => e.code).join(',')}`);
-      }
-    }
     if (processingState === 'VALID') {
-      const { data: detail } = await api(`builds/${result.data[0].id}/buildBetaDetail`);
-      report(`${platform} ${version}: ${detail.attributes.externalBuildState}, auto-notify=${detail.attributes.autoNotifyEnabled}`);
+      const id = result.data[0].id;
+      const { data: detail } = await api(`builds/${id}/buildBetaDetail`);
+      const groups = await externalGroups(id);
+      report(`${platform} ${version}: ${detail.attributes.externalBuildState}, auto-notify=${detail.attributes.autoNotifyEnabled}, external groups=${groups.length}`);
     }
     const numbers = [version, ...delivered.map(row => row.attributes.cfBundleVersion)];
     check(numbers.every(n => /^\d+(\.\d+){0,2}$/.test(n)), 'Invalid Apple build number');
@@ -115,7 +110,7 @@ async function preflight() {
 // delivery, never the most recent build (which may be another developer's).
 async function waitForBuild(platform, receipt) {
   let last;
-  for (let poll = 0; poll < 60; poll++) {
+  for (let poll = 0; poll < 120; poll++) {
     const result = await uploads(platform, { include: 'build' });
     const upload = result.data.find(item =>
       createHash('sha256').update(item.id.toLowerCase()).digest('hex') === receipt);
@@ -140,14 +135,20 @@ async function waitForBuild(platform, receipt) {
   throw new Error('Timed out waiting for Apple processing. Retry review only, not the upload.');
 }
 
-async function checkAudience(id, group) {
+async function externalGroups(id) {
   const result = await api(`builds/${id}`, {
     include: 'betaGroups', 'fields[betaGroups]': 'isInternalGroup', 'limit[betaGroups]': 50,
   });
   const linked = result.data.relationships.betaGroups;
   const groups = (result.included ?? []).filter(item => item.type === 'betaGroups');
-  check(linked.data.length < 50 && !linked.links?.next && linked.data.length === groups.length &&
-    groups.every(item => item.attributes.isInternalGroup === true || item.id === group),
+  check(linked.data.length < 50 && !linked.links?.next && linked.data.length === groups.length,
+    'Incomplete TestFlight group list');
+  return groups.filter(item => item.attributes.isInternalGroup !== true);
+}
+
+async function checkAudience(id, group) {
+  const groups = await externalGroups(id);
+  check(groups.every(item => item.id === group),
     'An external group already has this build. Stopping.');
   const testers = await api(`builds/${id}/relationships/individualTesters`, { limit: 1 });
   check(!testers.links?.next && testers.data.length === 0, 'This build already has individual testers');
