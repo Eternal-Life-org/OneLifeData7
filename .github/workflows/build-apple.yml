@@ -19,7 +19,8 @@ jobs:
     if: >-
       github.repository == 'Eternal-Life-org/OneLifeData7' &&
       ((github.event_name == 'push' && !github.event.deleted) || github.ref == 'refs/heads/master')
-    runs-on: macos-26
+    # The standard Intel pool avoids arm64 queue contention. Xcode targets both Mac CPUs.
+    runs-on: macos-26-intel
     timeout-minutes: 90
     defaults:
       run:
