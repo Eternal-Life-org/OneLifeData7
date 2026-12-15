@@ -85,7 +85,13 @@ async function preflight() {
     const { version, processingState } = result.data[0].attributes;
     report(`${platform} ${VERSION} latest build: ${version} (${processingState})`);
     const recent = await uploads(platform);
-    const numbers = [version, ...recent.data.map(row => row.attributes.cfBundleVersion)];
+    const delivered = recent.data.filter(row => ['COMPLETE', 'PROCESSING'].includes(row.attributes.state.state));
+    // Xcode creates AWAITING_UPLOAD reservations even during an export without upload.
+    for (const row of recent.data.slice(0, 5)) {
+      const { cfBundleVersion, state } = row.attributes;
+      console.log(`${platform} upload ${cfBundleVersion}: ${state.state} ${(state.errors ?? []).map(e => e.code).join(',')}`);
+    }
+    const numbers = [version, ...delivered.map(row => row.attributes.cfBundleVersion)];
     check(numbers.every(n => /^\d+(\.\d+){0,2}$/.test(n)), 'Invalid Apple build number');
     const next = Math.max(...numbers.map(n => parseInt(n, 10))) + 1;
     report(`${platform} next build: ${next}`);

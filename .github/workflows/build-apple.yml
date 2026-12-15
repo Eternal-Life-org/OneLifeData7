@@ -49,7 +49,7 @@ jobs:
           }
           data="$GITHUB_SHA"
           if [[ $GITHUB_EVENT_NAME == workflow_dispatch ]]; then
-            data=$(git ls-remote --refs origin "refs/tags/$DATA7_TAG" | cut -f1)
+            data=$(gh api "repos/$GITHUB_REPOSITORY/commits/refs/tags/$DATA7_TAG" --jq .sha)
           fi
           native=$(gh api repos/Eternal-Life-org/Eternal-Life/commits/master --jq .sha)
           shell=$(gh api repos/Eternal-Life-org/Eternal-Life-ios/commits/main --jq .sha)
