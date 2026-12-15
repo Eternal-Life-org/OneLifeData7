@@ -84,12 +84,19 @@ async function preflight() {
     check(result.data.length === 1, `${platform}: no existing ${VERSION} builds`);
     const { version, processingState } = result.data[0].attributes;
     report(`${platform} ${VERSION} latest build: ${version} (${processingState})`);
-    const recent = await uploads(platform);
+    const recent = await uploads(platform, { include: 'build' });
     const delivered = recent.data.filter(row => ['COMPLETE', 'PROCESSING'].includes(row.attributes.state.state));
     // Xcode creates AWAITING_UPLOAD reservations even during an export without upload.
-    for (const row of recent.data.slice(0, 5)) {
+    for (const row of recent.data.slice(0, 3)) {
       const { cfBundleVersion, state } = row.attributes;
-      console.log(`${platform} upload ${cfBundleVersion}: ${state.state} ${(state.errors ?? []).map(e => e.code).join(',')}`);
+      if (state.state !== 'AWAITING_UPLOAD') {
+        const ref = createHash('sha256').update(row.id.toLowerCase()).digest('hex').slice(0, 10);
+        console.log(`${platform} upload ${cfBundleVersion}: ${state.state} (${ref}) ${(state.errors ?? []).map(e => e.code).join(',')}`);
+      }
+    }
+    if (processingState === 'VALID') {
+      const { data: detail } = await api(`builds/${result.data[0].id}/buildBetaDetail`);
+      report(`${platform} ${version}: ${detail.attributes.externalBuildState}, auto-notify=${detail.attributes.autoNotifyEnabled}`);
     }
     const numbers = [version, ...delivered.map(row => row.attributes.cfBundleVersion)];
     check(numbers.every(n => /^\d+(\.\d+){0,2}$/.test(n)), 'Invalid Apple build number');
@@ -97,7 +104,11 @@ async function preflight() {
     report(`${platform} next build: ${next}`);
     if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `${platform}=${next}\n`);
   }
-  await stagingGroup();
+  try {
+    await stagingGroup();
+  } catch (error) {
+    report(`Staging unavailable: ${error.message}. Review will stop before distribution.`);
+  }
 }
 
 // Xcode may increment the requested version during delivery. Match the actual

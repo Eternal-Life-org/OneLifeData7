@@ -55,7 +55,7 @@ jobs:
           shell=$(gh api repos/Eternal-Life-org/Eternal-Life-ios/commits/main --jq .sha)
           for sha in "$data" "$native" "$shell"; do [[ "$sha" =~ ^[a-f0-9]{40}$ ]]; done
           printf 'native=%s\nshell=%s\ndata=%s\n' "$native" "$shell" "$data" >> "$GITHUB_OUTPUT"
-      - name: Verify Apple app, builds and empty external group
+      - name: Verify Apple app and builds or resume Beta App Review
         id: apple
         env:
           REVIEW: ${{ startsWith(inputs.tag, 'review:') && inputs.tag || '' }}
@@ -74,7 +74,7 @@ jobs:
       matrix:
         platform: [iOS, macOS]
     runs-on: macos-26-intel
-    timeout-minutes: 120
+    timeout-minutes: 180
     defaults:
       run:
         shell: bash
@@ -152,12 +152,20 @@ jobs:
           bash .github/scripts/testflight-export.sh "$PWD/out/Eternal-Life-$PLATFORM-$CODE.xcarchive" "$BUILD" upload || {
             result=$?
             if [[ $result == 77 ]]; then
-              echo '### Archive only: Apple denied cloud signing. Sign the artifact locally in Xcode.' >> "$GITHUB_STEP_SUMMARY"
+              echo 'local=true' >> "$GITHUB_OUTPUT"
               exit 0
             fi
             exit "$result"
           }
           echo 'Uploaded to App Store Connect.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Local signing required
+        if: steps.delivery.outputs.local == 'true'
+        run: |
+          {
+            echo '### Archive only: Apple denied cloud signing.'
+            echo 'On the signed-in Mac, run once for all unsigned platforms from OneLifeData7:'
+            echo "\`python3 .github/scripts/testflight-local.py $GITHUB_RUN_ID\`"
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Wait for processing and submit for Beta App Review
         if: steps.delivery.outputs.receipt != ''
         timeout-minutes: 40
