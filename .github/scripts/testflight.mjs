@@ -46,7 +46,7 @@ async function api(path, params = {}, method = 'GET', data) {
       continue;
     }
     const code = result?.errors?.[0]?.code ?? '';
-    check(response.ok && result?.data, `${path.split('/')[0]}: HTTP ${response.status} ${code}`);
+    check(response.ok && result?.data, `${path.split('/')[0]}: HTTP ${response.status} ${code} ${result?.errors?.[0]?.source?.parameter ?? ''}`);
     return result;
   }
 }
@@ -141,13 +141,17 @@ async function waitForBuild(platform, receipt) {
 }
 
 async function checkAudience(id, group) {
-  const assigned = await api('betaGroups', { 'filter[app]': APP, 'filter[builds]': id,
-    'filter[isInternalGroup]': 'false', limit: 2 });
-  check(!assigned.links?.next && assigned.data.every(item => item.id === group),
+  const result = await api(`builds/${id}`, {
+    include: 'betaGroups', 'fields[betaGroups]': 'isInternalGroup', 'limit[betaGroups]': 50,
+  });
+  const linked = result.data.relationships.betaGroups;
+  const groups = (result.included ?? []).filter(item => item.type === 'betaGroups');
+  check(linked.data.length < 50 && !linked.links?.next && linked.data.length === groups.length &&
+    groups.every(item => item.attributes.isInternalGroup === true || item.id === group),
     'An external group already has this build. Stopping.');
   const testers = await api(`builds/${id}/relationships/individualTesters`, { limit: 1 });
   check(!testers.links?.next && testers.data.length === 0, 'This build already has individual testers');
-  return assigned.data.length !== 0;
+  return groups.some(item => item.id === group);
 }
 
 async function review(platform, receipt, locale) {
