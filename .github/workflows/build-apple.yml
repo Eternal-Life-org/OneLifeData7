@@ -7,12 +7,16 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Existing Data7 tag (e.g. v20322.1)'
+        description: 'Data7 tag (e.g. v20322.1), or check for read-only status'
         required: true
         type: string
 
 permissions:
   contents: read
+
+concurrency:
+  group: apple-${{ inputs.tag == 'check' && github.run_id || 'release' }}
+  cancel-in-progress: false
 
 jobs:
   preflight:
@@ -22,11 +26,35 @@ jobs:
     runs-on: ubuntu-latest
     environment: testflight
     timeout-minutes: 5
+    outputs:
+      iOS: ${{ steps.apple.outputs.iOS }}
+      macOS: ${{ steps.apple.outputs.macOS }}
+      native: ${{ steps.revisions.outputs.native }}
+      shell: ${{ steps.revisions.outputs.shell }}
+      data: ${{ steps.revisions.outputs.data }}
     steps:
       - uses: actions/checkout@v6
         with:
           sparse-checkout: .github/scripts
           persist-credentials: false
+      - name: Pin the same source revisions for both platforms
+        if: inputs.tag != 'check'
+        id: revisions
+        env:
+          DATA7_TAG: ${{ inputs.tag || github.ref_name }}
+          GH_TOKEN: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
+        run: |
+          [[ "$DATA7_TAG" =~ ^v[1-9][0-9]*(\.(0|[1-9][0-9]*))*$ ]] || {
+            echo '::error::Expected a Data7 tag such as v20322.1'; exit 1;
+          }
+          data="$GITHUB_SHA"
+          if [[ $GITHUB_EVENT_NAME == workflow_dispatch ]]; then
+            data=$(git ls-remote --refs origin "refs/tags/$DATA7_TAG" | cut -f1)
+          fi
+          native=$(gh api repos/Eternal-Life-org/Eternal-Life/commits/master --jq .sha)
+          shell=$(gh api repos/Eternal-Life-org/Eternal-Life-ios/commits/main --jq .sha)
+          for sha in "$data" "$native" "$shell"; do [[ "$sha" =~ ^[a-f0-9]{40}$ ]]; done
+          printf 'native=%s\nshell=%s\ndata=%s\n' "$native" "$shell" "$data" >> "$GITHUB_OUTPUT"
       - name: Verify Apple app, builds and empty external group
         id: apple
         env:
@@ -36,66 +64,32 @@ jobs:
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: node .github/scripts/testflight.mjs
 
-  signing:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master' && inputs.tag == 'check'
-    runs-on: macos-26-intel
-    timeout-minutes: 18
+  archive:
+    needs: preflight
+    if: inputs.tag != 'check'
     environment: testflight
-    permissions:
-      actions: read
-      contents: read
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - platform: iOS
-            artifact: '16879072711'
-            sha: 7f4a9e4eff1591e5f448333ade73130a503bdd910327f9c0bd738b56cd441a9b
-          - platform: macOS
-            artifact: '16882054870'
-            sha: fcd10e45720caa0ae473ed1faefec48a6b92e9f7bbb30a30f32ad0324758a369
+        platform: [iOS, macOS]
+    runs-on: macos-26-intel
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+    env:
+      PLATFORM: ${{ matrix.platform }}
+      BUILD: ${{ needs.preflight.outputs[matrix.platform] }}
+      DATA7_TAG: ${{ inputs.tag || github.ref_name }}
     steps:
       - uses: actions/checkout@v6
         with:
           sparse-checkout: .github/scripts
           persist-credentials: false
-      - name: Verify archive from the previous run
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api 'repos/Eternal-Life-org/OneLifeData7/actions/artifacts/${{ matrix.artifact }}/zip' > archive.zip
-          echo '${{ matrix.sha }}  archive.zip' | shasum -a 256 -c -
-          ditto -x -k archive.zip .
-      - name: Test distribution signing without upload
-        env:
-          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
-          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-        run: bash .github/scripts/testflight-export.sh "$PWD/Eternal-Life-${{ matrix.platform }}-20322.xcarchive" 102.1 export
-
-  archive:
-    if: >-
-      github.repository == 'Eternal-Life-org/OneLifeData7' &&
-      ((github.event_name == 'push' && !github.event.deleted) || (github.ref == 'refs/heads/master' && inputs.tag != 'check'))
-    # The standard Intel pool avoids arm64 queue contention. Xcode targets both Mac CPUs.
-    runs-on: macos-26-intel
-    timeout-minutes: 150
-    defaults:
-      run:
-        shell: bash
-    env:
-      DATA7_TAG: ${{ inputs.tag || github.ref_name }}
-    steps:
-      - name: Validate Data7 tag
-        run: |
-          [[ "$DATA7_TAG" =~ ^v[1-9][0-9]*(\.(0|[1-9][0-9]*))*$ ]] || {
-            echo '::error::Expected a Data7 tag such as v20322.1'; exit 1;
-          }
       - name: Check out Data7 release
         uses: actions/checkout@v6
         with:
-          ref: ${{ github.event_name == 'push' && github.sha || format('refs/tags/{0}', inputs.tag) }}
+          ref: ${{ needs.preflight.outputs.data }}
           path: data
           persist-credentials: false
       - name: Check version and remove stale caches
@@ -106,12 +100,11 @@ jobs:
           }
           find data -type f \( -name '*.fcz' -o -name '*.fcz.bak*' \) -delete
           echo "CODE=$code" >> "$GITHUB_ENV"
-          echo "BUILD=$((100 + GITHUB_RUN_NUMBER)).$GITHUB_RUN_ATTEMPT" >> "$GITHUB_ENV"
       - name: Check out native master
         uses: actions/checkout@v6
         with:
           repository: Eternal-Life-org/Eternal-Life
-          ref: master
+          ref: ${{ needs.preflight.outputs.native }}
           path: native
           token: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
           persist-credentials: false
@@ -119,50 +112,48 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: Eternal-Life-org/Eternal-Life-ios
-          ref: main
+          ref: ${{ needs.preflight.outputs.shell }}
           path: ios-shell
           token: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
           persist-credentials: false
       - name: Record shared build inputs
-        id: ready
         run: |
           xcodebuild -version
           cmake --version
           {
-            echo "### Apple · $DATA7_TAG · Build $BUILD"
-            echo 'Xcode archives for local signing. No TestFlight upload or public Release.'
+            echo "### $PLATFORM · $DATA7_TAG · Build $BUILD"
             echo
             for repo in data native ios-shell; do
               echo "- $repo: $(git -C "$repo" rev-parse HEAD)"
             done
           } >> "$GITHUB_STEP_SUMMARY"
-      - name: Archive iOS for iPhone and iPad
-        id: ios
+      - name: Archive and verify ${{ matrix.platform }}
         run: |
-          APPLE_PROGRESS_FD=3 bash native/build_apple/archive.sh iOS data ios-shell ios-out "$BUILD" 3>&1 > "$RUNNER_TEMP/ios.log" 2>&1 || {
-            grep -E '(^CMake Error|: (fatal )?error:|^FAIL:|^\*\* ARCHIVE FAILED|^xcodebuild: error:)' "$RUNNER_TEMP/ios.log" | cut -c1-240 | tail -n 12 || true
+          APPLE_PROGRESS_FD=3 bash native/build_apple/archive.sh "$PLATFORM" data ios-shell out "$BUILD" 3>&1 > "$RUNNER_TEMP/archive.log" 2>&1 || {
+            grep -E '(^CMake Error|: (fatal )?error:|^FAIL:|^\*\* ARCHIVE FAILED|^xcodebuild: error:)' "$RUNNER_TEMP/archive.log" | cut -c1-240 | tail -n 12 || true
             exit 1
           }
-      - name: Upload iOS archive
+      - name: Preserve archive for local signing
         uses: actions/upload-artifact@v7
         with:
-          path: ios-out/export/Eternal-Life-iOS-${{ env.CODE }}.xcarchive.zip
+          path: out/export/Eternal-Life-${{ matrix.platform }}-${{ env.CODE }}.xcarchive.zip
           archive: false
           retention-days: 7
           if-no-files-found: error
-      - name: Archive macOS launcher, game and editors for Apple silicon and Intel
-        id: mac
-        if: ${{ !cancelled() && steps.ready.outcome == 'success' }}
+      - name: Sign and upload to App Store Connect
+        id: delivery
+        env:
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
-          APPLE_PROGRESS_FD=3 bash native/build_apple/archive.sh macOS data ios-shell mac-out "$BUILD" 3>&1 > "$RUNNER_TEMP/mac.log" 2>&1 || {
-            grep -E '(^CMake Error|: (fatal )?error:|^FAIL:|^\*\* ARCHIVE FAILED|^xcodebuild: error:)' "$RUNNER_TEMP/mac.log" | cut -c1-240 | tail -n 12 || true
-            exit 1
+          bash .github/scripts/testflight-export.sh "$PWD/out/Eternal-Life-$PLATFORM-$CODE.xcarchive" "$BUILD" upload || {
+            result=$?
+            if [[ $result == 77 ]]; then
+              echo '### Archive only: Apple denied cloud signing. Sign the artifact locally in Xcode.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            exit "$result"
           }
-      - name: Upload macOS archive
-        if: ${{ !cancelled() && steps.mac.outcome == 'success' }}
-        uses: actions/upload-artifact@v7
-        with:
-          path: mac-out/export/Eternal-Life-macOS-${{ env.CODE }}.xcarchive.zip
-          archive: false
-          retention-days: 7
-          if-no-files-found: error
+          echo 'Uploaded to App Store Connect.' >> "$GITHUB_STEP_SUMMARY"

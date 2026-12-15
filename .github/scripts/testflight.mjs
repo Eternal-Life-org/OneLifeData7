@@ -1,6 +1,7 @@
 // Keep Apple credentials and API responses out of public Actions logs.
-import { createPrivateKey, sign } from 'node:crypto';
+import { createHash, createPrivateKey, sign } from 'node:crypto';
 import { appendFileSync } from 'node:fs';
+import { setTimeout as delay } from 'node:timers/promises';
 
 const APP = '6823895666';
 const BUNDLE = 'com.lhrs.app';
@@ -25,64 +26,78 @@ function token() {
   return `${content}.${signature.toString('base64url')}`;
 }
 
-async function get(path, params = {}) {
-  const url = new URL(`https://api.appstoreconnect.apple.com/v1/${path}`);
-  url.search = new URLSearchParams(params);
-  const response = await fetch(url, {
-    headers: { Authorization: `Bearer ${token()}` }, redirect: 'error', signal: AbortSignal.timeout(30000),
-  });
-  const result = await response.json().catch(() => null);
-  const code = result?.errors?.[0]?.code ?? '';
-  check(response.ok && result?.data, `${path.split('/')[0]}: HTTP ${response.status} ${code}`);
-  return result;
+function report(message) {
+  console.log(message);
+  if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- ${message}\n`);
 }
 
-async function checkGroup() {
-  const groups = await get('betaGroups', {
-    'filter[app]': APP, 'fields[betaGroups]': 'name,isInternalGroup,publicLinkEnabled,publicLinkId,publicLink', limit: 200,
+async function api(path, params = {}, method = 'GET', data) {
+  const url = new URL(`https://api.appstoreconnect.apple.com/v1/${path}`);
+  url.search = new URLSearchParams(params);
+  for (let attempt = 0; ; attempt++) {
+    const response = await fetch(url, {
+      method, headers: { Authorization: `Bearer ${token()}`, 'Content-Type': 'application/json' },
+      body: data && JSON.stringify({ data }), redirect: 'error', signal: AbortSignal.timeout(30000),
+    });
+    if (response.status === 204) return;
+    const result = await response.json().catch(() => null);
+    if (method === 'GET' && attempt < 2 && (response.status === 429 || response.status >= 500)) {
+      await delay(5000 * (attempt + 1));
+      continue;
+    }
+    const code = result?.errors?.[0]?.code ?? '';
+    check(response.ok && result?.data, `${path.split('/')[0]}: HTTP ${response.status} ${code}`);
+    return result;
+  }
+}
+
+async function stagingGroup() {
+  const groups = await api('betaGroups', {
+    'filter[app]': APP, 'filter[name]': GROUP, 'fields[betaGroups]': 'name,isInternalGroup,publicLinkEnabled', limit: 2,
   });
-  check(!groups.links?.next, 'Incomplete beta group list');
-  const matches = groups.data.filter(g => g.attributes.name === GROUP);
-  check(matches.length === 1, 'Expected exactly one staging group');
-  const group = matches[0];
-  check(group.attributes.isInternalGroup === false, 'Staging group is not external');
-  const { publicLinkEnabled, publicLinkId, publicLink } = group.attributes;
-  const testers = await get(`betaGroups/${group.id}/relationships/betaTesters`, { limit: 1 });
-  const empty = testers.data.length === 0 && !testers.links?.next;
-  console.log(`Staging group: empty=${empty}, publicLinkEnabled=${publicLinkEnabled}, hasLink=${!!publicLink}, hasLinkId=${!!publicLinkId}`);
-  check(empty, 'Staging group is not empty');
-  const enabled = await get('betaGroups', {
-    'filter[app]': APP, 'filter[id]': group.id, 'filter[publicLinkEnabled]': 'true', limit: 1,
-  });
-  check(publicLinkEnabled !== true && enabled.data.length === 0, 'Public invitations enabled for staging group');
-  console.log('Verified external review group: empty, public link disabled.');
+  const [group] = groups.data;
+  check(groups.data.length === 1 && !groups.links?.next && group.attributes.name === GROUP &&
+    group.attributes.isInternalGroup === false, 'Expected exactly one external staging group');
+  const testers = await api(`betaGroups/${group.id}/relationships/betaTesters`, { limit: 1 });
+  check(testers.data.length === 0 && !testers.links?.next, 'Staging group is not empty');
+  if (group.attributes.publicLinkEnabled !== false) {
+    report('Staging group has a public invitation. Review only, no group assignment.');
+    return null;
+  }
+  report('Verified empty external group with invitations disabled.');
   return group.id;
 }
 
-async function builds(platform, extra = {}) {
-  return get('builds', {
-    'filter[app]': APP, 'filter[preReleaseVersion.version]': VERSION,
-    'filter[preReleaseVersion.platform]': platforms[platform], sort: '-uploadedDate', ...extra,
+function uploads(platform, extra = {}) {
+  return api(`apps/${APP}/buildUploads`, {
+    'filter[cfBundleShortVersionString]': VERSION, 'filter[platform]': platforms[platform],
+    sort: '-uploadedDate', limit: 10, ...extra,
   });
 }
 
 async function preflight() {
-  const app = await get(`apps/${APP}`, { 'fields[apps]': 'bundleId' });
-  check(app.data.attributes.bundleId === BUNDLE, 'Unexpected bundle identifier');
-  console.log('Verified App Store Connect app and bundle ID.');
   for (const platform of Object.keys(platforms)) {
-    const result = await builds(platform, { limit: 1 });
+    const result = await api('builds', {
+      'filter[app]': APP, 'filter[preReleaseVersion.version]': VERSION,
+      'filter[preReleaseVersion.platform]': platforms[platform], sort: '-uploadedDate', limit: 1,
+    });
     check(result.data.length === 1, `${platform}: no existing ${VERSION} builds`);
     const { version, processingState } = result.data[0].attributes;
-    check(/^\d+(\.\d+){0,2}$/.test(version), 'Invalid Apple build number');
-    console.log(`${platform} ${VERSION} latest build: ${version} (${processingState})`);
-    if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `${platform}=${version}\n`);
+    report(`${platform} ${VERSION} latest build: ${version} (${processingState})`);
+    const recent = await uploads(platform);
+    const numbers = [version, ...recent.data.map(row => row.attributes.cfBundleVersion)];
+    check(numbers.every(n => /^\d+(\.\d+){0,2}$/.test(n)), 'Invalid Apple build number');
+    const next = Math.max(...numbers.map(n => parseInt(n, 10))) + 1;
+    report(`${platform} next build: ${next}`);
+    if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `${platform}=${next}\n`);
   }
-  await checkGroup();
+  await stagingGroup();
 }
 
 try {
   check(ASC_KEY_ID && ASC_ISSUER_ID && ASC_PRIVATE_KEY && APPLE_TEAM_ID, 'Incomplete testflight environment');
+  const app = await api(`apps/${APP}`, { 'fields[apps]': 'bundleId,primaryLocale' });
+  check(app.data.attributes.bundleId === BUNDLE, 'Unexpected bundle identifier');
   await preflight();
 } catch (error) {
   console.error(error.message);
