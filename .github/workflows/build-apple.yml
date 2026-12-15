@@ -36,6 +36,44 @@ jobs:
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: node .github/scripts/testflight.mjs
 
+  signing:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master' && inputs.tag == 'check'
+    runs-on: macos-26-intel
+    timeout-minutes: 18
+    environment: testflight
+    permissions:
+      actions: read
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: iOS
+            artifact: '16879072711'
+            sha: 7f4a9e4eff1591e5f448333ade73130a503bdd910327f9c0bd738b56cd441a9b
+          - platform: macOS
+            artifact: '16882054870'
+            sha: fcd10e45720caa0ae473ed1faefec48a6b92e9f7bbb30a30f32ad0324758a369
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - name: Verify archive from the previous run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api 'repos/Eternal-Life-org/OneLifeData7/actions/artifacts/${{ matrix.artifact }}/zip' > archive.zip
+          echo '${{ matrix.sha }}  archive.zip' | shasum -a 256 -c -
+          ditto -x -k archive.zip .
+      - name: Test distribution signing without upload
+        env:
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: bash .github/scripts/testflight-export.sh "$PWD/Eternal-Life-${{ matrix.platform }}-20322.xcarchive" 102.1 export
+
   archive:
     if: >-
       github.repository == 'Eternal-Life-org/OneLifeData7' &&
