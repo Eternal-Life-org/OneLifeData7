@@ -30,6 +30,9 @@ if (info['CFBundleIdentifier'], info['CFBundleShortVersionString'], info['CFBund
 Path(plist).write_bytes(plistlib.dumps(dict(method='app-store-connect', teamID=os.environ['APPLE_TEAM_ID'].strip(),
     destination=destination, signingStyle='automatic', manageAppVersionAndBuildNumber=True, uploadSymbols=True)))
 PY
+# The enclosing work directory remains 0700 and the key/credentials remain 0600.
+# productbuild must create readable resources for non-root users in the installed app.
+umask 022
 echo "Signing 0.1 ($build) for App Store Connect: $destination"
 if ! xcodebuild -exportArchive -archivePath "$archive" -exportOptionsPlist "$work/ExportOptions.plist" \
     -exportPath "$work/export" -allowProvisioningUpdates "$@" > "$work/xcode.log" 2>&1; then
