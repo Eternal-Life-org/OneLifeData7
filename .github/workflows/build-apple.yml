@@ -15,10 +15,31 @@ permissions:
   contents: read
 
 jobs:
-  archive:
+  preflight:
     if: >-
       github.repository == 'Eternal-Life-org/OneLifeData7' &&
       ((github.event_name == 'push' && !github.event.deleted) || github.ref == 'refs/heads/master')
+    runs-on: ubuntu-latest
+    environment: testflight
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - name: Verify Apple app, builds and empty external group
+        id: apple
+        env:
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: node .github/scripts/testflight.mjs
+
+  archive:
+    if: >-
+      github.repository == 'Eternal-Life-org/OneLifeData7' &&
+      ((github.event_name == 'push' && !github.event.deleted) || (github.ref == 'refs/heads/master' && inputs.tag != 'check'))
     # The standard Intel pool avoids arm64 queue contention. Xcode targets both Mac CPUs.
     runs-on: macos-26-intel
     timeout-minutes: 150
