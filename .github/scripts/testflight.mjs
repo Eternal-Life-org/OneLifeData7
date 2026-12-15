@@ -100,11 +100,98 @@ async function preflight() {
   await stagingGroup();
 }
 
+// Xcode may increment the requested version during delivery. Match the actual
+// delivery, never the most recent build (which may be another developer's).
+async function waitForBuild(platform, receipt) {
+  let last;
+  for (let poll = 0; poll < 60; poll++) {
+    const result = await uploads(platform, { include: 'build' });
+    const upload = result.data.find(item =>
+      createHash('sha256').update(item.id.toLowerCase()).digest('hex') === receipt);
+    const build = result.included?.find(item => item.type === 'builds' &&
+      item.id === upload?.relationships.build?.data?.id);
+    const state = upload?.attributes.state.state;
+    const status = `${state ?? 'waiting for receipt'} / ${build?.attributes.processingState ?? 'waiting for build'}`;
+    if (last !== status) report(`${platform} processing: ${status}`);
+    last = status;
+    check(state !== 'FAILED' && !['FAILED', 'INVALID'].includes(build?.attributes.processingState), 'Apple rejected the upload');
+    if (state === 'COMPLETE' && build?.attributes.processingState === 'VALID') {
+      const a = upload.attributes;
+      check(a.platform === platforms[platform] && a.cfBundleShortVersionString === VERSION &&
+        a.cfBundleVersion === build.attributes.version && Date.now() - Date.parse(a.uploadedDate) < 86400000 &&
+        build.attributes.expired === false &&
+        build.attributes.buildAudienceType !== 'INTERNAL_ONLY', 'Unexpected build metadata');
+      report(`${platform} ${VERSION} (${build.attributes.version}) matched Xcode upload receipt.`);
+      return build.id;
+    }
+    await delay(30000);
+  }
+  throw new Error('Timed out waiting for Apple processing. Retry review only, not the upload.');
+}
+
+async function checkAudience(id, group) {
+  const assigned = await api('betaGroups', { 'filter[app]': APP, 'filter[builds]': id,
+    'filter[isInternalGroup]': 'false', limit: 2 });
+  check(!assigned.links?.next && assigned.data.every(item => item.id === group),
+    'An external group already has this build. Stopping.');
+  const testers = await api(`builds/${id}/relationships/individualTesters`, { limit: 1 });
+  check(!testers.links?.next && testers.data.length === 0, 'This build already has individual testers');
+  return assigned.data.length !== 0;
+}
+
+async function review(platform, receipt, locale) {
+  check(Object.hasOwn(platforms, platform) && /^[0-9a-f]{64}$/.test(receipt), 'Invalid upload receipt');
+  const id = await waitForBuild(platform, receipt);
+  const group = await stagingGroup();
+  const assigned = await checkAudience(id, group);
+  const { data: detail } = await api(`builds/${id}/buildBetaDetail`);
+  const state = detail.attributes.externalBuildState;
+  report(`${platform} external state: ${state}`);
+  if (['WAITING_FOR_BETA_REVIEW', 'IN_BETA_REVIEW', 'BETA_APPROVED', 'READY_FOR_BETA_TESTING'].includes(state)) return;
+  check(state === 'READY_FOR_BETA_SUBMISSION', 'Not ready for beta submission');
+  if (detail.attributes.autoNotifyEnabled !== false) {
+    const saved = await api(`buildBetaDetails/${detail.id}`, {}, 'PATCH', {
+      type: 'buildBetaDetails', id: detail.id, attributes: { autoNotifyEnabled: false },
+    });
+    check(saved.data.attributes.autoNotifyEnabled === false, 'Could not disable tester notifications');
+  }
+  const relationships = { build: { data: { type: 'builds', id } } };
+  const notes = await api(`builds/${id}/betaBuildLocalizations`);
+  if (!notes.data.some(n => n.attributes.whatsNew?.trim())) {
+    const whatsNew = locale.startsWith('zh') ? '请测试游戏启动、进入服务器、触控或键鼠操作及界面显示。' :
+      'Please test starting the game, joining a server, controls and screen layout.';
+    const existing = notes.data.find(n => n.attributes.locale === locale);
+    if (existing) await api(`betaBuildLocalizations/${existing.id}`, {}, 'PATCH', {
+      type: 'betaBuildLocalizations', id: existing.id, attributes: { whatsNew },
+    });
+    else await api('betaBuildLocalizations', {}, 'POST', {
+      type: 'betaBuildLocalizations', attributes: { locale, whatsNew }, relationships,
+    });
+  }
+  if (group && !assigned) {
+    check(await stagingGroup() === group, 'Staging invitations changed');
+    await api(`betaGroups/${group}/relationships/builds`, {}, 'POST', [relationships.build.data]);
+  }
+  await checkAudience(id, group);
+  const { data: fresh } = await api(`builds/${id}/buildBetaDetail`);
+  check(fresh.attributes.autoNotifyEnabled === false, 'Automatic notifications enabled');
+  if (fresh.attributes.externalBuildState === 'READY_FOR_BETA_SUBMISSION') {
+    await api('betaAppReviewSubmissions', {}, 'POST', { type: 'betaAppReviewSubmissions', relationships });
+  }
+  const { data } = await api('betaAppReviewSubmissions', { 'filter[build]': id });
+  const status = data[0]?.attributes.betaReviewState;
+  report(`${platform} Beta App Review: ${status ?? 'unconfirmed'}; auto-notify off.`);
+  check(['WAITING_FOR_REVIEW', 'IN_REVIEW', 'APPROVED'].includes(status), 'Verify review status in App Store Connect');
+}
+
 try {
   check(ASC_KEY_ID && ASC_ISSUER_ID && ASC_PRIVATE_KEY && APPLE_TEAM_ID, 'Incomplete testflight environment');
   const app = await api(`apps/${APP}`, { 'fields[apps]': 'bundleId,primaryLocale' });
   check(app.data.attributes.bundleId === BUNDLE, 'Unexpected bundle identifier');
-  await preflight();
+  if (process.env.REVIEW) {
+    const [, platform, receipt] = process.env.REVIEW.split(':');
+    await review(platform, receipt, app.data.attributes.primaryLocale);
+  } else await preflight();
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;

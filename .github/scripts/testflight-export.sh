@@ -43,5 +43,22 @@ if ! xcodebuild -exportArchive -archivePath "$archive" -exportOptionsPlist "$wor
 fi
 echo "Export succeeded: $destination"
 if [[ $destination == upload ]]; then
-    grep -E '^.*(Uploaded|Upload succeeded|Upload successful|Delivery UUID|Build number:|Package name:)' "$work/xcode.log" | tail -n 5 | cut -c1-180 || true
+    python3 - "$work/xcode.log" "$archive" <<'PY'
+from pathlib import Path
+import hashlib, os, re, sys
+xcode = Path(sys.argv[1]).read_text()
+match = re.search(r'Created bundle at path "([^"]+\.xcdistributionlogs)"', xcode)
+if not match:
+    sys.exit('Upload complete, no Xcode distribution log. Do not re-upload.')
+log = (Path(match[1]) / 'ContentDelivery.log').read_text(errors='replace')
+uploads = set(re.findall(r'/buildUploads/([0-9a-fA-F-]{36})', log))
+if len(uploads) != 1:
+    sys.exit('Upload complete, ambiguous receipt. Review manually; do not re-upload.')
+receipt = hashlib.sha256(uploads.pop().lower().encode()).hexdigest()
+if os.environ.get('GITHUB_OUTPUT'):
+    with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+        print(f'receipt={receipt}', file=out)
+platform = 'macOS' if '-macOS-' in Path(sys.argv[2]).name else 'iOS'
+print(f'Review input: review:{platform}:{receipt}')
+PY
 fi

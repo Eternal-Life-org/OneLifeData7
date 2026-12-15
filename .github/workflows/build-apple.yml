@@ -1,5 +1,5 @@
 name: Build iOS and macOS clients
-run-name: Apple · ${{ inputs.tag || github.ref_name }}
+run-name: Apple · ${{ startsWith(inputs.tag, 'review:') && 'TestFlight review' || inputs.tag || github.ref_name }}
 
 on:
   push:
@@ -15,7 +15,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: apple-${{ inputs.tag == 'check' && github.run_id || 'release' }}
+  group: apple-${{ (inputs.tag == 'check' || startsWith(inputs.tag, 'review:')) && github.run_id || 'release' }}
   cancel-in-progress: false
 
 jobs:
@@ -25,7 +25,7 @@ jobs:
       ((github.event_name == 'push' && !github.event.deleted) || github.ref == 'refs/heads/master')
     runs-on: ubuntu-latest
     environment: testflight
-    timeout-minutes: 5
+    timeout-minutes: 40
     outputs:
       iOS: ${{ steps.apple.outputs.iOS }}
       macOS: ${{ steps.apple.outputs.macOS }}
@@ -38,7 +38,7 @@ jobs:
           sparse-checkout: .github/scripts
           persist-credentials: false
       - name: Pin the same source revisions for both platforms
-        if: inputs.tag != 'check'
+        if: inputs.tag != 'check' && !startsWith(inputs.tag, 'review:')
         id: revisions
         env:
           DATA7_TAG: ${{ inputs.tag || github.ref_name }}
@@ -58,6 +58,7 @@ jobs:
       - name: Verify Apple app, builds and empty external group
         id: apple
         env:
+          REVIEW: ${{ startsWith(inputs.tag, 'review:') && inputs.tag || '' }}
           ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
@@ -66,7 +67,7 @@ jobs:
 
   archive:
     needs: preflight
-    if: inputs.tag != 'check'
+    if: inputs.tag != 'check' && !startsWith(inputs.tag, 'review:')
     environment: testflight
     strategy:
       fail-fast: false
@@ -157,3 +158,13 @@ jobs:
             exit "$result"
           }
           echo 'Uploaded to App Store Connect.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Wait for processing and submit for Beta App Review
+        if: steps.delivery.outputs.receipt != ''
+        timeout-minutes: 40
+        env:
+          REVIEW: review:${{ matrix.platform }}:${{ steps.delivery.outputs.receipt }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: node .github/scripts/testflight.mjs
