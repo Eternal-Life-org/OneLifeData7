@@ -39,14 +39,23 @@ async function get(path, params = {}) {
 
 async function checkGroup() {
   const groups = await get('betaGroups', {
-    'filter[app]': APP, 'fields[betaGroups]': 'name,isInternalGroup,publicLinkEnabled', limit: 200,
+    'filter[app]': APP, 'fields[betaGroups]': 'name,isInternalGroup,publicLinkEnabled,publicLinkId,publicLink', limit: 200,
   });
   check(!groups.links?.next, 'Incomplete beta group list');
   const matches = groups.data.filter(g => g.attributes.name === GROUP);
   check(matches.length === 1, 'Expected exactly one staging group');
   const group = matches[0];
   check(group.attributes.isInternalGroup === false, 'Staging group is not external');
-  check(group.attributes.publicLinkEnabled === false, 'Staging group public link is enabled or unknown');
+  const { publicLinkEnabled, publicLinkId, publicLink } = group.attributes;
+  // Apple may return null when this group has never had an invitation link.
+  const neverCreated = publicLinkEnabled == null && !publicLink && !publicLinkId;
+  if (neverCreated) {
+    const enabled = await get('betaGroups', {
+      'filter[app]': APP, 'filter[id]': group.id, 'filter[publicLinkEnabled]': 'true', limit: 1,
+    });
+    check(enabled.data.length === 0, 'Public invitations enabled for staging group');
+  }
+  check(publicLinkEnabled === false || neverCreated, 'Staging group has a public invitation link');
   const testers = await get(`betaGroups/${group.id}/relationships/betaTesters`, { limit: 1 });
   check(testers.data.length === 0 && !testers.links?.next, 'Staging group is not empty');
   console.log('Verified external review group: empty, public link disabled.');
@@ -64,7 +73,6 @@ async function preflight() {
   const app = await get(`apps/${APP}`, { 'fields[apps]': 'bundleId' });
   check(app.data.attributes.bundleId === BUNDLE, 'Unexpected bundle identifier');
   console.log('Verified App Store Connect app and bundle ID.');
-  await checkGroup();
   for (const platform of Object.keys(platforms)) {
     const result = await builds(platform, { limit: 1 });
     check(result.data.length === 1, `${platform}: no existing ${VERSION} builds`);
@@ -73,6 +81,7 @@ async function preflight() {
     console.log(`${platform} ${VERSION} latest build: ${version} (${processingState})`);
     if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `${platform}=${version}\n`);
   }
+  await checkGroup();
 }
 
 try {
