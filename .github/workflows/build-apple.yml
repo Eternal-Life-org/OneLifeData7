@@ -80,7 +80,7 @@ jobs:
       - name: Archive iOS for iPhone and iPad
         id: ios
         run: |
-          bash native/build_apple/archive.sh iOS data ios-shell ios-out "$BUILD" > "$RUNNER_TEMP/ios.log" 2>&1 || {
+          APPLE_PROGRESS_FD=3 bash native/build_apple/archive.sh iOS data ios-shell ios-out "$BUILD" 3>&1 > "$RUNNER_TEMP/ios.log" 2>&1 || {
             grep -E '(^CMake Error|: (fatal )?error:|^FAIL:|^\*\* ARCHIVE FAILED|^xcodebuild: error:)' "$RUNNER_TEMP/ios.log" | cut -c1-240 | tail -n 12 || true
             exit 1
           }
@@ -95,7 +95,7 @@ jobs:
         id: mac
         if: ${{ !cancelled() && steps.ready.outcome == 'success' }}
         run: |
-          bash native/build_apple/archive.sh macOS data ios-shell mac-out "$BUILD" > "$RUNNER_TEMP/mac.log" 2>&1 || {
+          APPLE_PROGRESS_FD=3 bash native/build_apple/archive.sh macOS data ios-shell mac-out "$BUILD" 3>&1 > "$RUNNER_TEMP/mac.log" 2>&1 || {
             grep -E '(^CMake Error|: (fatal )?error:|^FAIL:|^\*\* ARCHIVE FAILED|^xcodebuild: error:)' "$RUNNER_TEMP/mac.log" | cut -c1-240 | tail -n 12 || true
             exit 1
           }
