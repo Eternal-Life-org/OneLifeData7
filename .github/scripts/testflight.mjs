@@ -47,17 +47,14 @@ async function checkGroup() {
   const group = matches[0];
   check(group.attributes.isInternalGroup === false, 'Staging group is not external');
   const { publicLinkEnabled, publicLinkId, publicLink } = group.attributes;
-  // Apple may return null when this group has never had an invitation link.
-  const neverCreated = publicLinkEnabled == null && !publicLink && !publicLinkId;
-  if (neverCreated) {
-    const enabled = await get('betaGroups', {
-      'filter[app]': APP, 'filter[id]': group.id, 'filter[publicLinkEnabled]': 'true', limit: 1,
-    });
-    check(enabled.data.length === 0, 'Public invitations enabled for staging group');
-  }
-  check(publicLinkEnabled === false || neverCreated, 'Staging group has a public invitation link');
   const testers = await get(`betaGroups/${group.id}/relationships/betaTesters`, { limit: 1 });
-  check(testers.data.length === 0 && !testers.links?.next, 'Staging group is not empty');
+  const empty = testers.data.length === 0 && !testers.links?.next;
+  console.log(`Staging group: empty=${empty}, publicLinkEnabled=${publicLinkEnabled}, hasLink=${!!publicLink}, hasLinkId=${!!publicLinkId}`);
+  check(empty, 'Staging group is not empty');
+  const enabled = await get('betaGroups', {
+    'filter[app]': APP, 'filter[id]': group.id, 'filter[publicLinkEnabled]': 'true', limit: 1,
+  });
+  check(publicLinkEnabled !== true && enabled.data.length === 0, 'Public invitations enabled for staging group');
   console.log('Verified external review group: empty, public link disabled.');
   return group.id;
 }
