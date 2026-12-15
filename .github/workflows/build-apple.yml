@@ -1,0 +1,108 @@
+name: Build iOS and macOS clients
+run-name: Apple · ${{ inputs.tag || github.ref_name }}
+
+on:
+  push:
+    tags: ['v[0-9]*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Existing Data7 tag (e.g. v20322.1)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    if: >-
+      github.repository == 'Eternal-Life-org/OneLifeData7' &&
+      ((github.event_name == 'push' && !github.event.deleted) || github.ref == 'refs/heads/master')
+    runs-on: macos-26
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    env:
+      DATA7_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - name: Validate Data7 tag
+        run: |
+          [[ "$DATA7_TAG" =~ ^v[1-9][0-9]*(\.(0|[1-9][0-9]*))*$ ]] || {
+            echo '::error::Expected a Data7 tag such as v20322.1'; exit 1;
+          }
+      - name: Check out Data7 release
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event_name == 'push' && github.sha || format('refs/tags/{0}', inputs.tag) }}
+          path: data
+          persist-credentials: false
+      - name: Check version and remove stale caches
+        run: |
+          code=$(tr -d '\r' < data/dataVersionNumber.txt)
+          [[ "$code" =~ ^[1-9][0-9]*$ && "v$code" == "${DATA7_TAG%%.*}" ]] || {
+            echo '::error::Data7 tag and dataVersionNumber.txt differ'; exit 1;
+          }
+          find data -type f \( -name '*.fcz' -o -name '*.fcz.bak*' \) -delete
+          echo "CODE=$code" >> "$GITHUB_ENV"
+          echo "BUILD=$((100 + GITHUB_RUN_NUMBER)).$GITHUB_RUN_ATTEMPT" >> "$GITHUB_ENV"
+      - name: Check out native master
+        uses: actions/checkout@v6
+        with:
+          repository: Eternal-Life-org/Eternal-Life
+          ref: master
+          path: native
+          token: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
+          persist-credentials: false
+      - name: Check out iOS main
+        uses: actions/checkout@v6
+        with:
+          repository: Eternal-Life-org/Eternal-Life-ios
+          ref: main
+          path: ios-shell
+          token: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
+          persist-credentials: false
+      - name: Record shared build inputs
+        id: ready
+        run: |
+          xcodebuild -version
+          cmake --version
+          {
+            echo "### Apple · $DATA7_TAG · Build $BUILD"
+            echo 'Xcode archives for local signing. No TestFlight upload or public Release.'
+            echo
+            for repo in data native ios-shell; do
+              echo "- $repo: $(git -C "$repo" rev-parse HEAD)"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Archive iOS for iPhone and iPad
+        id: ios
+        run: |
+          bash native/build_apple/archive.sh iOS data ios-shell ios-out "$BUILD" > "$RUNNER_TEMP/ios.log" 2>&1 || {
+            grep -E '(^CMake Error|: (fatal )?error:|^FAIL:|^\*\* ARCHIVE FAILED|^xcodebuild: error:)' "$RUNNER_TEMP/ios.log" | cut -c1-240 | tail -n 12 || true
+            exit 1
+          }
+      - name: Upload iOS archive
+        uses: actions/upload-artifact@v7
+        with:
+          path: ios-out/export/Eternal-Life-iOS-${{ env.CODE }}.xcarchive.zip
+          archive: false
+          retention-days: 7
+          if-no-files-found: error
+      - name: Archive macOS launcher, game and editors for Apple silicon and Intel
+        id: mac
+        if: ${{ !cancelled() && steps.ready.outcome == 'success' }}
+        run: |
+          bash native/build_apple/archive.sh macOS data ios-shell mac-out "$BUILD" > "$RUNNER_TEMP/mac.log" 2>&1 || {
+            grep -E '(^CMake Error|: (fatal )?error:|^FAIL:|^\*\* ARCHIVE FAILED|^xcodebuild: error:)' "$RUNNER_TEMP/mac.log" | cut -c1-240 | tail -n 12 || true
+            exit 1
+          }
+      - name: Upload macOS archive
+        if: ${{ !cancelled() && steps.mac.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          path: mac-out/export/Eternal-Life-macOS-${{ env.CODE }}.xcarchive.zip
+          archive: false
+          retention-days: 7
+          if-no-files-found: error
