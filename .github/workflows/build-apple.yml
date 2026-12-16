@@ -10,6 +10,11 @@ on:
         description: 'Data7 tag (v20322.1); read-only status: check or check:v20322.1'
         required: true
         type: string
+      platform:
+        description: 'Build and upload (select one platform to retry it alone)'
+        type: choice
+        default: both
+        options: [both, iOS, macOS]
 
 permissions:
   contents: read
@@ -32,6 +37,7 @@ jobs:
       native: ${{ steps.revisions.outputs.native }}
       shell: ${{ steps.revisions.outputs.shell }}
       data: ${{ steps.revisions.outputs.data }}
+      platforms: ${{ steps.revisions.outputs.platforms }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -42,9 +48,15 @@ jobs:
         id: revisions
         env:
           DATA7_TAG: ${{ inputs.tag || github.ref_name }}
+          REQUESTED_PLATFORM: ${{ inputs.platform || 'both' }}
           GH_TOKEN: ${{ secrets.ETERNAL_LIFE_READ_TOKEN }}
           DATA_TOKEN: ${{ github.token }}
         run: |
+          case "$REQUESTED_PLATFORM" in
+            both) echo 'platforms=["iOS","macOS"]' >> "$GITHUB_OUTPUT" ;;
+            iOS|macOS) printf 'platforms=["%s"]\n' "$REQUESTED_PLATFORM" >> "$GITHUB_OUTPUT" ;;
+            *) echo '::error::Expected both, iOS or macOS'; exit 1 ;;
+          esac
           DATA7_TAG=${DATA7_TAG#check:}
           [[ "$DATA7_TAG" =~ ^v[1-9][0-9]*(\.(0|[1-9][0-9]*))*$ ]] || {
             echo '::error::Expected a Data7 tag such as v20322.1'; exit 1;
@@ -75,7 +87,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: [iOS, macOS]
+        platform: ${{ fromJSON(needs.preflight.outputs.platforms) }}
     runs-on: macos-26-intel
     timeout-minutes: 180
     defaults:
