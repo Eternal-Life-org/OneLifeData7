@@ -37,6 +37,7 @@ jobs:
       native: ${{ steps.revisions.outputs.native }}
       shell: ${{ steps.revisions.outputs.shell }}
       data: ${{ steps.revisions.outputs.data }}
+      code: ${{ steps.revisions.outputs.code }}
       platforms: ${{ steps.revisions.outputs.platforms }}
     steps:
       - uses: actions/checkout@v6
@@ -62,6 +63,8 @@ jobs:
             echo '::error::Expected a Data7 tag such as v20322.1'; exit 1;
           }
           data="$GITHUB_SHA"
+          version=${DATA7_TAG#v}
+          echo "code=${version%%.*}" >> "$GITHUB_OUTPUT"
           if [[ $GITHUB_EVENT_NAME == workflow_dispatch ]]; then
             data=$(GH_TOKEN="$DATA_TOKEN" gh api "repos/$GITHUB_REPOSITORY/commits/refs/tags/$DATA7_TAG" --jq .sha)
           fi
@@ -217,3 +220,45 @@ jobs:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: node .github/scripts/testflight.mjs
+
+  # Reuse the verified, pre-distribution archive. Release retries need no Apple keys.
+  publish:
+    needs: [preflight, archive]
+    if: >-
+      !cancelled() && needs.preflight.result == 'success' && needs.archive.result != 'skipped'
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: ${{ fromJSON(needs.preflight.outputs.platforms) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: client-release-${{ needs.preflight.outputs.code }}
+      queue: max
+    env:
+      CLIENT_PLATFORM: ${{ matrix.platform }}
+      CODE: ${{ needs.preflight.outputs.code }}
+      DATA7_TAG: ${{ inputs.tag || github.ref_name }}
+      DATA_SHA: ${{ needs.preflight.outputs.data }}
+      NATIVE_SHA: ${{ needs.preflight.outputs.native }}
+      APP_SHA: ${{ needs.preflight.outputs.shell }}
+      BUILD: ${{ needs.preflight.outputs[matrix.platform] }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: Eternal-Life-${{ matrix.platform }}-${{ env.CODE }}.xcarchive.zip
+          path: archive
+          skip-decompress: true
+          digest-mismatch: error
+      - name: Prepare DIY downloads and checksums
+        run: python3 .github/scripts/package-apple.py
+      - name: Publish Apple files to the data version release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/publish-windows.py

@@ -97,6 +97,10 @@ jobs:
             echo "::error::Windows build failed at: ${stage:-initialization} (exit $status)"
             exit "$status"
           }
+          if [[ -n $(find dist/Eternal-Life-Windows -iname OneLifeServer.exe -print -quit) ]]; then
+            echo '::error::Unexpected server in the client package'
+            exit 1
+          fi
           for exe in 轮回人生 物品编辑器 家园编辑器 updater; do
             x86_64-w64-mingw32-objdump -p "dist/Eternal-Life-Windows/$exe.exe" > "$RUNNER_TEMP/pe.txt"
             grep -E '^Subsystem[[:space:]]+0*2[[:space:]]' "$RUNNER_TEMP/pe.txt"
@@ -129,7 +133,7 @@ jobs:
       contents: write
     concurrency:
       group: client-release-${{ needs.build.outputs.code }}
-      cancel-in-progress: false
+      queue: max
     steps:
       - name: Get publisher from master, independent of the historical data tag
         uses: actions/checkout@v6
@@ -159,7 +163,7 @@ jobs:
     # even when retrying a failed upload from an older run of the same version.
     concurrency:
       group: client-release-${{ needs.build.outputs.code }}
-      cancel-in-progress: false
+      queue: max
     env:
       CODE: ${{ needs.build.outputs.code }}
     defaults:

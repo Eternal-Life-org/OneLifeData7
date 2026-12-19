@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 from datetime import datetime, timezone
 from urllib.error import HTTPError
@@ -66,6 +67,23 @@ def checksum(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
+def windows_executables(archive, code):
+    # Read the verified updater package, including when retrying an older build.
+    names = {'Game': '轮回人生.exe', 'Editor': '物品编辑器.exe',
+             'Townplanner': '家园编辑器.exe', 'Updater': 'updater.exe'}
+    directory = archive.parent / 'bin'
+    directory.mkdir(exist_ok=True)
+    tool = shutil.which('7zz') or '7z'
+    subprocess.run([tool, 'e', '-y', '-o' + str(directory), str(archive), *names.values()],
+                   check=True, stdin=subprocess.DEVNULL)
+    return {f'Eternal-Life-Windows-{code}-{label}.exe': directory / name
+            for label, name in names.items()}
+
+
+def checksums(files):
+    return ''.join(f'{checksum(file)}  {name}\n' for name, file in files.items())
+
+
 def remove(asset_id):
     try:
         request('DELETE', f'/releases/assets/{asset_id}')
@@ -118,13 +136,30 @@ def main():
     if not re.fullmatch(r'[0-9]+', code) or not re.fullmatch(rf'v{code}(?:\.[0-9]+)*', tag):
         raise ValueError('Invalid data version')
     sources = {'物品库': data, '客户端': native}
+    description = ''
     if platform == 'windows':
         title, label = 'Windows x64', 'Windows'
         names = [f'Eternal-Life-Windows-{code}.rar', f'EternalLife-Win-{code}.7z']
+        description = ('完整客户端请下载 RAR。单独验证时，将 EXE 按以下对应关系改回原名并放入同版本资源目录：'
+                       'Game → 轮回人生.exe，Editor → 物品编辑器.exe，Townplanner → 家园编辑器.exe，'
+                       'Updater → updater.exe。')
     elif platform == 'android':
         title, label = 'Android · arm64-v8a / x86_64', 'Android'
         names = [f'Eternal-Life-Android-{code}.apk']
         sources['Android 工程'] = env['APP_SHA']
+    elif platform == 'iOS':
+        label, title = platform, 'iOS · arm64'
+        names = [f'Eternal-Life-iOS-{code}-unsigned.ipa']
+        sources['iOS 工程'] = env['APP_SHA']
+        description = 'DIY 版 IPA 未签名，需自行签名后才能在真机安装。普通用户请使用 TestFlight。'
+    elif platform == 'macOS':
+        label, title = platform, 'macOS · Apple Silicon / Intel'
+        names = [f'Eternal-Life-macOS-{code}-{part}.zip'
+                 for part in ('DIY', 'Editor', 'Game', 'Launcher', 'Townplanner')]
+        description = ('DIY.zip 内为完整应用，保留 ad hoc 本地签名，未经 Developer ID 公证。'
+                       '普通用户请使用 TestFlight。其余 ZIP 各含一个程序：Launcher 启动器、Game 游戏、'
+                       'Editor 物品编辑器、Townplanner 家园编辑器。单文件仅供验证，依赖应用内资源，'
+                       '替换后需重新签名。')
     else:
         raise ValueError('Unsupported platform')
     if not all(re.fullmatch('[0-9a-f]{40}', sha) for sha in sources.values()):
@@ -133,8 +168,11 @@ def main():
     packages = Path('packages')
     files = {name: packages / name for name in names}
     sums = packages / f'SHA256SUMS-{label}.txt'
-    if sums.read_text() != ''.join(f'{checksum(file)}  {name}\n' for name, file in files.items()):
+    if sums.read_text() != checksums(files):
         raise ValueError('Package checksums do not match the build')
+    if platform == 'windows':
+        files.update(windows_executables(files[names[1]], code))
+        sums.write_text(checksums(files))
     files[sums.name] = sums
 
     release_tag = f'client-{code}'
@@ -157,6 +195,8 @@ def main():
     timestamp = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
     url = f"https://github.com/{REPO}/actions/runs/{env['GITHUB_RUN_ID']}"
     notes = f'<!-- {platform}:{run}.{attempt} -->\n### {title}\n'
+    if description:
+        notes += f'{description}\n\n'
     for source, sha in sources.items():
         version = f'`{tag}` · ' if source == '物品库' else ''
         notes += f'- {source}：{version}`{sha}`\n'
