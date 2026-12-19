@@ -119,6 +119,8 @@ jobs:
           }
           find data -type f \( -name '*.fcz' -o -name '*.fcz.bak*' \) -delete
           echo "CODE=$code" >> "$GITHUB_ENV"
+      - name: Check Data7 references
+        run: python3 .github/scripts/check-data.py data
       - name: Check out native master
         uses: actions/checkout@v6
         with:

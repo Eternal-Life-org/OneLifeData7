@@ -58,6 +58,14 @@ jobs:
             echo '::error::Data7 tag and dataVersionNumber.txt differ'; exit 1;
           }
           echo "code=$code" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v6
+        with:
+          path: checks
+          sparse-checkout: /.github/scripts/check-data.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Check Data7 references
+        run: python3 checks/.github/scripts/check-data.py OneLifeData7
       - name: Check out Android main
         id: app
         uses: actions/checkout@v6

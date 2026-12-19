@@ -57,6 +57,14 @@ jobs:
           echo "data_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           # The Windows packager copies entire resource directories, including historical caches.
           find . -type f \( -name '*.fcz' -o -name '*.fcz.bak*' \) -delete
+      - uses: actions/checkout@v6
+        with:
+          path: checks
+          sparse-checkout: /.github/scripts/check-data.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Check Data7 references
+        run: python3 checks/.github/scripts/check-data.py OneLifeData7
       - name: Check out native master
         id: native
         uses: actions/checkout@v6

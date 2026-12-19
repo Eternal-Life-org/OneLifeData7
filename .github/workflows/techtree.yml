@@ -74,6 +74,16 @@ jobs:
           filter: blob:none
           persist-credentials: false
       - uses: actions/checkout@v6
+        if: steps.plan.outputs.mode == 'full'
+        with:
+          path: checks
+          sparse-checkout: /.github/scripts/check-data.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Check Data7 references
+        if: steps.plan.outputs.mode == 'full'
+        run: python3 checks/.github/scripts/check-data.py OneLifeData7
+      - uses: actions/checkout@v6
         if: steps.plan.outputs.mode != 'skip'
         with:
           repository: Eternal-Life-org/techtree
