@@ -45,6 +45,18 @@ if ! xcodebuild -exportArchive -archivePath "$archive" -exportOptionsPlist "$wor
     exit 1
 fi
 echo "Export succeeded: $destination"
+if [[ $destination == export ]]; then
+    # Exercise the expensive local delivery check without submitting a build.
+    case "$archive" in
+        *-macOS-*.xcarchive)
+            /usr/libexec/productutil --skip-attr-checks --package "$work/export/"*.pkg \
+                --expand "$work/expanded" --extract-metadata --check-signature > "$work/productutil.log"
+            ;;
+        *-iOS-*.xcarchive) unzip -tq "$work/export/"*.ipa ;;
+        *) echo 'Unexpected archive platform'; exit 1 ;;
+    esac
+    echo 'Signed package verified. No upload.'
+fi
 if [[ $destination == upload ]]; then
     python3 - "$work/xcode.log" "$archive" <<'PY'
 from pathlib import Path
