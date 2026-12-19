@@ -138,8 +138,6 @@ jobs:
           persist-credentials: false
       - name: Record shared build inputs
         run: |
-          xcodebuild -version
-          cmake --version
           {
             echo "### $PLATFORM · $DATA7_TAG · Build $BUILD"
             echo
@@ -147,7 +145,35 @@ jobs:
               echo "- $repo: $(git -C "$repo" rev-parse HEAD)"
             done
           } >> "$GITHUB_STEP_SUMMARY"
+      - name: Identify SDL3 build environment
+        id: checks
+        continue-on-error: true
+        run: |
+          # Archive scripts pin target architectures, deployment targets and SDL options.
+          # Exclude game code, build numbers and Data7 so ordinary releases reuse checks.
+          {
+            uname -m
+            xcodebuild -version
+            xcrun --sdk macosx --show-sdk-build-version
+            xcrun --sdk iphoneos --show-sdk-build-version
+            cmake --version
+            git -C native rev-parse HEAD:external/SDL3 HEAD:CMakeLists.txt \
+              HEAD:build_apple HEAD:build_mac/configure_xcode.sh
+            git -C ios-shell rev-parse HEAD:CMakeLists.txt
+          } > "$RUNNER_TEMP/sdl-inputs"
+          head -n 6 "$RUNNER_TEMP/sdl-inputs"
+          fingerprint=$(shasum -a 256 "$RUNNER_TEMP/sdl-inputs")
+          echo "key=apple-sdl-$PLATFORM-${fingerprint%% *}" >> "$GITHUB_OUTPUT"
+      - name: Reuse SDL3 feature checks
+        if: steps.checks.outputs.key != ''
+        uses: actions/cache@v6
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/sdl-${{ matrix.platform }}.txt
+          key: ${{ steps.checks.outputs.key }}
       - name: Archive and verify ${{ matrix.platform }}
+        env:
+          APPLE_SDL_CHECKS: ${{ runner.temp }}/sdl-${{ matrix.platform }}.txt
         run: |
           APPLE_PROGRESS_FD=3 bash native/build_apple/archive.sh "$PLATFORM" data ios-shell out "$BUILD" 3>&1 > "$RUNNER_TEMP/archive.log" 2>&1 || {
             grep -E '(^CMake Error|: (fatal )?error:|^FAIL:|^\*\* ARCHIVE FAILED|^xcodebuild: error:)' "$RUNNER_TEMP/archive.log" | cut -c1-240 | tail -n 12 || true
