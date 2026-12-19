@@ -24,7 +24,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: apple-${{ (startsWith(inputs.tag, 'check') || startsWith(inputs.tag, 'review:')) && github.run_id || 'release' }}
+  group: apple-${{ (inputs.benchmark || startsWith(inputs.tag, 'check') || startsWith(inputs.tag, 'review:')) && github.run_id || 'release' }}
   cancel-in-progress: false
 
 jobs:
