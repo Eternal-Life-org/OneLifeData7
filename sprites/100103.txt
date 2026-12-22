@@ -1,1 +1,1 @@
-bagetAltbanner 0 0 0
+BagetAltbanner 0 0 0

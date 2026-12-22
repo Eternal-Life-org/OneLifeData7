@@ -1,1 +1,1 @@
-cottonShawl 0 6 9
+CottonShawl 0 6 9

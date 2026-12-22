@@ -1,1 +1,1 @@
-rubber 0 0 0
+Rubber 0 0 0

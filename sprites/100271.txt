@@ -1,1 +1,1 @@
-sandstoneCornerWall 0 -3 -20
+SandstoneCornerWall 0 -3 -20

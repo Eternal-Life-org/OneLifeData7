@@ -1,1 +1,1 @@
-rabbitToyBody 0 0 0
+RabbitToyBody 0 0 0

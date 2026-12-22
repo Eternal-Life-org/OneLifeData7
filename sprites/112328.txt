@@ -1,1 +1,1 @@
-paintingSmall 0 0 0
+PaintingSmall 0 0 0

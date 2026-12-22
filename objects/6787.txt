@@ -1,5 +1,5 @@
 id=6787
-染色纸Dyed Paper
+黄纸Dyed Paper
 containable=1
 containSize=0.500000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3
@@ -34,7 +34,7 @@ spriteID=1687
 pos=-1.000000,-31.000000
 rot=0.000000
 hFlip=0
-color=0.987503,1.000000,0.112676
+color=1.000000,0.944770,0.211000
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0

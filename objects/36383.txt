@@ -1,5 +1,5 @@
 id=36383
-游牧者长袍Nomad Robe# justremoved # black
+黑色游牧者长袍Black Nomad Robe# justremoved # black
 containable=1
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

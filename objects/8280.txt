@@ -1,7 +1,7 @@
 id=8280
-也许击中火鸡Perhaps Turkey Hit
+@ 击中火鸡概率Turkey Hit Probability
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -26,21 +26,12 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
-numSprites=3
+numSprites=2
 spriteID=711
 pos=0.000000,0.000000
-rot=0.000000
-hFlip=0
-color=1.000000,1.000000,1.000000
-ageRange=-1.000000,-1.000000
-parent=-1
-invisHolding=0,invisWorn=0,behindSlots=0
-invisCont=0
-spriteID=1222
-pos=-33.000000,30.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -64,4 +55,4 @@ frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
-pixHeight=46
+pixHeight=25

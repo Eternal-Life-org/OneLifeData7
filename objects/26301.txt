@@ -1,7 +1,7 @@
 id=26301
-@ floor removed wire
+@ 拆除电线后的地板Floor after Wire Removal
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -14,7 +14,7 @@ person=0,noSpawn=0
 male=0
 deathMarker=0
 homeMarker=0
-floor=1
+floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
@@ -26,8 +26,8 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=2
 spriteID=111915

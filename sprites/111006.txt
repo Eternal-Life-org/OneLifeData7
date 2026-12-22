@@ -1,1 +1,1 @@
-paintingMedium_1 0 0 0
+PaintingMedium_1 0 0 0

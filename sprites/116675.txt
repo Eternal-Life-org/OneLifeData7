@@ -1,1 +1,1 @@
-steelSlab2 0 0 0
+SteelSlab2 0 0 0

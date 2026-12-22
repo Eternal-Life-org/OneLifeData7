@@ -1,1 +1,1 @@
-cowTrousers 0 -1 3
+CowTrousers 0 -1 3

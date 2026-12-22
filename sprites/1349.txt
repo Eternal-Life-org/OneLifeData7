@@ -1,1 +1,1 @@
-smallWW 1 0 0
+SmallWW 1 0 0

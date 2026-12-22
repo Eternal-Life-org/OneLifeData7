@@ -1,1 +1,1 @@
-sandstoneWall_1 0 0 0
+SandstoneWall_1 0 0 0

@@ -1,1 +1,1 @@
-merchantHatFront 0 0 0
+MerchantHatFront 0 0 0

@@ -1,1 +1,1 @@
-mammothBLLeg 0 0 0
+MammothBLLeg 0 0 0

@@ -1,11 +1,11 @@
 id=6428
-@ Cart Movable Object
+@ 可装上手推车的物品Cart Movable Object
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
-heldInHand=1
+heldInHand=0
 blocksWalking=0,leftBlockingRadius=0,rightBlockingRadius=0,drawBehindPlayer=0
 mapChance=0.000000#biomes_0
 heatValue=0
@@ -26,12 +26,12 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=2
 spriteID=711
-pos=6.000000,72.000000
+pos=0.000000,50.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -53,4 +53,4 @@ frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
-pixHeight=97
+pixHeight=75

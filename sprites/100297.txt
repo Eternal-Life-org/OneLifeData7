@@ -1,1 +1,1 @@
-llamaTownClothing 0 4 -4
+LlamaTownClothing 0 4 -4

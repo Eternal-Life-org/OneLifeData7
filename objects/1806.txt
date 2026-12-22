@@ -1,5 +1,5 @@
 id=1806
-湿的枫树树苗Wet Maple Sapling
+浇水后的枫树苗Watered Maple Sapling
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

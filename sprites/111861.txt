@@ -1,1 +1,1 @@
-tentWall 0 0 0
+TentWall 0 0 0

@@ -1,1 +1,1 @@
-mammothEar 0 0 0
+MammothEar 0 0 0

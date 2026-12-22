@@ -1,7 +1,7 @@
 id=14338
-@ Watering Cans
-containable=1
-containSize=2.000000,vertSlotRot=-0.250000
+@ 洒水壶Watering Cans
+containable=0
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -18,20 +18,20 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=15.000000,18.000000
+heldOffset=0.000000,0.000000
 clothing=n
 clothingOffset=0.000000,0.000000
 deadlyDistance=0
 useDistance=1
-sounds=-1:0.0,429:0.250000,-1:0.0,-1:0.0
+sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=7
 spriteID=1003
-pos=-5.000000,-51.000000
+pos=-5.000000,-71.000000
 rot=0.000000
 hFlip=1
 color=0.000000,0.000000,0.000000
@@ -40,7 +40,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=1
 spriteID=1003
-pos=3.000000,-50.000000
+pos=3.000000,-70.000000
 rot=-0.005000
 hFlip=0
 color=0.000000,0.000000,0.000000
@@ -49,7 +49,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=1
 spriteID=100511
-pos=1.000000,-33.000000
+pos=1.000000,-53.000000
 rot=0.000000
 hFlip=0
 color=0.000000,0.000000,0.000000
@@ -58,7 +58,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=711
-pos=0.000000,20.000000
+pos=0.000000,0.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -67,7 +67,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=525
-pos=57.000000,-31.000004
+pos=57.000000,-51.000004
 rot=0.000000
 hFlip=0
 color=0.408451,0.408451,0.408451
@@ -76,7 +76,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=498
-pos=-42.000000,-37.000000
+pos=-42.000000,-57.000000
 rot=0.000000
 hFlip=0
 color=0.000000,0.000000,0.000000
@@ -85,7 +85,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=515
-pos=57.000000,-40.000000
+pos=57.000000,-60.000000
 rot=0.000000
 hFlip=0
 color=0.000000,0.000000,0.000000
@@ -100,4 +100,4 @@ frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
-pixHeight=45
+pixHeight=25

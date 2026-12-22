@@ -1,1 +1,1 @@
-fishBait 0 -1 -1
+FishBait 0 -1 -1

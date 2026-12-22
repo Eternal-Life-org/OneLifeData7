@@ -1,1 +1,1 @@
-boltBlankWhite 0 0 0
+BoltBlankWhite 0 0 0

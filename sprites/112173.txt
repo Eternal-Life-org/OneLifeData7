@@ -1,1 +1,1 @@
-archWall2 0 0 0
+ArchWall2 0 0 0

@@ -1,1 +1,1 @@
-steeltable 0 0 0
+Steeltable 0 0 0

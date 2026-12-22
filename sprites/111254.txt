@@ -1,1 +1,1 @@
-masonJarWhite 0 -1 0
+MasonJarWhite 0 -1 0

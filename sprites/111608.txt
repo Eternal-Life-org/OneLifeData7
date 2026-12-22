@@ -1,1 +1,1 @@
-steelWheelbarrow 0 -15 2
+SteelWheelbarrow 0 -15 2

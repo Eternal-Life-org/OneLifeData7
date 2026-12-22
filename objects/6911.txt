@@ -1,5 +1,5 @@
 id=6911
-被绳子牵着的家养牛Domestic Cow on Rope
+用绳牵着的家牛Domestic Cow on Rope
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

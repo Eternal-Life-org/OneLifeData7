@@ -1,5 +1,5 @@
 id=36552
-紫色纸Purple Paper# 圣诞活动
+紫色纸Purple Paper
 containable=1
 containSize=0.500000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

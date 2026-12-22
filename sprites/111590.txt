@@ -1,1 +1,1 @@
-fireclay 0 -1 0
+Fireclay 0 -1 0

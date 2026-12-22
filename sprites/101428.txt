@@ -1,1 +1,1 @@
-chick 0 0 1
+Chick 0 0 1

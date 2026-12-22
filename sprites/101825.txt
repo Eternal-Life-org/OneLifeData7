@@ -1,1 +1,1 @@
-smithIcon 0 1 -1
+SmithIcon 0 1 -1

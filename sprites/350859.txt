@@ -1,1 +1,1 @@
-plantbox_1 0 0 0
+Plantbox_1 0 0 0

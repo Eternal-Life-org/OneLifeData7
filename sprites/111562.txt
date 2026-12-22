@@ -1,1 +1,1 @@
-tinIngot 0 -1 0
+TinIngot 0 -1 0

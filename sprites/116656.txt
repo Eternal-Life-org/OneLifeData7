@@ -1,1 +1,1 @@
-stampingDieAxe 0 0 0
+StampingDieAxe 0 0 0

@@ -1,1 +1,1 @@
-mammothHead 0 7 5
+MammothHead 0 7 5

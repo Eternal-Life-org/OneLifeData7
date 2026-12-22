@@ -1,1 +1,1 @@
-sandstone 0 4 -1
+Sandstone 0 4 -1

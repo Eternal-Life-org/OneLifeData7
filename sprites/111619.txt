@@ -1,1 +1,1 @@
-bamboo 0 0 -5
+Bamboo 0 0 -5

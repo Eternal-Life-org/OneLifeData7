@@ -1,5 +1,5 @@
 id=36433
-粉色连衣裙Pink Dress Skirt# justremoved
+粉色礼服裙Pink Dress Skirt# justremoved
 containable=1
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

@@ -1,15 +1,15 @@
 id=34483
-@ Orange Tree# Sweet Citrus Fly
+@ 橙树概率Orange Tree Probability# Sweet Citrus Fly
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
-permanent=1,minPickupAge=3
+containSize=0.000000,vertSlotRot=0.000000
+permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
 heldInHand=0
-blocksWalking=1,leftBlockingRadius=0,rightBlockingRadius=0,drawBehindPlayer=1
+blocksWalking=0,leftBlockingRadius=0,rightBlockingRadius=0,drawBehindPlayer=0
 mapChance=0.000000#biomes_0
 heatValue=0
-rValue=0.400000
+rValue=0.000000
 person=0,noSpawn=0
 male=0
 deathMarker=0
@@ -26,8 +26,8 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=20
 spriteID=30983
@@ -215,6 +215,6 @@ bodyIndex=-1
 backFootIndex=-1
 frontFootIndex=-1
 numUses=1,1.000000
-useVanishIndex=3,4,5,6
+useVanishIndex=-1
 useAppearIndex=-1
 pixHeight=289

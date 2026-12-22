@@ -1,1 +1,1 @@
-plasterWall 0 5 -4
+PlasterWall 0 5 -4

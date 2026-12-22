@@ -1,5 +1,5 @@
 id=36385
-游牧者长裤Nomad Pants# justremoved # brown
+红色游牧者长裤Red Nomad Pants# justremoved
 containable=1
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
@@ -35,7 +35,7 @@ spriteID=100534
 pos=-1.000000,-26.000000
 rot=0.000000
 hFlip=0
-color=0.648000,0.414979,0.246240
+color=0.690196,0.078431,0.184314
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=2,behindSlots=0
@@ -44,7 +44,7 @@ spriteID=2689
 pos=-3.000000,-28.999996
 rot=0.000000
 hFlip=0
-color=0.648000,0.414979,0.246240
+color=0.690196,0.078431,0.184314
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=1,behindSlots=0

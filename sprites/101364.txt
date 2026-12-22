@@ -1,1 +1,1 @@
-woodenDoor 0 3 -1
+WoodenDoor 0 3 -1

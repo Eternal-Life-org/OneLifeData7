@@ -1,1 +1,1 @@
-stone 0 4 -1
+Stone 0 4 -1

@@ -1,1 +1,1 @@
-ancientBrickWall 0 9 -6
+AncientBrickWall 0 9 -6

@@ -1,1 +1,1 @@
-inductionMotor 0 0 0
+InductionMotor 0 0 0

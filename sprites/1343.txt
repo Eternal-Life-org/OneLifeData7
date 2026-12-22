@@ -1,1 +1,1 @@
-smallQQ 1 0 0
+SmallQQ 1 0 0

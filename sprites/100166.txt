@@ -1,1 +1,1 @@
-skeletonHorseBLeg 0 0 0
+SkeletonHorseBLeg 0 0 0

@@ -1,7 +1,7 @@
 id=27702
-@ Flower Arrangement# White
-containable=1
-containSize=3.000000,vertSlotRot=0.000000
+@ 插花Flower Arrangement# White
+containable=0
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -18,16 +18,16 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=19.999996,112.000000
+heldOffset=0.000000,0.000000
 clothing=n
 clothingOffset=0.000000,0.000000
 deadlyDistance=0
 useDistance=1
-sounds=287:0.250000,-1:0.0,-1:0.0,-1:0.0
-creationSoundInitialOnly=1
+sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
+creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=14
 spriteID=111264
@@ -162,6 +162,6 @@ bodyIndex=-1
 backFootIndex=-1
 frontFootIndex=-1
 numUses=1,1.000000
-useVanishIndex=0,1,2,3,4,5,6,7
+useVanishIndex=-1
 useAppearIndex=-1
 pixHeight=106

@@ -1,1 +1,1 @@
-glassPane 0 0 0
+GlassPane 0 0 0

@@ -1,1 +1,1 @@
-sandFloor 0 1 -1
+SandFloor 0 1 -1

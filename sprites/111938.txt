@@ -1,1 +1,1 @@
-sandPile2 0 0 0
+SandPile2 0 0 0

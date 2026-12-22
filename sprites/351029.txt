@@ -1,1 +1,1 @@
-mediumcanvas 0 0 0
+Mediumcanvas 0 0 0

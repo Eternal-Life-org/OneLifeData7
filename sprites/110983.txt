@@ -1,1 +1,1 @@
-paintingMedium 0 -1 3
+PaintingMedium 0 -1 3

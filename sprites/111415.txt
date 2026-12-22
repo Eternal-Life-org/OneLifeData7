@@ -1,1 +1,1 @@
-torchStand 0 0 0
+TorchStand 0 0 0

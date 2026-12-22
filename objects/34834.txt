@@ -1,8 +1,8 @@
 id=34834
-@ Bear with Adobe
+@ 野兽可撞毁的土坯建筑Breakable Adobe Structures
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
-permanent=1,minPickupAge=3
+containSize=0.000000,vertSlotRot=0.000000
+permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
 heldInHand=0
@@ -26,8 +26,8 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=14
 spriteID=71

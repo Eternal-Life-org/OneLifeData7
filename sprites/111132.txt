@@ -1,1 +1,1 @@
-slipper 0 -2 0
+Slipper 0 -2 0

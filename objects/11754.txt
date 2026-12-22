@@ -1,5 +1,5 @@
 id=11754
-货车套件Wagon Kit
+货车组件Wagon Kit
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=13

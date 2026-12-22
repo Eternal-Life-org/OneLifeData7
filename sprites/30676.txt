@@ -1,1 +1,1 @@
-brick 0 0 0
+Brick 0 0 0

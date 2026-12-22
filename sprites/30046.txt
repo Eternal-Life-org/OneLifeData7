@@ -1,1 +1,1 @@
-barrel 0 0 0
+Barrel 0 0 0

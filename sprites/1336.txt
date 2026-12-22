@@ -1,1 +1,1 @@
-smallJJ 1 0 0
+SmallJJ 1 0 0

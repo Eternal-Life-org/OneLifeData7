@@ -1,5 +1,5 @@
 id=7074
-游牧者围巾Nomad Scarf# brown
+红色游牧者围巾Red Nomad Scarf
 containable=1
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
@@ -35,7 +35,7 @@ spriteID=100532
 pos=-5.000000,-19.000000
 rot=0.000000
 hFlip=0
-color=0.648000,0.414979,0.246240
+color=0.690196,0.078431,0.184314
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=2,behindSlots=0
@@ -44,7 +44,7 @@ spriteID=2689
 pos=-3.000000,-29.000000
 rot=0.000000
 hFlip=0
-color=0.648000,0.414979,0.246240
+color=0.690196,0.078431,0.184314
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=1,behindSlots=0

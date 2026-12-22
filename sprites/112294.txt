@@ -1,1 +1,1 @@
-fountain 0 0 0
+Fountain 0 0 0

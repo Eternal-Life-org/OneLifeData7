@@ -1,1 +1,1 @@
-shadow 0 0 0
+Shadow 0 0 0

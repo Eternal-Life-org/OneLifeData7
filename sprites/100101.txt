@@ -1,1 +1,1 @@
-bagetAltsword 0 0 0
+BagetAltsword 0 0 0

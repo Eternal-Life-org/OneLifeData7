@@ -18,7 +18,8 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=17.000000,18.000000
+containOffset=13,10
+heldOffset=21.000000,11.000000
 clothing=n
 clothingOffset=6.000001,53.000002
 deadlyDistance=0
@@ -32,13 +33,13 @@ slotsLocked=0
 slotsNoSwap=0
 numSprites=5
 spriteID=111083
-pos=1.000001,18.999999
+pos=1.000000,19.000000
 rot=1.000000
 hFlip=1
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=4
-invisHolding=0,invisWorn=2,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 ignoredCont=1
 spriteID=111073
@@ -48,7 +49,7 @@ hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=2,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 ignoredCont=1
 spriteID=111080
@@ -58,9 +59,9 @@ hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=1,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=1
-ignoredCont=0
+ignoredCont=1
 spriteID=111074
 pos=-13.000000,-41.000008
 rot=0.000000
@@ -68,9 +69,9 @@ hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=2
-invisHolding=0,invisWorn=1,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=1
-ignoredCont=1
+ignoredCont=0
 spriteID=111082
 pos=-1.000000,25.000000
 rot=0.000000
@@ -78,7 +79,7 @@ hFlip=1
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=2,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 ignoredCont=1
 headIndex=-1

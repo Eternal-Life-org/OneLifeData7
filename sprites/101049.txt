@@ -1,1 +1,1 @@
-maskedPotato 0 1 -1
+MaskedPotato 0 1 -1

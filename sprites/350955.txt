@@ -1,1 +1,1 @@
-nightstand_6 0 0 0
+Nightstand_6 0 0 0

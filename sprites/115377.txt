@@ -1,1 +1,1 @@
-stampingDieStator 0 0 0
+StampingDieStator 0 0 0

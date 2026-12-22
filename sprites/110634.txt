@@ -1,1 +1,1 @@
-sittingcatbody 0 0 0
+Sittingcatbody 0 0 0

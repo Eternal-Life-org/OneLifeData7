@@ -1,1 +1,1 @@
-tinyWhiteLetterI 0 0 0
+TinyWhiteLetterI 0 0 0

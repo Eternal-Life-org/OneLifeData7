@@ -1,1 +1,1 @@
-generator2 0 0 0
+Generator2 0 0 0

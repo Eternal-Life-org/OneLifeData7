@@ -1,1 +1,1 @@
-brickwall 0 0 0
+Brickwall 0 0 0

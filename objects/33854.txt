@@ -1,5 +1,5 @@
 id=33854
-膨胀珍珠岩隔热套件Expanded Perlite Insulation Kit# 2
+膨胀珍珠岩隔热组件Expanded Perlite Insulation Kit# 2
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=14

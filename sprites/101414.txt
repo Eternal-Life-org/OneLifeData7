@@ -1,1 +1,1 @@
-copperAxeHead 0 3 -1
+CopperAxeHead 0 3 -1

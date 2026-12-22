@@ -1,1 +1,1 @@
-deadArchFront 0 0 0
+DeadArchFront 0 0 0

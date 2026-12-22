@@ -1,1 +1,1 @@
-chicken 0 2 0
+Chicken 0 2 0

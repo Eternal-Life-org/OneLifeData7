@@ -1,1 +1,1 @@
-kitchenFlag 0 -2 -20
+KitchenFlag 0 -2 -20

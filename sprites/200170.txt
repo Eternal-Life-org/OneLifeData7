@@ -1,1 +1,1 @@
-garnite 0 0 0
+Garnite 0 0 0

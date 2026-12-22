@@ -1,1 +1,1 @@
-wallHolder 0 1 -2
+WallHolder 0 1 -2

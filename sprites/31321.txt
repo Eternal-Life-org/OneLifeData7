@@ -1,1 +1,1 @@
-bedshadow 0 0 0
+Bedshadow 0 0 0

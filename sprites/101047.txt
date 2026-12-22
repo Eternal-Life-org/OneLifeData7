@@ -1,1 +1,1 @@
-maskedPotatoPlate 0 1 -2
+MaskedPotatoPlate 0 1 -2

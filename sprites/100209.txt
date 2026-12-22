@@ -1,1 +1,1 @@
-bearFlag 0 2 -2
+BearFlag 0 2 -2

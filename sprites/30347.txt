@@ -1,1 +1,1 @@
-glassCH 0 0 0
+GlassCH 0 0 0

@@ -1,1 +1,1 @@
-toolWoodLarge 0 -2 0
+ToolWoodLarge 0 -2 0

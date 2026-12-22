@@ -1,1 +1,1 @@
-smallCC 1 0 0
+SmallCC 1 0 0

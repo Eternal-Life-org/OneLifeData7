@@ -1,1 +1,1 @@
-smallZZ 1 0 0
+SmallZZ 1 0 0

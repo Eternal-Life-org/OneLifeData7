@@ -1,1 +1,1 @@
-smallYY 1 0 0
+SmallYY 1 0 0

@@ -1,1 +1,1 @@
-leatherBoot 0 -4 0
+LeatherBoot 0 -4 0

@@ -1,1 +1,1 @@
-raccoonHat 0 -1 -3
+RaccoonHat 0 -1 -3

@@ -1,1 +1,1 @@
-woodenCornerWall 0 -4 -5
+WoodenCornerWall 0 -4 -5

@@ -1,1 +1,1 @@
-stampingDieAdze2 0 0 0
+StampingDieAdze2 0 0 0

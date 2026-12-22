@@ -18,7 +18,7 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=17.000000,18.000000
+heldOffset=20.000000,7.000000
 clothing=t
 clothingOffset=4.999997,38.000003
 deadlyDistance=0
@@ -41,6 +41,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=2,behindSlots=1
 invisCont=0
+ignoredCont=1
 spriteID=200126
 pos=6.999996,-33.000001
 rot=0.000000
@@ -50,6 +51,7 @@ ageRange=-1.000000,-1.000000
 parent=0
 invisHolding=0,invisWorn=2,behindSlots=0
 invisCont=0
+ignoredCont=1
 spriteID=2689
 pos=3.000000,-37.000000
 rot=0.000000
@@ -59,6 +61,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=1,behindSlots=1
 invisCont=0
+ignoredCont=0
 spriteID=2689
 pos=3.000000,-31.000000
 rot=0.005000
@@ -68,6 +71,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=1,behindSlots=0
 invisCont=0
+ignoredCont=1
 headIndex=-1
 bodyIndex=-1
 backFootIndex=-1

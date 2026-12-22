@@ -1,1 +1,1 @@
-copperPlate 0 2 4
+CopperPlate 0 2 4

@@ -1,7 +1,7 @@
 id=28651
-@ elect machine# elect
+@ 已供电的切割设备Powered Cutting Equipment# elect
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -26,12 +26,12 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=6
 spriteID=350916
-pos=-25.000000,-22.000000
+pos=-25.000000,-42.000000
 rot=0.000000
 hFlip=0
 color=0.000000,1.000000,0.197183
@@ -40,7 +40,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=2441
-pos=0.000000,-20.000000
+pos=0.000000,-40.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -49,7 +49,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=350916
-pos=25.000000,-29.000000
+pos=25.000000,-49.000000
 rot=0.000000
 hFlip=0
 color=0.000000,1.000000,0.197183
@@ -58,7 +58,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=711
-pos=0.000000,20.000000
+pos=0.000000,0.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -67,7 +67,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=350916
-pos=-25.000000,-22.000000
+pos=-25.000000,-42.000000
 rot=0.000000
 hFlip=0
 color=0.000000,1.000000,0.197183
@@ -76,7 +76,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=350916
-pos=25.000000,-29.000000
+pos=25.000000,-49.000000
 rot=0.000000
 hFlip=0
 color=0.000000,1.000000,0.197183
@@ -92,4 +92,4 @@ frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
-pixHeight=45
+pixHeight=25

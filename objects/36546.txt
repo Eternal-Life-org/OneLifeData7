@@ -1,5 +1,5 @@
 id=36546
-一堆橙丝带Pile of Orange Ribbons# # 圣诞活动
+一堆橙丝带Pile of Orange Ribbons
 containable=1
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

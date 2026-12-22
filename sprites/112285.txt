@@ -1,1 +1,1 @@
-lightPost 0 0 0
+LightPost 0 0 0

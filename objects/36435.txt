@@ -1,5 +1,5 @@
 id=36435
-黄色连衣裙裙子Yellow Dress Skirt# justremoved
+黄色礼服裙Yellow Dress Skirt# justremoved
 containable=1
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

@@ -1,1 +1,1 @@
-bones 0 0 0
+Bones 0 0 0

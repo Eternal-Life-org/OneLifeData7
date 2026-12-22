@@ -1,1 +1,1 @@
-silverCoin 0 0 0
+SilverCoin 0 0 0

@@ -1,1 +1,1 @@
-tinyLetter( 0 0 0
+TinyLetter( 0 0 0

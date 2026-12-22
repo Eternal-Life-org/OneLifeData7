@@ -1,7 +1,7 @@
 id=32095
-@ 白色铁匠围裙弄脏概率
+@ 白色铁匠围裙弄脏White Smithing Apron Soiling
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -18,16 +18,16 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=12.000000,14.000000
+heldOffset=0.000000,0.000000
 clothing=n
-clothingOffset=6.000000,41.000000
+clothingOffset=0.000000,0.000000
 deadlyDistance=0
 useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=2
 spriteID=1600

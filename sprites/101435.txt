@@ -1,1 +1,1 @@
-holeCovered 0 -1 -5
+HoleCovered 0 -1 -5

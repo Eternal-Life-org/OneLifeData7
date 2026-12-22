@@ -1,5 +1,5 @@
 id=36541
-橙丝带Orange Ribbon# # 圣诞活动
+橙丝带Orange Ribbon
 containable=1
 containSize=1.000000,vertSlotRot=-0.500000
 permanent=0,minPickupAge=3

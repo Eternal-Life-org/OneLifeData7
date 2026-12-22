@@ -1,1 +1,1 @@
-stampingDieChisel2 0 0 0
+StampingDieChisel2 0 0 0

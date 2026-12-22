@@ -1,1 +1,1 @@
-smallOO 1 0 0
+SmallOO 1 0 0

@@ -1,1 +1,1 @@
-stampingDieHoe 0 0 0
+StampingDieHoe 0 0 0

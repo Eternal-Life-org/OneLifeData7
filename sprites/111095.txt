@@ -1,1 +1,1 @@
-thinIronRod 0 0 1
+ThinIronRod 0 0 1

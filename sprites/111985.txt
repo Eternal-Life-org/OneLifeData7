@@ -1,1 +1,1 @@
-chair3 0 0 0
+Chair3 0 0 0

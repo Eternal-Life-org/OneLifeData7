@@ -1,1 +1,1 @@
-droppedClothing_linen 0 0 0
+DroppedClothing_linen 0 0 0

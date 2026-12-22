@@ -1,5 +1,5 @@
 id=27690
-@ Flower Cluster with Cut Flower
+@ 带切花的花丛Flower Cluster with Cut Flower
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

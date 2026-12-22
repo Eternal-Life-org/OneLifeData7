@@ -1,1 +1,1 @@
-clown 0 0 1
+Clown 0 0 1

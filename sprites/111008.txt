@@ -1,1 +1,1 @@
-mossyStump 0 3 -2
+MossyStump 0 3 -2

@@ -1,1 +1,1 @@
-sandStoneRock 0 0 0
+SandStoneRock 0 0 0

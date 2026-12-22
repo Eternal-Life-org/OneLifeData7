@@ -1,1 +1,1 @@
-cottonPlant 0 0 0
+CottonPlant 0 0 0

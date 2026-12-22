@@ -1,1 +1,1 @@
-skeletonHorseBody 0 39 -10
+SkeletonHorseBody 0 39 -10

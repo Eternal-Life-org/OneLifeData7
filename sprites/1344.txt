@@ -1,1 +1,1 @@
-smallRR 1 0 0
+SmallRR 1 0 0

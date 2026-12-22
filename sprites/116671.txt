@@ -1,1 +1,1 @@
-stampingDieShovel2 0 0 0
+StampingDieShovel2 0 0 0

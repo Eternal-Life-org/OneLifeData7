@@ -1,1 +1,1 @@
-smallNN 1 0 0
+SmallNN 1 0 0

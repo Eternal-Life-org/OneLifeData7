@@ -1,8 +1,8 @@
 id=31118
-@ Open Painted Picket Fence Gate
+@ 打开的涂漆尖桩围栏门Open Painted Picket Fence Gate
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
-permanent=1,minPickupAge=3
+containSize=0.000000,vertSlotRot=0.000000
+permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
 heldInHand=0
@@ -15,8 +15,7 @@ male=0
 deathMarker=0
 homeMarker=0
 floor=0
-floorHugging=1
-wallLayer=1
+floorHugging=0
 foodValue=0
 speedMult=1.000000
 heldOffset=0.000000,0.000000
@@ -27,8 +26,8 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=5
 spriteID=110871

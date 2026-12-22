@@ -1,7 +1,7 @@
 id=28957
-亚麻斗篷Linen Cloak# blue
+蓝色亚麻斗篷Blue Linen Cloak# blue
 containable=1
-containSize=2.000000,vertSlotRot=-0.250000
+containSize=2.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0

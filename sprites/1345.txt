@@ -1,1 +1,1 @@
-smallSS 1 0 0
+SmallSS 1 0 0

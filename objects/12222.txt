@@ -1,5 +1,5 @@
 id=12222
-衣架上的黑色娃娃装外衣Black Babydoll Tunic on Hanger
+衣架上的黑色娃娃装外套Black Babydoll Tunic on Hanger
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
@@ -18,7 +18,8 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=17.000000,18.000000
+containOffset=-4,0
+heldOffset=20.000000,6.000000
 clothing=n
 clothingOffset=-1.000000,44.000000
 deadlyDistance=0
@@ -32,15 +33,15 @@ slotsLocked=0
 slotsNoSwap=0
 numSprites=5
 spriteID=111083
-pos=1.000001,18.999999
+pos=1.000000,19.000000
 rot=1.000000
 hFlip=1
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=4
-invisHolding=0,invisWorn=2,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-ignoredCont=0
+ignoredCont=1
 spriteID=111110
 pos=2.000000,-6.000000
 rot=0.000000
@@ -48,7 +49,7 @@ hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=2,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 ignoredCont=1
 spriteID=111080
@@ -58,7 +59,7 @@ hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=1,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=1
 ignoredCont=1
 spriteID=2689
@@ -68,7 +69,7 @@ hFlip=0
 color=0.267606,0.267606,0.267606
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=1,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=1
 ignoredCont=0
 spriteID=111082
@@ -78,9 +79,9 @@ hFlip=1
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=2,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-ignoredCont=0
+ignoredCont=1
 headIndex=-1
 bodyIndex=-1
 backFootIndex=-1

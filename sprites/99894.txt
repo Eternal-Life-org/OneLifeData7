@@ -1,1 +1,1 @@
-bearHat 0 -1 -33
+BearHat 0 -1 -33

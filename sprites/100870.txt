@@ -1,1 +1,1 @@
-woodFloor 0 -1 -5
+WoodFloor 0 -1 -5

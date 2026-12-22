@@ -1,14 +1,14 @@
 id=35261
-@ 风化1级灾害检测
+@ 风化1级灾害检测Level 1 Weathered Deposit Hazard Survey
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
-permanent=1,minPickupAge=3
+containSize=0.000000,vertSlotRot=0.000000
+permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
 heldInHand=0
-blocksWalking=1,leftBlockingRadius=1,rightBlockingRadius=1,drawBehindPlayer=1
+blocksWalking=0,leftBlockingRadius=0,rightBlockingRadius=0,drawBehindPlayer=0
 mapChance=0.000000#biomes_0
-heatValue=6
+heatValue=0
 rValue=0.000000
 person=0,noSpawn=0
 male=0
@@ -18,16 +18,16 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=15.000000,20.000000
+heldOffset=0.000000,0.000000
 clothing=n
-clothingOffset=-27.000000,72.000000
+clothingOffset=0.000000,0.000000
 deadlyDistance=0
 useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=42
 spriteID=101024
@@ -414,5 +414,5 @@ backFootIndex=-1
 frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
-useAppearIndex=0,1,2,3
+useAppearIndex=-1
 pixHeight=143

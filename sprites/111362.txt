@@ -1,1 +1,1 @@
-brickArch2_in 0 0 0
+BrickArch2_in 0 0 0

@@ -1,1 +1,1 @@
-seaSnail 0 1 0
+SeaSnail 0 1 0

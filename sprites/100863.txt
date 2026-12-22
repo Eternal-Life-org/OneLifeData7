@@ -1,1 +1,1 @@
-plasterFloor 0 0 0
+PlasterFloor 0 0 0

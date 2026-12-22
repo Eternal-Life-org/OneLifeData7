@@ -1,1 +1,1 @@
-woodenTable 0 2 -9
+WoodenTable 0 2 -9

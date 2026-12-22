@@ -1,1 +1,1 @@
-stampingDieFroe 0 0 0
+StampingDieFroe 0 0 0

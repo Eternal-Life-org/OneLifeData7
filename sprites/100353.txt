@@ -1,1 +1,1 @@
-sewingMachine 0 -7 -6
+SewingMachine 0 -7 -6

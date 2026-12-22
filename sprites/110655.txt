@@ -1,1 +1,1 @@
-walkingmixedleg2 0 0 0
+Walkingmixedleg2 0 0 0

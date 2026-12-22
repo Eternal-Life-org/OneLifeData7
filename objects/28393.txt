@@ -1,7 +1,7 @@
 id=28393
-@ Watered Seed Spout# Flowerpot
-containable=1
-containSize=3.000000,vertSlotRot=0.000000
+@ 浇水后的种球幼芽Watered Bulb Sprout# Flowerpot
+containable=0
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -9,7 +9,7 @@ heldInHand=0
 blocksWalking=0,leftBlockingRadius=0,rightBlockingRadius=0,drawBehindPlayer=0
 mapChance=0.000000#biomes_0
 heatValue=0
-rValue=0.900000
+rValue=0.000000
 person=0,noSpawn=0
 male=0
 deathMarker=0
@@ -17,21 +17,21 @@ homeMarker=0
 floor=0
 floorHugging=0
 foodValue=0
-speedMult=0.900000
-heldOffset=10.000000,0.000000
+speedMult=1.000000
+heldOffset=0.000000,0.000000
 clothing=n
 clothingOffset=0.000000,0.000000
 deadlyDistance=0
 useDistance=1
-sounds=349:0.250000,-1:0.0,-1:0.0,-1:0.0
+sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=6
 spriteID=350860
-pos=1.000000,-22.000000
+pos=1.000000,-42.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -40,7 +40,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=350864
-pos=0.000000,-60.000000
+pos=0.000000,-80.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -49,7 +49,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=350807
-pos=0.000000,-10.000000
+pos=0.000000,-30.000000
 rot=0.000000
 hFlip=0
 color=0.000000,0.000000,0.000000
@@ -58,7 +58,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=350863
-pos=0.000000,-27.000000
+pos=0.000000,-47.000000
 rot=0.000000
 hFlip=0
 color=0.690000,0.690000,0.690000
@@ -67,7 +67,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=350859
-pos=0.000000,-36.000000
+pos=0.000000,-56.000000
 rot=0.000000
 hFlip=0
 color=0.000000,0.000000,0.000000
@@ -76,7 +76,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=711
-pos=0.000000,20.000000
+pos=0.000000,0.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -91,4 +91,4 @@ frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
-pixHeight=45
+pixHeight=25

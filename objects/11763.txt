@@ -1,5 +1,5 @@
 id=11763
-带轮胎的货车套件Wagon Kit with Tires
+带轮胎的货车组件Wagon Kit with Tires
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=13

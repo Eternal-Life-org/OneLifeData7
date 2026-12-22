@@ -1,1 +1,1 @@
-mediumMoneyBag 0 0 0
+MediumMoneyBag 0 0 0

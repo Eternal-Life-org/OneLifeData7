@@ -1,5 +1,5 @@
 id=2942
-黄色连衣裙Yellow Long Dress
+黄色长连衣裙Yellow Long Dress
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3
@@ -18,7 +18,7 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=17.000000,18.000000
+heldOffset=20.000000,14.000000
 clothing=t
 clothingOffset=3.000000,31.000000
 deadlyDistance=0

@@ -1,1 +1,1 @@
-woodWall 0 2 -8
+WoodWall 0 2 -8

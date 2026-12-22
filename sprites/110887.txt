@@ -1,1 +1,1 @@
-wireFence 0 12 -12
+WireFence 0 12 -12

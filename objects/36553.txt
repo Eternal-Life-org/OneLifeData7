@@ -1,5 +1,5 @@
 id=36553
-一摞紫色纸Stack of Purple Paper# 圣诞活动
+一摞紫色纸Stack of Purple Paper
 containable=1
 containSize=2.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

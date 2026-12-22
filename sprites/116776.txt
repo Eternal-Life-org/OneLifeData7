@@ -1,1 +1,1 @@
-electrode 0 0 0
+Electrode 0 0 0

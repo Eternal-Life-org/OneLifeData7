@@ -1,5 +1,5 @@
 id=30411
-带空油箱的飞机套件原油车Crude Car with Empty Tank of Airplane Kit
+带空油箱的飞机组件原油车Crude Car with Empty Tank of Airplane Kit
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

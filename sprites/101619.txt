@@ -1,1 +1,1 @@
-granitefloor 0 -2 -4
+Granitefloor 0 -2 -4

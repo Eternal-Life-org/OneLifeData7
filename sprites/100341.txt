@@ -1,1 +1,1 @@
-bearTownClothing 0 1 -2
+BearTownClothing 0 1 -2

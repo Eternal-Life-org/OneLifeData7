@@ -1,5 +1,5 @@
 id=28655
-@ Cutting Machine# W using
+@ 使用中的切割机Cutting Machine in Use# W using
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

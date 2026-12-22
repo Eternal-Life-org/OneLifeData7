@@ -1,1 +1,1 @@
-tatami 0 0 -1
+Tatami 0 0 -1

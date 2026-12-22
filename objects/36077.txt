@@ -71,7 +71,7 @@ spriteID=1687
 pos=-6.000000,57.000000
 rot=0.000000
 hFlip=0
-color=0.987503,1.000000,0.112676
+color=1.000000,0.944770,0.211000
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
@@ -89,7 +89,7 @@ spriteID=1687
 pos=-2.000000,51.000000
 rot=0.000000
 hFlip=0
-color=0.987503,1.000000,0.112676
+color=1.000000,0.944770,0.211000
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0

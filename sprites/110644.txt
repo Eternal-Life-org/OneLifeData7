@@ -1,1 +1,1 @@
-blackcatwalkingbody 0 0 0
+Blackcatwalkingbody 0 0 0

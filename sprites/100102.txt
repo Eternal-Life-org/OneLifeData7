@@ -1,1 +1,1 @@
-bagetAltScabbard 0 0 0
+BagetAltScabbard 0 0 0

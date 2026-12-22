@@ -1,1 +1,1 @@
-cookedFishFillet 0 -1 -1
+CookedFishFillet 0 -1 -1

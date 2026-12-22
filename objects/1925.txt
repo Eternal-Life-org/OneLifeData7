@@ -1,7 +1,7 @@
 id=1925
-@ （已过时）Cutting-source Mango Tree@ (outdated) Cutting-source Mango Tree
+@ （已过时）可剪枝的芒果树(outdated) Mango Tree for Cuttings
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -26,8 +26,8 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=1
 spriteID=711
@@ -43,7 +43,7 @@ headIndex=-1
 bodyIndex=-1
 backFootIndex=-1
 frontFootIndex=-1
-numUses=0,0.000000
+numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
 pixHeight=25

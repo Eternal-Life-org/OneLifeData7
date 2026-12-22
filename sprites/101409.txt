@@ -1,1 +1,1 @@
-coppePickaxeHead 0 0 0
+CoppePickaxeHead 0 0 0

@@ -1,1 +1,1 @@
-chest 0 5 1
+Chest 0 5 1

@@ -1,1 +1,1 @@
-bambooClothes 0 0 -1
+BambooClothes 0 0 -1

@@ -1,5 +1,5 @@
 id=11977
-中号帆布套件Medium Canvas Kit
+中号帆布组件Medium Canvas Kit
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

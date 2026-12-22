@@ -1,1 +1,1 @@
-smallcanvas 0 0 0
+Smallcanvas 0 0 0

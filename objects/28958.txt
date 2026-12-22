@@ -1,7 +1,7 @@
 id=28958
-亚麻斗篷Linen Cloak# green
+绿色亚麻斗篷Green Linen Cloak# green
 containable=1
-containSize=2.000000,vertSlotRot=-0.250000
+containSize=2.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0

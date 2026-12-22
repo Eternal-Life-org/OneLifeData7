@@ -1,1 +1,1 @@
-fryingPan 0 15 3
+FryingPan 0 15 3

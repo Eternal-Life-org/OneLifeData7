@@ -1,1 +1,1 @@
-wolfTableCloth 0 4 0
+WolfTableCloth 0 4 0

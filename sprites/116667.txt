@@ -1,1 +1,1 @@
-stampingDieBlade2 0 0 0
+StampingDieBlade2 0 0 0

@@ -1,1 +1,1 @@
-anniversaryStatue 0 2 -7
+AnniversaryStatue 0 2 -7

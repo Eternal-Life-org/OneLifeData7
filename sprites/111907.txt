@@ -1,1 +1,1 @@
-cookedLobster_out 0 0 0
+CookedLobster_out 0 0 0

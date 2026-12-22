@@ -1,5 +1,5 @@
 id=36560
-煮沸的绿色染料Simmering Green Dye
+煮沸的紫色染料Simmering Purple Dye
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

@@ -1,5 +1,5 @@
 id=36283
-靛蓝色羊毛杉Indigo Wool Sweater# justremoved
+靛蓝色羊毛衫Indigo Wool Sweater# justremoved
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3
@@ -18,7 +18,7 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=10.000000,26.000000
+heldOffset=21.000000,8.000000
 clothing=t
 clothingOffset=-1.000000,62.000000
 deadlyDistance=0

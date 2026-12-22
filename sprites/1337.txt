@@ -1,1 +1,1 @@
-smallKK 1 0 0
+SmallKK 1 0 0

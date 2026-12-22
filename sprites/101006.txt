@@ -1,1 +1,1 @@
-redBrickWall 0 7 -15
+RedBrickWall 0 7 -15

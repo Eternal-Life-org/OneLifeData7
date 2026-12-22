@@ -1,1 +1,1 @@
-sandstoneArch 0 -1 0
+SandstoneArch 0 -1 0

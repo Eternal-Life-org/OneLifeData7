@@ -1,5 +1,5 @@
 id=7604
-一堆围栏套件Fence Kit Stack
+一堆围栏组件Fence Kit Stack
 containable=1
 containSize=3.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

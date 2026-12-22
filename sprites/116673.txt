@@ -1,1 +1,1 @@
-stampingDiePick2 0 0 0
+StampingDiePick2 0 0 0

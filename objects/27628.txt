@@ -1,8 +1,8 @@
 id=27628
-Perhaps a Planted Wisteria Sapling
+@ 种下的紫藤苗概率Planted Wisteria Sapling Probability
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
-permanent=1,minPickupAge=3
+containSize=0.000000,vertSlotRot=0.000000
+permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
 heldInHand=0
@@ -20,14 +20,14 @@ foodValue=0
 speedMult=1.000000
 heldOffset=0.000000,0.000000
 clothing=n
-clothingOffset=-27.000000,72.000000
+clothingOffset=0.000000,0.000000
 deadlyDistance=0
 useDistance=1
-sounds=301:0.250000,-1:0.0,-1:0.0,-1:0.0
+sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=4
 spriteID=493
@@ -58,7 +58,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=711
-pos=0.000000,70.000000
+pos=0.000000,50.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -73,4 +73,4 @@ frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
-pixHeight=95
+pixHeight=75

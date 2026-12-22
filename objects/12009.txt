@@ -1,8 +1,8 @@
 id=12009
-（已过时）Perhaps a Mossy Stump
+@ （已过时）（已过时）长满苔藓的树桩概率(outdated) Mossy Stump Probability
 containable=0
-containSize=1.000000,vertSlotRot=0.000000
-permanent=1,minPickupAge=3
+containSize=0.000000,vertSlotRot=0.000000
+permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
 heldInHand=0
@@ -26,10 +26,9 @@ useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
-slotsNoSwap=0
 numSprites=2
 spriteID=111008
 pos=-1.000000,-4.000000
@@ -41,7 +40,7 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=711
-pos=-2.000000,47.000000
+pos=0.000000,50.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -56,4 +55,4 @@ frontFootIndex=-1
 numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
-pixHeight=72
+pixHeight=75

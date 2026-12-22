@@ -1,1 +1,1 @@
-largeMoneyBag 0 0 -1
+LargeMoneyBag 0 0 -1

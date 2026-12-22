@@ -1,1 +1,1 @@
-fishingPot 0 1 -4
+FishingPot 0 1 -4

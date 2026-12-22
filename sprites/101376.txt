@@ -1,1 +1,1 @@
-loincloth 0 0 -11
+Loincloth 0 0 -11

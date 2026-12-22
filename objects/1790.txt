@@ -1,5 +1,5 @@
 id=1790
-干的枫树剪枝Dry Maple Sapling Cutting
+缺水的枫树插枝Dry Maple Cutting
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

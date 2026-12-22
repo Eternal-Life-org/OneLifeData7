@@ -1,1 +1,1 @@
-stoneWall 0 8 -9
+StoneWall 0 8 -9

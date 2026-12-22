@@ -1,1 +1,1 @@
-chicken6 0 0 0
+Chicken6 0 0 0

@@ -1,1 +1,1 @@
-fishingHat 0 -2 -1
+FishingHat 0 -2 -1

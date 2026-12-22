@@ -1,1 +1,1 @@
-horseTownClothing 0 4 -1
+HorseTownClothing 0 4 -1

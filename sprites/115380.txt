@@ -1,1 +1,1 @@
-laminationRotor 0 0 0
+LaminationRotor 0 0 0

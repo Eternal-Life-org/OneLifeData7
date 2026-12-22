@@ -1,1 +1,1 @@
-smallDD 1 0 0
+SmallDD 1 0 0

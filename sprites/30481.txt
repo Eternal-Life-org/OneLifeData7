@@ -1,1 +1,1 @@
-glass 0 7 -1
+Glass 0 7 -1

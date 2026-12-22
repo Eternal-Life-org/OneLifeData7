@@ -18,7 +18,7 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=15.000000,80.000000
+heldOffset=25.000000,-20.000000
 clothing=n
 clothingOffset=0.000000,0.000000
 deadlyDistance=0
@@ -111,6 +111,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
+ignoredCont=1
 spriteID=350951
 pos=-21.000000,-4.000000
 rot=0.000000

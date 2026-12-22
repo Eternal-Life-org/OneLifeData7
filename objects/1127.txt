@@ -1,9 +1,11 @@
 id=1127
-@ Hand Sew
+@ 手缝物品Hand Sew
 containable=0
-containSize=1.000000,vertSlotRot=-0.250000
+containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
-heldInHand=1
+noFlip=0
+sideAccess=0
+heldInHand=0
 blocksWalking=0,leftBlockingRadius=0,rightBlockingRadius=0,drawBehindPlayer=0
 mapChance=0.000000#biomes_0
 heatValue=0
@@ -23,8 +25,9 @@ deadlyDistance=0
 useDistance=1
 sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+creationSoundForce=0
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=1
 spriteID=711

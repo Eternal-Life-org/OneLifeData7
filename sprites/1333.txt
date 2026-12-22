@@ -1,1 +1,1 @@
-smallGG 1 0 0
+SmallGG 1 0 0

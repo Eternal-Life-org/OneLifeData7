@@ -1,5 +1,5 @@
 id=12402
-红色长裙Red Long Dress# justremoved
+玫瑰红长连衣裙Red Long Dress# justremoved
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3
@@ -18,7 +18,7 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-heldOffset=17.000000,18.000000
+heldOffset=20.000000,14.000000
 clothing=t
 clothingOffset=4.000000,34.000000
 deadlyDistance=0

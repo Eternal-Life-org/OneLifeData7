@@ -1,8 +1,8 @@
 id=30178
-木制宝石桶Wooden Barrel of gem random
-containable=1
-containSize=3.000000,vertSlotRot=0.000000
-permanent=0,minPickupAge=14
+@ 木桶中的宝石种类概率Gem Type in Wooden Barrel Probability
+containable=0
+containSize=0.000000,vertSlotRot=0.000000
+permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
 heldInHand=0
@@ -17,17 +17,17 @@ homeMarker=0
 floor=0
 floorHugging=0
 foodValue=0
-speedMult=0.250000
-heldOffset=5.000000,26.000004
+speedMult=1.000000
+heldOffset=0.000000,0.000000
 clothing=n
 clothingOffset=0.000000,0.000000
 deadlyDistance=0
 useDistance=1
-sounds=74:0.250000,-1:0.0,-1:0.0,-1:0.0
-creationSoundInitialOnly=1
+sounds=-1:0.0,-1:0.0,-1:0.0,-1:0.0
+creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
-slotSize=1.000000
+numSlots=0#timeStretch=0.000000
+slotSize=0.000000
 slotsLocked=0
 numSprites=12
 spriteID=71
@@ -143,6 +143,6 @@ bodyIndex=-1
 backFootIndex=-1
 frontFootIndex=-1
 numUses=1,1.000000
-useVanishIndex=3,4,5,6,7,8
+useVanishIndex=-1
 useAppearIndex=-1
 pixHeight=52

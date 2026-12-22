@@ -1,5 +1,5 @@
 id=36441
-蓝色连衣裙裙子Blue Dress Skirt# justremoved
+蓝色礼服裙Blue Dress Skirt# justremoved
 containable=1
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

@@ -1,1 +1,1 @@
-smallEE 1 0 0
+SmallEE 1 0 0

@@ -1,1 +1,1 @@
-merchantBag 0 3 0
+MerchantBag 0 3 0

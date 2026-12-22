@@ -1,1 +1,1 @@
-bikewheel 0 0 0
+Bikewheel 0 0 0
