@@ -1,5 +1,5 @@
 id=37282
-@ 圣诞食材兑换材料A# 食材兑换A
+@ 圣诞食材兑换材料C# 食材兑换C
 containable=0
 containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

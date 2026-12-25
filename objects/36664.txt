@@ -1,5 +1,5 @@
 id=36664
-附有黑纸的礼物Present with Black Note &written# &written
+附有黑纸的绿礼盒Green Gift Box with Black Note &written# &written
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

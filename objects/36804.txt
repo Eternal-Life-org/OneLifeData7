@@ -1,5 +1,5 @@
 id=36804
-@ 圣诞礼物AB概率Christmas Gift AB Probability
+@ 圣诞礼盒AB概率Christmas Gift Box AB Probability
 containable=0
 containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

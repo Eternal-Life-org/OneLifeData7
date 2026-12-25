@@ -1,5 +1,5 @@
 id=36627
-掉下黄纸的蓝礼盒Blue Gift with Detached Yellow Note &written# &written
+掉下黄纸的透明礼盒Transparent Gift Box with Detached Yellow Note &written# &written
 containable=0
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=1,minPickupAge=3

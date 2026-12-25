@@ -1,5 +1,5 @@
 id=36663
-掉下蓝纸的礼物Present with Detached Blue Note &written# &written
+掉下蓝纸的绿礼盒Green Gift Box with Detached Blue Note &written# &written
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

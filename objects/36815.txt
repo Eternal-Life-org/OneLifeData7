@@ -1,5 +1,5 @@
 id=36815
-@ 圣诞礼物CA概率Christmas Gift CA Probability
+@ 圣诞礼盒CA概率Christmas Gift Box CA Probability
 containable=0
 containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

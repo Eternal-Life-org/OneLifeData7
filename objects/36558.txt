@@ -1,5 +1,5 @@
 id=36558
-打开礼物Open Present
+带红丝带的紫条纹礼盒Purple Striped Gift Box with Red Ribbon
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

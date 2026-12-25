@@ -1,5 +1,5 @@
 id=33164
-一碗富硫水Bowl of Skim Milk
+一碗富硫水Bowl of Sulphur Water
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

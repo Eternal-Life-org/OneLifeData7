@@ -1,5 +1,5 @@
 id=36666
-附有紫纸的礼物Present with Purple Note &written# &written
+附有紫纸的绿礼盒Green Gift Box with Purple Note &written# &written
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

@@ -1,5 +1,5 @@
 id=36817
-@ 圣诞礼物CCChristmas Gift CC
+@ 圣诞礼盒CC概率Christmas Gift Box CC Probability
 containable=0
 containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

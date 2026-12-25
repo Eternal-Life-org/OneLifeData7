@@ -1,5 +1,5 @@
 id=36667
-掉下紫纸的礼物Present with Detached Purple Note &written# &written
+掉下紫纸的绿礼盒Green Gift Box with Detached Purple Note &written# &written
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

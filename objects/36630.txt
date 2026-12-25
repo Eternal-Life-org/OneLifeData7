@@ -1,5 +1,5 @@
 id=36630
-附有粉纸的蓝礼盒Blue Gift with Pink Note &written# &written
+附有粉纸的透明礼盒Transparent Gift Box with Pink Note &written# &written
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

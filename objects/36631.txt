@@ -1,5 +1,5 @@
 id=36631
-掉下粉纸的蓝礼盒Blue Gift with Detached Pink Note &written# &written
+掉下粉纸的透明礼盒Transparent Gift Box with Detached Pink Note &written# &written
 containable=0
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=1,minPickupAge=3

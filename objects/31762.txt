@@ -1,5 +1,5 @@
 id=31762
-化学实验台# 分馏
+带分液漏斗的化学实验台Chemistry Workbench with Separatory Funnel# 分馏
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

@@ -1,5 +1,5 @@
 id=36807
-@ 圣诞礼物BB概率Christmas Gift BB
+@ 圣诞礼盒BB概率Christmas Gift Box BB Probability
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

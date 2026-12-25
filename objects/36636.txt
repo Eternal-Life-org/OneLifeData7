@@ -1,5 +1,5 @@
 id=36636
-附有紫纸的蓝礼盒Blue Gift with Purple Note &written# &written
+附有紫纸的透明礼盒Transparent Gift Box with Purple Note &written# &written
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

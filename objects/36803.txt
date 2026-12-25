@@ -1,5 +1,5 @@
 id=36803
-@ 圣诞礼物AA概率Christmas Gift AA Probability
+@ 圣诞礼盒AA概率Christmas Gift Box AA Probability
 containable=0
 containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

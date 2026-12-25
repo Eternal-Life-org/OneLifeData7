@@ -1,5 +1,5 @@
 id=36543
-打开礼物Open Present
+带黄丝带的绿礼盒Green Gift Box with Yellow Ribbon
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

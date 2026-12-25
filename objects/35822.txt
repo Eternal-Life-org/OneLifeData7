@@ -18,6 +18,7 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
+containOffset=0,-29
 heldOffset=24.000000,31.000000
 clothing=p
 clothingOffset=-27.000000,62.000000

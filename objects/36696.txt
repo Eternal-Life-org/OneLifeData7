@@ -1,7 +1,7 @@
 id=36696
 装饰蝴蝶结Bow Ornament
 containable=1
-containSize=2.000000,vertSlotRot=0.000000
+containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
 sideAccess=0
@@ -18,7 +18,7 @@ floor=0
 floorHugging=0
 foodValue=0
 speedMult=1.000000
-containOffset=2,-3
+containOffset=2,-13
 heldOffset=14.000000,30.000000
 clothing=n
 clothingOffset=0.000000,0.000000

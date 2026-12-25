@@ -1,5 +1,5 @@
 id=36568
-打开礼物Open Present# 圣诞活动
+拆开橙丝带的透明礼盒Transparent Gift Box with Untied Orange Ribbon# 圣诞活动
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

@@ -1,5 +1,5 @@
 id=36658
-附有绿纸的礼物Present with Green Note &written# &written
+附有绿纸的绿礼盒Green Gift Box with Green Note &written# &written
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

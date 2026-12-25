@@ -1,5 +1,5 @@
 id=36565
-打开礼物Open Present
+打开的红礼盒Open Red Gift Box
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

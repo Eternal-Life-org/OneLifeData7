@@ -1,5 +1,5 @@
 id=36665
-掉下黑纸的礼物Present with Detached Black Note &written# &written
+掉下黑纸的绿礼盒Green Gift Box with Detached Black Note &written# &written
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

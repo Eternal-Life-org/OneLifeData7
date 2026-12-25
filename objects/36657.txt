@@ -1,5 +1,5 @@
 id=36657
-掉下黄纸的礼物Present with Detached Yellow Note &written# &written
+掉下黄纸的绿礼盒Green Gift Box with Detached Yellow Note &written# &written
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

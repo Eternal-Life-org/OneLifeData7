@@ -1,5 +1,5 @@
 id=36567
-蓝礼盒Blue Gift
+透明礼盒Transparent Gift Box
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

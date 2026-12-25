@@ -1,5 +1,5 @@
 id=37283
-@ 圣诞食材兑换奖励A概率# 食材兑换A
+@ 圣诞食材兑换奖励C概率# 食材兑换C
 containable=0
 containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

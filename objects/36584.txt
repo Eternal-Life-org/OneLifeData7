@@ -1,5 +1,5 @@
 id=36584
-工作台上的一堆紫纸Pile of Purple Paper on Work Bench
+工作台上的一堆油纸和红丝带Stack of Oiled Paper with Red Ribbon on Work Bench
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3

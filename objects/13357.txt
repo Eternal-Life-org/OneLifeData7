@@ -1,5 +1,5 @@
 id=13357
-@ 可放礼物玩具Christmas Tree Gifts# +contChristmasTreePresents +tag可放礼物玩具
+@ 可放礼盒和玩具Christmas Tree Gift Boxes and Toys# +contChristmasTreePresents +tag可放礼物玩具
 containable=0
 containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

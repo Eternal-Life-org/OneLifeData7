@@ -52,7 +52,7 @@ invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 ignoredCont=1
 spriteID=30491
-pos=7.000000,-9.000000
+pos=19.000000,-16.000000
 rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000

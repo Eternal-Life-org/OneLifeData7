@@ -1,5 +1,5 @@
 id=36624
-附有红纸的蓝礼盒Blue Gift with Red Note &written# &written
+附有红纸的透明礼盒Transparent Gift Box with Red Note &written# &written
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

@@ -1,5 +1,5 @@
 id=36825
-打开礼物Open Present# 圣诞活动
+装有姜饼的透明礼盒Transparent Gift Box with Gingerbread# 圣诞活动
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3
@@ -26,10 +26,20 @@ useDistance=1
 sounds=444:0.250000,-1:0.0,-1:0.0,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
-numSlots=0#timeStretch=1.000000
+numSlots=1#timeStretch=1.000000
 slotSize=1.000000
 slotsLocked=0
+slotPos=-1.000000,-19.000000,vert=0,parent=-1
 numSprites=5
+spriteID=31442
+pos=-9.000000,-14.000000
+rot=0.000000
+hFlip=0
+color=1.000000,1.000000,1.000000
+ageRange=-1.000000,-1.000000
+parent=-1
+invisHolding=0,invisWorn=0,behindSlots=1
+invisCont=0
 spriteID=31426
 pos=2.000000,-21.000000
 rot=0.125000
@@ -37,20 +47,11 @@ hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=0,behindSlots=0
+invisHolding=0,invisWorn=0,behindSlots=1
 invisCont=0
 spriteID=31427
 pos=-10.000000,-23.000000
 rot=-0.125000
-hFlip=0
-color=1.000000,1.000000,1.000000
-ageRange=-1.000000,-1.000000
-parent=-1
-invisHolding=0,invisWorn=0,behindSlots=0
-invisCont=0
-spriteID=31442
-pos=-9.000000,-14.000000
-rot=0.000000
 hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
@@ -64,7 +65,7 @@ hFlip=0
 color=0.837000,0.394746,0.071145
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=1,behindSlots=0
+invisHolding=0,invisWorn=1,behindSlots=1
 invisCont=0
 spriteID=31443
 pos=-6.000000,-32.000000

@@ -1,5 +1,5 @@
 id=36569
-打开礼物Open Present# 圣诞活动
+打开的透明礼盒Open Transparent Gift Box# 圣诞活动
 containable=1
 containSize=2.000000,vertSlotRot=-0.250000
 permanent=0,minPickupAge=3

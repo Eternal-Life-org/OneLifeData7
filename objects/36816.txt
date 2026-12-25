@@ -1,5 +1,5 @@
 id=36816
-@ 圣诞礼物CBChristmas Gift CB
+@ 圣诞礼盒CB概率Christmas Gift Box CB Probability
 containable=0
 containSize=0.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

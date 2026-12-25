@@ -1,5 +1,5 @@
 id=36806
-@ 圣诞礼物BA概率Christmas Gift BA
+@ 圣诞礼盒BA概率Christmas Gift Box BA Probability
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
